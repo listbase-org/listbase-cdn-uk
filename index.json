@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-11-27T02:23:53.136Z",
-  "total_datasets": 530,
-  "total_records": 480727,
+  "generated": "2026-11-30T02:25:58.801Z",
+  "total_datasets": 531,
+  "total_records": 480751,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "reference",
@@ -6090,6 +6090,33 @@
         "xlsx": {
           "name": "uk-ministry-zakordonnykh-sprav_UK.xlsx",
           "size": 10143
+        }
+      }
+    },
+    {
+      "id": "uk-parlamentski-vybory-2019-rezultaty",
+      "name": "Результати парламентських виборів в Україні 2019 року за партіями",
+      "category": "politics",
+      "record_count": 24,
+      "columns": [
+        "party",
+        "votes",
+        "vote_pct",
+        "list_seats",
+        "single_member_seats",
+        "total_seats"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Парламентські_вибори_в_Україні_2019",
+      "updated": "2026-11",
+      "size": 7471,
+      "files": {
+        "csv": {
+          "name": "uk-parlamentski-vybory-2019-rezultaty_UK.csv",
+          "size": 1555
+        },
+        "xlsx": {
+          "name": "uk-parlamentski-vybory-2019-rezultaty_UK.xlsx",
+          "size": 7952
         }
       }
     },

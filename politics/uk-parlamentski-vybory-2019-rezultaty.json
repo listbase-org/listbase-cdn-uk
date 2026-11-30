@@ -1,0 +1,248 @@
+{
+  "id": "uk-parlamentski-vybory-2019-rezultaty",
+  "name": "Результати парламентських виборів в Україні 2019 року за партіями",
+  "title": "Результати парламентських виборів в Україні 2019 року за партіями",
+  "description": "Результати позачергових виборів до Верховної Ради України 21 липня 2019 року: кількість і частка голосів партій у загальнодержавному окрузі, місця за списками, в одномандатних округах і загальна кількість мандатів (включно із самовисуванцями).",
+  "category": "politics",
+  "source": "https://uk.wikipedia.org/wiki/Парламентські_вибори_в_Україні_2019",
+  "source_url": "https://uk.wikipedia.org/wiki/Парламентські_вибори_в_Україні_2019",
+  "updated": "2026-11",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "party",
+      "label": "Party",
+      "type": "string"
+    },
+    {
+      "key": "votes",
+      "label": "Votes",
+      "type": "number"
+    },
+    {
+      "key": "vote_pct",
+      "label": "Vote Pct",
+      "type": "number"
+    },
+    {
+      "key": "list_seats",
+      "label": "List Seats",
+      "type": "number"
+    },
+    {
+      "key": "single_member_seats",
+      "label": "Single Member Seats",
+      "type": "number"
+    },
+    {
+      "key": "total_seats",
+      "label": "Total Seats",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "party": "Слуга народу",
+      "votes": 6307793,
+      "vote_pct": 43.16,
+      "list_seats": 124,
+      "single_member_seats": 130,
+      "total_seats": 254
+    },
+    {
+      "party": "Опозиційна платформа — За життя",
+      "votes": 1908111,
+      "vote_pct": 13.05,
+      "list_seats": 37,
+      "single_member_seats": 6,
+      "total_seats": 43
+    },
+    {
+      "party": "Батьківщина",
+      "votes": 1196303,
+      "vote_pct": 8.18,
+      "list_seats": 24,
+      "single_member_seats": 2,
+      "total_seats": 26
+    },
+    {
+      "party": "Європейська Солідарність",
+      "votes": 1184620,
+      "vote_pct": 8.1,
+      "list_seats": 23,
+      "single_member_seats": 2,
+      "total_seats": 25
+    },
+    {
+      "party": "Голос",
+      "votes": 851722,
+      "vote_pct": 5.82,
+      "list_seats": 17,
+      "single_member_seats": 3,
+      "total_seats": 20
+    },
+    {
+      "party": "Радикальна партія Олега Ляшка",
+      "votes": 586384,
+      "vote_pct": 4.01,
+      "list_seats": 0,
+      "single_member_seats": 0,
+      "total_seats": 0
+    },
+    {
+      "party": "Сила і честь",
+      "votes": 558652,
+      "vote_pct": 3.82,
+      "list_seats": 0,
+      "single_member_seats": 0,
+      "total_seats": 0
+    },
+    {
+      "party": "Опозиційний блок",
+      "votes": 443195,
+      "vote_pct": 3.03,
+      "list_seats": 0,
+      "single_member_seats": 6,
+      "total_seats": 6
+    },
+    {
+      "party": "Українська Стратегія Гройсмана",
+      "votes": 352934,
+      "vote_pct": 2.41,
+      "list_seats": 0,
+      "single_member_seats": 0,
+      "total_seats": 0
+    },
+    {
+      "party": "Партія Шарія",
+      "votes": 327152,
+      "vote_pct": 2.23,
+      "list_seats": 0,
+      "single_member_seats": 0,
+      "total_seats": 0
+    },
+    {
+      "party": "Свобода",
+      "votes": 315568,
+      "vote_pct": 2.15,
+      "list_seats": 0,
+      "single_member_seats": 1,
+      "total_seats": 1
+    },
+    {
+      "party": "Громадянська позиція",
+      "votes": 153225,
+      "vote_pct": 1.04,
+      "list_seats": 0,
+      "single_member_seats": 0,
+      "total_seats": 0
+    },
+    {
+      "party": "Партія зелених України",
+      "votes": 96659,
+      "vote_pct": 0.66,
+      "list_seats": 0,
+      "single_member_seats": 0,
+      "total_seats": 0
+    },
+    {
+      "party": "Самопоміч",
+      "votes": 91596,
+      "vote_pct": 0.62,
+      "list_seats": 0,
+      "single_member_seats": 1,
+      "total_seats": 1
+    },
+    {
+      "party": "Аграрна партія України",
+      "votes": 75509,
+      "vote_pct": 0.51,
+      "list_seats": 0,
+      "single_member_seats": 0,
+      "total_seats": 0
+    },
+    {
+      "party": "Рух нових сил Михайла Саакашвілі",
+      "votes": 67740,
+      "vote_pct": 0.46,
+      "list_seats": 0,
+      "single_member_seats": 0,
+      "total_seats": 0
+    },
+    {
+      "party": "Сила людей",
+      "votes": 27984,
+      "vote_pct": 0.19,
+      "list_seats": 0,
+      "single_member_seats": 0,
+      "total_seats": 0
+    },
+    {
+      "party": "Сила права",
+      "votes": 20340,
+      "vote_pct": 0.13,
+      "list_seats": 0,
+      "single_member_seats": 0,
+      "total_seats": 0
+    },
+    {
+      "party": "Патріот",
+      "votes": 16123,
+      "vote_pct": 0.11,
+      "list_seats": 0,
+      "single_member_seats": 0,
+      "total_seats": 0
+    },
+    {
+      "party": "Соціальна справедливість",
+      "votes": 15967,
+      "vote_pct": 0.1,
+      "list_seats": 0,
+      "single_member_seats": 0,
+      "total_seats": 0
+    },
+    {
+      "party": "Незалежність",
+      "votes": 7970,
+      "vote_pct": 0.05,
+      "list_seats": 0,
+      "single_member_seats": 0,
+      "total_seats": 0
+    },
+    {
+      "party": "Факел",
+      "votes": 7739,
+      "vote_pct": 0.05,
+      "list_seats": 0,
+      "single_member_seats": 0,
+      "total_seats": 0
+    },
+    {
+      "party": "Інші партії",
+      "votes": "",
+      "vote_pct": "",
+      "list_seats": 0,
+      "single_member_seats": 2,
+      "total_seats": 2
+    },
+    {
+      "party": "Самовисуванці",
+      "votes": "",
+      "vote_pct": "",
+      "list_seats": 0,
+      "single_member_seats": 46,
+      "total_seats": 46
+    }
+  ],
+  "meta": {
+    "title": "Результати парламентських виборів в Україні 2019 року за партіями - Free Download",
+    "description": "Результати позачергових виборів до Верховної Ради України 21 липня 2019 року: кількість і частка голосів партій у загальнодержавному окрузі, місця за списками, в одномандатних округах і загальна кількість мандатів (включно із самовисуванцями). Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Результати парламентських виборів в Україні 2019 року за партіями | ListBase",
+    "seo_description": "Download Результати парламентських виборів в Україні 2019 року за партіями — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Парламентські_вибори_в_Україні_2019"
+    ]
+  }
+}
