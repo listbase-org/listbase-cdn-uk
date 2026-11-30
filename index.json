@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-11-30T02:25:58.801Z",
-  "total_datasets": 531,
-  "total_records": 480751,
+  "generated": "2026-11-30T02:26:10.498Z",
+  "total_datasets": 532,
+  "total_records": 480786,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "education",
@@ -789,6 +789,33 @@
         "xlsx": {
           "name": "uk-naizamozhnishi-liudy-ukrainy-2012_UK.xlsx",
           "size": 12589
+        }
+      }
+    },
+    {
+      "id": "uk-serednia-zarobitna-plata-za-rokamy",
+      "name": "Середня заробітна плата в Україні за роками (1992–2026)",
+      "category": "economy",
+      "record_count": 35,
+      "columns": [
+        "year",
+        "average_monthly_wage",
+        "currency",
+        "average_monthly_wage_usd",
+        "bread_kg_per_wage",
+        "big_macs_per_wage"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Середня_заробітна_плата_в_Україні",
+      "updated": "2026-11",
+      "size": 10333,
+      "files": {
+        "csv": {
+          "name": "uk-serednia-zarobitna-plata-za-rokamy_UK.csv",
+          "size": 2156
+        },
+        "xlsx": {
+          "name": "uk-serednia-zarobitna-plata-za-rokamy_UK.xlsx",
+          "size": 8140
         }
       }
     },

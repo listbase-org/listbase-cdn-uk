@@ -1,0 +1,336 @@
+{
+  "id": "uk-serednia-zarobitna-plata-za-rokamy",
+  "name": "Середня заробітна плата в Україні за роками (1992–2026)",
+  "title": "Середня заробітна плата в Україні за роками (1992–2026)",
+  "description": "Середньорічна номінальна щомісячна заробітна плата в Україні з 1992 року в національній валюті та доларах США, а також кількість кілограмів хліба й «Біг-Маків», які можна купити на середню зарплату.",
+  "category": "economy",
+  "source": "https://uk.wikipedia.org/wiki/Середня_заробітна_плата_в_Україні",
+  "source_url": "https://uk.wikipedia.org/wiki/Середня_заробітна_плата_в_Україні",
+  "updated": "2026-11",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "average_monthly_wage",
+      "label": "Average Monthly Wage",
+      "type": "number"
+    },
+    {
+      "key": "currency",
+      "label": "Currency",
+      "type": "string"
+    },
+    {
+      "key": "average_monthly_wage_usd",
+      "label": "Average Monthly Wage Usd",
+      "type": "number"
+    },
+    {
+      "key": "bread_kg_per_wage",
+      "label": "Bread Kg Per Wage",
+      "type": "number"
+    },
+    {
+      "key": "big_macs_per_wage",
+      "label": "Big Macs Per Wage",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1992,
+      "average_monthly_wage": 5832.88,
+      "currency": "карбованець (купоно-карбованець)",
+      "average_monthly_wage_usd": 28.04,
+      "bread_kg_per_wage": 67,
+      "big_macs_per_wage": ""
+    },
+    {
+      "year": 1993,
+      "average_monthly_wage": 163533,
+      "currency": "карбованець (купоно-карбованець)",
+      "average_monthly_wage_usd": 36.03,
+      "bread_kg_per_wage": 430.42,
+      "big_macs_per_wage": ""
+    },
+    {
+      "year": 1994,
+      "average_monthly_wage": 1426343,
+      "currency": "карбованець (купоно-карбованець)",
+      "average_monthly_wage_usd": 44.99,
+      "bread_kg_per_wage": 372.76,
+      "big_macs_per_wage": ""
+    },
+    {
+      "year": 1995,
+      "average_monthly_wage": 7304000,
+      "currency": "карбованець (купоно-карбованець)",
+      "average_monthly_wage_usd": 49.53,
+      "bread_kg_per_wage": 201.76,
+      "big_macs_per_wage": ""
+    },
+    {
+      "year": 1996,
+      "average_monthly_wage": 125.23,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 68.45,
+      "bread_kg_per_wage": 198.62,
+      "big_macs_per_wage": ""
+    },
+    {
+      "year": 1997,
+      "average_monthly_wage": 143.09,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 76.86,
+      "bread_kg_per_wage": 211.13,
+      "big_macs_per_wage": 20
+    },
+    {
+      "year": 1998,
+      "average_monthly_wage": 152.83,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 62.39,
+      "bread_kg_per_wage": 177.69,
+      "big_macs_per_wage": ""
+    },
+    {
+      "year": 1999,
+      "average_monthly_wage": 177.39,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 42.95,
+      "bread_kg_per_wage": 180.68,
+      "big_macs_per_wage": 24
+    },
+    {
+      "year": 2000,
+      "average_monthly_wage": 231.04,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 42.47,
+      "bread_kg_per_wage": 117.51,
+      "big_macs_per_wage": ""
+    },
+    {
+      "year": 2001,
+      "average_monthly_wage": 311.62,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 58.01,
+      "bread_kg_per_wage": 153.57,
+      "big_macs_per_wage": 50
+    },
+    {
+      "year": 2002,
+      "average_monthly_wage": 375.98,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 70.59,
+      "bread_kg_per_wage": 213.84,
+      "big_macs_per_wage": ""
+    },
+    {
+      "year": 2003,
+      "average_monthly_wage": 462.58,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 86.74,
+      "bread_kg_per_wage": 276.27,
+      "big_macs_per_wage": ""
+    },
+    {
+      "year": 2004,
+      "average_monthly_wage": 590.53,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 111.02,
+      "bread_kg_per_wage": 276.06,
+      "big_macs_per_wage": 81
+    },
+    {
+      "year": 2005,
+      "average_monthly_wage": 806.14,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 157.3,
+      "bread_kg_per_wage": 332.05,
+      "big_macs_per_wage": 111
+    },
+    {
+      "year": 2006,
+      "average_monthly_wage": 1042.88,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 206.51,
+      "bread_kg_per_wage": 441.28,
+      "big_macs_per_wage": 123
+    },
+    {
+      "year": 2007,
+      "average_monthly_wage": 1352.75,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 267.87,
+      "bread_kg_per_wage": 498.66,
+      "big_macs_per_wage": 146
+    },
+    {
+      "year": 2008,
+      "average_monthly_wage": 1808.92,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 343.43,
+      "bread_kg_per_wage": 585,
+      "big_macs_per_wage": 164
+    },
+    {
+      "year": 2009,
+      "average_monthly_wage": 1909.25,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 245.05,
+      "bread_kg_per_wage": 497.02,
+      "big_macs_per_wage": 136
+    },
+    {
+      "year": 2010,
+      "average_monthly_wage": 2246.75,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 283.12,
+      "bread_kg_per_wage": 527.82,
+      "big_macs_per_wage": 155
+    },
+    {
+      "year": 2011,
+      "average_monthly_wage": 2639.17,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 331.24,
+      "bread_kg_per_wage": 564.37,
+      "big_macs_per_wage": 160
+    },
+    {
+      "year": 2012,
+      "average_monthly_wage": 3031.92,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 379.42,
+      "bread_kg_per_wage": 585.38,
+      "big_macs_per_wage": 202
+    },
+    {
+      "year": 2013,
+      "average_monthly_wage": 3273.82,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 409.59,
+      "bread_kg_per_wage": 625,
+      "big_macs_per_wage": 172
+    },
+    {
+      "year": 2014,
+      "average_monthly_wage": 3474.75,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 292.32,
+      "bread_kg_per_wage": 642.39,
+      "big_macs_per_wage": 182
+    },
+    {
+      "year": 2015,
+      "average_monthly_wage": 4207.33,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 162.6,
+      "bread_kg_per_wage": 517.22,
+      "big_macs_per_wage": 124
+    },
+    {
+      "year": 2016,
+      "average_monthly_wage": 5187.33,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 203.02,
+      "bread_kg_per_wage": 441.05,
+      "big_macs_per_wage": 133
+    },
+    {
+      "year": 2017,
+      "average_monthly_wage": 7105.42,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 267.16,
+      "bread_kg_per_wage": 450.35,
+      "big_macs_per_wage": 161
+    },
+    {
+      "year": 2018,
+      "average_monthly_wage": 8867.33,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 325.99,
+      "bread_kg_per_wage": 497.05,
+      "big_macs_per_wage": 177
+    },
+    {
+      "year": 2019,
+      "average_monthly_wage": 10503.75,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 406.4,
+      "bread_kg_per_wage": 528.09,
+      "big_macs_per_wage": 184
+    },
+    {
+      "year": 2020,
+      "average_monthly_wage": 11596.6,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 430.21,
+      "bread_kg_per_wage": 549.08,
+      "big_macs_per_wage": 187
+    },
+    {
+      "year": 2021,
+      "average_monthly_wage": 14017.8,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 514.41,
+      "bread_kg_per_wage": 560.03,
+      "big_macs_per_wage": 216
+    },
+    {
+      "year": 2022,
+      "average_monthly_wage": 14857,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 371,
+      "bread_kg_per_wage": 479,
+      "big_macs_per_wage": 161
+    },
+    {
+      "year": 2023,
+      "average_monthly_wage": 17442,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 477,
+      "bread_kg_per_wage": 471,
+      "big_macs_per_wage": 166
+    },
+    {
+      "year": 2024,
+      "average_monthly_wage": 21473,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 532,
+      "bread_kg_per_wage": 510,
+      "big_macs_per_wage": 195
+    },
+    {
+      "year": 2025,
+      "average_monthly_wage": 28337,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 672,
+      "bread_kg_per_wage": 545,
+      "big_macs_per_wage": 210
+    },
+    {
+      "year": 2026,
+      "average_monthly_wage": 30356,
+      "currency": "гривня",
+      "average_monthly_wage_usd": 704,
+      "bread_kg_per_wage": 510,
+      "big_macs_per_wage": 191
+    }
+  ],
+  "meta": {
+    "title": "Середня заробітна плата в Україні за роками (1992–2026) - Free Download",
+    "description": "Середньорічна номінальна щомісячна заробітна плата в Україні з 1992 року в національній валюті та доларах США, а також кількість кілограмів хліба й «Біг-Маків», які можна купити на середню зарплату. Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Середня заробітна плата в Україні за роками (1992–2026) | ListBase",
+    "seo_description": "Download Середня заробітна плата в Україні за роками (1992–2026) — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Середня_заробітна_плата_в_Україні"
+    ]
+  }
+}
