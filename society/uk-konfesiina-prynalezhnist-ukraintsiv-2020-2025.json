@@ -1,0 +1,128 @@
+{
+  "id": "uk-konfesiina-prynalezhnist-ukraintsiv-2020-2025",
+  "name": "Конфесійна приналежність українців за опитуваннями Центру Разумкова (2020–2025)",
+  "title": "Конфесійна приналежність українців за опитуваннями Центру Разумкова (2020–2025)",
+  "description": "Частка (%) дорослого населення України за релігійною приналежністю — православ’я, греко-католицизм, римо-католицизм, протестантизм, інші релігії, «просто християни» та нерелігійні — за опитуваннями Центру Разумкова 2020, 2022, 2024 і 2025 років.",
+  "category": "society",
+  "source": "https://uk.wikipedia.org/wiki/Релігія_в_Україні",
+  "source_url": "https://uk.wikipedia.org/wiki/Релігія_в_Україні",
+  "updated": "2026-11",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "religious_affiliation",
+      "label": "Religious Affiliation",
+      "type": "string"
+    },
+    {
+      "key": "pct_2020",
+      "label": "Pct 2020",
+      "type": "number"
+    },
+    {
+      "key": "pct_2022",
+      "label": "Pct 2022",
+      "type": "number"
+    },
+    {
+      "key": "pct_2024",
+      "label": "Pct 2024",
+      "type": "number"
+    },
+    {
+      "key": "pct_2025",
+      "label": "Pct 2025",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "religious_affiliation": "Православ'я",
+      "pct_2020": 62.3,
+      "pct_2022": 62.7,
+      "pct_2024": 55.4,
+      "pct_2025": 58.3
+    },
+    {
+      "religious_affiliation": "Греко-католицизм",
+      "pct_2020": 9.6,
+      "pct_2022": 10.2,
+      "pct_2024": 11.9,
+      "pct_2025": 11.8
+    },
+    {
+      "religious_affiliation": "Римо-католицизм",
+      "pct_2020": 1.2,
+      "pct_2022": 1.9,
+      "pct_2024": 1,
+      "pct_2025": 1.2
+    },
+    {
+      "religious_affiliation": "Протестантські та Євангелічні Церкви",
+      "pct_2020": 1.5,
+      "pct_2022": 3.7,
+      "pct_2024": 2.5,
+      "pct_2025": 2.6
+    },
+    {
+      "religious_affiliation": "Юдаїзм",
+      "pct_2020": 0.1,
+      "pct_2022": 0.1,
+      "pct_2024": 0.3,
+      "pct_2025": 0
+    },
+    {
+      "religious_affiliation": "Іслам",
+      "pct_2020": 0.5,
+      "pct_2022": 0.2,
+      "pct_2024": 0.1,
+      "pct_2025": 0
+    },
+    {
+      "religious_affiliation": "Буддизм",
+      "pct_2020": 0.3,
+      "pct_2022": 0.2,
+      "pct_2024": 0.1,
+      "pct_2025": 0.1
+    },
+    {
+      "religious_affiliation": "Індуїзм",
+      "pct_2020": 0,
+      "pct_2022": 0.1,
+      "pct_2024": 0,
+      "pct_2025": 0.1
+    },
+    {
+      "religious_affiliation": "Язичництво",
+      "pct_2020": 0,
+      "pct_2022": 0.1,
+      "pct_2024": 0,
+      "pct_2025": 0.2
+    },
+    {
+      "religious_affiliation": "Просто християни",
+      "pct_2020": 8.9,
+      "pct_2022": 8.7,
+      "pct_2024": 9.8,
+      "pct_2025": 10.1
+    },
+    {
+      "religious_affiliation": "Не відносять себе до жодного з релігійних віросповідань",
+      "pct_2020": 15.2,
+      "pct_2022": 11.7,
+      "pct_2024": 18.4,
+      "pct_2025": 15.5
+    }
+  ],
+  "meta": {
+    "title": "Конфесійна приналежність українців за опитуваннями Центру Разумкова (2020–2025) - Free Download",
+    "description": "Частка (%) дорослого населення України за релігійною приналежністю — православ’я, греко-католицизм, римо-католицизм, протестантизм, інші релігії, «просто християни» та нерелігійні — за опитуваннями Центру Разумкова 2020, 2022, 2024 і 2025 років. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Конфесійна приналежність українців за опитуваннями Центру Разумкова (2020–2025) | ListBase",
+    "seo_description": "Download Конфесійна приналежність українців за опитуваннями Центру Разумкова (2020–2025) — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Релігія_в_Україні"
+    ]
+  }
+}

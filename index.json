@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-11-30T02:26:10.498Z",
-  "total_datasets": 532,
-  "total_records": 480786,
+  "generated": "2026-11-30T02:29:31.983Z",
+  "total_datasets": 533,
+  "total_records": 480797,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "sports",
@@ -12279,6 +12279,32 @@
         "xlsx": {
           "name": "uk-etnichnyi-sklad-za-raionamy-2001_UK.xlsx",
           "size": 42008
+        }
+      }
+    },
+    {
+      "id": "uk-konfesiina-prynalezhnist-ukraintsiv-2020-2025",
+      "name": "Конфесійна приналежність українців за опитуваннями Центру Разумкова (2020–2025)",
+      "category": "society",
+      "record_count": 11,
+      "columns": [
+        "religious_affiliation",
+        "pct_2020",
+        "pct_2022",
+        "pct_2024",
+        "pct_2025"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Релігія_в_Україні",
+      "updated": "2026-11",
+      "size": 4785,
+      "files": {
+        "csv": {
+          "name": "uk-konfesiina-prynalezhnist-ukraintsiv-2020-2025_UK.csv",
+          "size": 719
+        },
+        "xlsx": {
+          "name": "uk-konfesiina-prynalezhnist-ukraintsiv-2020-2025_UK.xlsx",
+          "size": 7267
         }
       }
     },
