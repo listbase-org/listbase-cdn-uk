@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-01T02:22:23.879Z",
-  "total_datasets": 535,
-  "total_records": 481221,
+  "generated": "2026-12-01T02:23:16.770Z",
+  "total_datasets": 536,
+  "total_records": 481449,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "transport",
@@ -13472,6 +13472,36 @@
         "xlsx": {
           "name": "uk-istoryko-kulturni-zapovidnyky_UK.xlsx",
           "size": 10730
+        }
+      }
+    },
+    {
+      "id": "uk-kolektyvni-zasoby-rozmishchennia-za-rehionamy",
+      "name": "Колективні засоби розміщення за регіонами України (2015–2024)",
+      "category": "tourism",
+      "record_count": 228,
+      "columns": [
+        "region",
+        "year",
+        "facilities",
+        "hotels",
+        "beds",
+        "hotel_rooms",
+        "guests",
+        "foreign_guests",
+        "overnight_stays"
+      ],
+      "source": "https://data.gov.ua/dataset/afdc873c-4863-4901-8567-cb0ade66f4c7",
+      "updated": "2026-12",
+      "size": 60160,
+      "files": {
+        "csv": {
+          "name": "uk-kolektyvni-zasoby-rozmishchennia-za-rehionamy_UK.csv",
+          "size": 18026
+        },
+        "xlsx": {
+          "name": "uk-kolektyvni-zasoby-rozmishchennia-za-rehionamy_UK.xlsx",
+          "size": 18401
         }
       }
     },
