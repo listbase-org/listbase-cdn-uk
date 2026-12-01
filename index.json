@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-11-30T02:29:31.983Z",
-  "total_datasets": 533,
-  "total_records": 480797,
+  "generated": "2026-12-01T02:22:11.955Z",
+  "total_datasets": 534,
+  "total_records": 480997,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "geography",
@@ -3405,6 +3405,40 @@
         "xlsx": {
           "name": "uk-pyvovarni-ukrainy_UK.xlsx",
           "size": 10433
+        }
+      }
+    },
+    {
+      "id": "uk-spozhyvannia-produktiv-kharchuvannia-na-osobu",
+      "name": "Споживання основних продуктів харчування на одну особу за регіонами України (2014–2021)",
+      "category": "food",
+      "record_count": 200,
+      "columns": [
+        "region",
+        "year",
+        "meat_kg",
+        "milk_products_kg",
+        "eggs_pcs",
+        "fish_kg",
+        "sugar_kg",
+        "vegetable_oil_kg",
+        "potatoes_kg",
+        "vegetables_kg",
+        "fruits_berries_kg",
+        "bread_products_kg",
+        "daily_kcal"
+      ],
+      "source": "https://data.gov.ua/dataset/5df486f2-8797-4b89-9b01-769ad7f2397c",
+      "updated": "2026-12",
+      "size": 79940,
+      "files": {
+        "csv": {
+          "name": "uk-spozhyvannia-produktiv-kharchuvannia-na-osobu_UK.csv",
+          "size": 21912
+        },
+        "xlsx": {
+          "name": "uk-spozhyvannia-produktiv-kharchuvannia-na-osobu_UK.xlsx",
+          "size": 19967
         }
       }
     },
