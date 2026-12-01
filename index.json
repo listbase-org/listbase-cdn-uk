@@ -1,12 +1,12 @@
 {
   "lang": "uk",
-  "generated": "2026-12-01T02:22:11.955Z",
-  "total_datasets": 534,
-  "total_records": 480997,
+  "generated": "2026-12-01T02:22:23.879Z",
+  "total_datasets": 535,
+  "total_records": 481221,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "culture",
@@ -272,6 +272,37 @@
         "xlsx": {
           "name": "uk-sorty-tsybuli-reiestr_UK.xlsx",
           "size": 10778
+        }
+      }
+    },
+    {
+      "id": "uk-urozhainist-silskohospodarskykh-kultur-za-rehionamy",
+      "name": "Урожайність сільськогосподарських культур за регіонами України (2015–2023)",
+      "category": "agriculture",
+      "record_count": 224,
+      "columns": [
+        "region",
+        "year",
+        "grain_legumes_c_per_ha",
+        "sugar_beet_c_per_ha",
+        "sunflower_c_per_ha",
+        "soy_c_per_ha",
+        "rapeseed_c_per_ha",
+        "potatoes_c_per_ha",
+        "vegetables_c_per_ha",
+        "fruits_berries_c_per_ha"
+      ],
+      "source": "https://data.gov.ua/dataset/e1b16ae7-9ab0-45e8-99c4-4cce58f0e60c",
+      "updated": "2026-12",
+      "size": 81660,
+      "files": {
+        "csv": {
+          "name": "uk-urozhainist-silskohospodarskykh-kultur-za-rehionamy_UK.csv",
+          "size": 19623
+        },
+        "xlsx": {
+          "name": "uk-urozhainist-silskohospodarskykh-kultur-za-rehionamy_UK.xlsx",
+          "size": 18339
         }
       }
     },
