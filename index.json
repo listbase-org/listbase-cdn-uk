@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-01T02:23:16.770Z",
-  "total_datasets": 536,
-  "total_records": 481449,
+  "generated": "2026-12-02T02:31:43.864Z",
+  "total_datasets": 537,
+  "total_records": 481463,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "language",
@@ -5302,6 +5302,34 @@
         "xlsx": {
           "name": "uk-koatuu_UK.xlsx",
           "size": 2976927
+        }
+      }
+    },
+    {
+      "id": "uk-koroli-rusi",
+      "name": "Королі Русі",
+      "category": "history",
+      "record_count": 14,
+      "columns": [
+        "number",
+        "dynasty",
+        "name",
+        "life_years",
+        "title",
+        "coronation_or_title_since",
+        "other_titles"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Королі_Русі",
+      "updated": "2026-12",
+      "size": 8097,
+      "files": {
+        "csv": {
+          "name": "uk-koroli-rusi_UK.csv",
+          "size": 3695
+        },
+        "xlsx": {
+          "name": "uk-koroli-rusi_UK.xlsx",
+          "size": 8488
         }
       }
     },

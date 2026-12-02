@@ -1,0 +1,187 @@
+{
+  "id": "uk-koroli-rusi",
+  "name": "Королі Русі",
+  "title": "Королі Русі",
+  "description": "Правителі, які носили титул короля Русі або володаря Руської землі, — від Ізяслава Ярославича й Романовичів до Владислава II Ягайла: династія, роки життя, титул, коронація (початок вживання титулу) та інші титули.",
+  "category": "history",
+  "source": "https://uk.wikipedia.org/wiki/Королі_Русі",
+  "source_url": "https://uk.wikipedia.org/wiki/Королі_Русі",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "dynasty",
+      "label": "Dynasty",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "life_years",
+      "label": "Life Years",
+      "type": "string"
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "string"
+    },
+    {
+      "key": "coronation_or_title_since",
+      "label": "Coronation Or Title Since",
+      "type": "string"
+    },
+    {
+      "key": "other_titles",
+      "label": "Other Titles",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": 1,
+      "dynasty": "Рюриковичі",
+      "name": "Ізяслав Ярославич",
+      "life_years": "1024 — 3 жовтня 1078",
+      "title": "Rex Ruscorum",
+      "coronation_or_title_since": "17 квітня 1075",
+      "other_titles": "Великий князь київський (1054—1068, 1069—1073, 1077—1078). Князь турівський (1042—1052) і новгородський (1052—1054)"
+    },
+    {
+      "number": 2,
+      "dynasty": "Рюриковичі",
+      "name": "Ярополк Ізяславич",
+      "life_years": "бл.1043 — 22 листопада 1086",
+      "title": "",
+      "coronation_or_title_since": "17 квітня 1075",
+      "other_titles": "Князь полоцький (1071), вишгородський (1077—1078), турівський і волинський (1078—1086)"
+    },
+    {
+      "number": 3,
+      "dynasty": "Рюриковичі (Романовичі)",
+      "name": "Данило Романович",
+      "life_years": "1201 — 1264",
+      "title": "Regi Ruthenorum",
+      "coronation_or_title_since": "1253",
+      "other_titles": "Король Київської Русі, Князь галицький (1205—1264, з перервами), волинський (1205—1208, 1215—1238)."
+    },
+    {
+      "number": 4,
+      "dynasty": "Рюриковичі (Романовичі)",
+      "name": "Лев I Данилович",
+      "life_years": "бл.1228 — 1301",
+      "title": "",
+      "coronation_or_title_since": "невідомо",
+      "other_titles": "Князь перемишльський (бл. 1240—1269), белзький (після 1245—1269) і галицький (1264 — бл. 1301)"
+    },
+    {
+      "number": 5,
+      "dynasty": "Рюриковичі (Романовичі)",
+      "name": "Юрій I Львович",
+      "life_years": "24 квітня 1252 — 18 березня 1308/1315",
+      "title": "Regis Rusie, Princeps Ladimerie",
+      "coronation_or_title_since": "1301 (?)",
+      "other_titles": "Князь белзький (1264—1301), галицький і волинський (1301—1308/1315)"
+    },
+    {
+      "number": 6,
+      "dynasty": "Рюриковичі (Романовичі)",
+      "name": "Андрій Юрійович",
+      "life_years": "1289 — 1323",
+      "title": "Duces totius Terrae Russiae, Galiciae et Ladimiriae",
+      "coronation_or_title_since": "невідомо",
+      "other_titles": "Князь галицько-волинський (1308/1315—1323)"
+    },
+    {
+      "number": 6,
+      "dynasty": "Рюриковичі (Романовичі)",
+      "name": "Лев II Юрійович",
+      "life_years": "бл.1290 — 1323",
+      "title": "Duces totius Terrae Russiae, Galiciae et Ladimiriae",
+      "coronation_or_title_since": "невідомо",
+      "other_titles": "Князь галицько-волинський (1308/1315—1323)"
+    },
+    {
+      "number": 7,
+      "dynasty": "Мазовецькі П'ясти",
+      "name": "Юрій II Болеслав",
+      "life_years": "1314 — 1340",
+      "title": "Dux terrae Russiae, Galiciae et Ladomiriae",
+      "coronation_or_title_since": "невідомо",
+      "other_titles": "Король Русі, Князь галицько-волинський (1323/1325—1340)"
+    },
+    {
+      "number": 8,
+      "dynasty": "Гедиміновичі",
+      "name": "Любарт-Дмитро Гедимінович",
+      "life_years": "1312 — 4 серпня 1383",
+      "title": "",
+      "coronation_or_title_since": "1340",
+      "other_titles": "Великий князь волинський (1340—1383) та галицький (1340—1349, 1353—1354, 1376—1377)"
+    },
+    {
+      "number": 9,
+      "dynasty": "П'ясти",
+      "name": "Казимир III Великий",
+      "life_years": "30 квітня 1310 — 5 листопада 1370",
+      "title": "Rex Polonie et Russie",
+      "coronation_or_title_since": "1356",
+      "other_titles": "Король Польщі (1333—1370)"
+    },
+    {
+      "number": 10,
+      "dynasty": "Анжу",
+      "name": "Людовик Угорський",
+      "life_years": "5 березня 1326 — 10 вересня 1382",
+      "title": "",
+      "coronation_or_title_since": "невідомо",
+      "other_titles": "Король Угорщини та Хорватії (1342—1382), король Польщі (1370—1382)"
+    },
+    {
+      "number": 11,
+      "dynasty": "Анжу",
+      "name": "Марія Угорська",
+      "life_years": "1371 — 1395",
+      "title": "",
+      "coronation_or_title_since": "невідомо",
+      "other_titles": "Королева Угорщини та Хорватії (1382—1385) (1386—1395)"
+    },
+    {
+      "number": 12,
+      "dynasty": "Анжу",
+      "name": "Ядвіга Анжуйська",
+      "life_years": "1374 — 17 липня 1399",
+      "title": "Dei gracia Regina Polonie nec non … Russieque domina et heres etc.",
+      "coronation_or_title_since": "1387",
+      "other_titles": "Король (королева) Польщі (1384—1399)"
+    },
+    {
+      "number": 13,
+      "dynasty": "Гедиміновичі",
+      "name": "Владислав II Ягайло",
+      "life_years": "1362 — 1 червня 1434",
+      "title": "Dei gracia Rex Polonie, nec non terrarum Cracovie, Sandomirie, Siradie, Lancicie, Cuyauie, Lituanie princeps supremus, Pomeranie, Russieque dominus et heres, etc.",
+      "coronation_or_title_since": "1387",
+      "other_titles": "Великий князь литовський (1377—1381, 1382—1386) і польський король (1386—1434)"
+    }
+  ],
+  "meta": {
+    "title": "Королі Русі - Free Download",
+    "description": "Правителі, які носили титул короля Русі або володаря Руської землі, — від Ізяслава Ярославича й Романовичів до Владислава II Ягайла: династія, роки життя, титул, коронація (початок вживання титулу) та інші титули. Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Королі Русі | ListBase",
+    "seo_description": "Download Королі Русі — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Королі_Русі"
+    ]
+  }
+}
