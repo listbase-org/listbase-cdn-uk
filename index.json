@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-02T02:31:43.864Z",
-  "total_datasets": 537,
-  "total_records": 481463,
+  "generated": "2026-12-02T02:31:54.893Z",
+  "total_datasets": 538,
+  "total_records": 481478,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "politics",
@@ -6001,6 +6001,36 @@
         "xlsx": {
           "name": "uk-narodni-muzychni-instrumenty_UK.xlsx",
           "size": 9680
+        }
+      }
+    },
+    {
+      "id": "uk-premiia-yuna-peremozhtsi",
+      "name": "Музична премія YUNA — переможці основних категорій",
+      "category": "music",
+      "record_count": 15,
+      "columns": [
+        "ceremony",
+        "date_and_venue",
+        "broadcast_date_and_channel",
+        "best_album",
+        "best_song",
+        "best_male_artist",
+        "best_female_artist",
+        "most_nominations",
+        "most_awards"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/YUNA",
+      "updated": "2026-12",
+      "size": 10409,
+      "files": {
+        "csv": {
+          "name": "uk-premiia-yuna-peremozhtsi_UK.csv",
+          "size": 4021
+        },
+        "xlsx": {
+          "name": "uk-premiia-yuna-peremozhtsi_UK.xlsx",
+          "size": 8691
         }
       }
     },

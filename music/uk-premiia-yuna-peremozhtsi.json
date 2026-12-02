@@ -1,0 +1,236 @@
+{
+  "id": "uk-premiia-yuna-peremozhtsi",
+  "name": "Музична премія YUNA — переможці основних категорій",
+  "title": "Музична премія YUNA — переможці основних категорій",
+  "description": "Церемонії національної музичної премії YUNA: дата й місце проведення, телетрансляція, переможці в категоріях «Найкращий альбом», «Найкраща пісня», «Найкращий виконавець», «Найкраща виконавиця» та лідери за номінаціями й нагородами.",
+  "category": "music",
+  "source": "https://uk.wikipedia.org/wiki/YUNA",
+  "source_url": "https://uk.wikipedia.org/wiki/YUNA",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "ceremony",
+      "label": "Ceremony",
+      "type": "string"
+    },
+    {
+      "key": "date_and_venue",
+      "label": "Date And Venue",
+      "type": "string"
+    },
+    {
+      "key": "broadcast_date_and_channel",
+      "label": "Broadcast Date And Channel",
+      "type": "string"
+    },
+    {
+      "key": "best_album",
+      "label": "Best Album",
+      "type": "string"
+    },
+    {
+      "key": "best_song",
+      "label": "Best Song",
+      "type": "string"
+    },
+    {
+      "key": "best_male_artist",
+      "label": "Best Male Artist",
+      "type": "string"
+    },
+    {
+      "key": "best_female_artist",
+      "label": "Best Female Artist",
+      "type": "string"
+    },
+    {
+      "key": "most_nominations",
+      "label": "Most Nominations",
+      "type": "string"
+    },
+    {
+      "key": "most_awards",
+      "label": "Most Awards",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ceremony": "1-ша",
+      "date_and_venue": "8 лютого 2011 Палац «Україна»",
+      "broadcast_date_and_channel": "12 лютого 2011 Інтер",
+      "best_album": "«Музіка» (Воплі Відоплясова)",
+      "best_song": "«Весна» (Воплі Відоплясова)",
+      "best_male_artist": "Олександр Пономарьов",
+      "best_female_artist": "Ірина Білик",
+      "most_nominations": "7 (Ірина Білик)",
+      "most_awards": "3 (Воплі Відоплясова)"
+    },
+    {
+      "ceremony": "2-га",
+      "date_and_venue": "15 березня 2013 Палац «Україна»",
+      "broadcast_date_and_channel": "17 березня 2013 Інтер",
+      "best_album": "«Co’n’dorn» (Іван Дорн)",
+      "best_song": "«Около тебя» (Йолка)",
+      "best_male_artist": "Іван Дорн",
+      "best_female_artist": "Йолка",
+      "most_nominations": "5 (Іван Дорн, Святослав Вакарчук)",
+      "most_awards": "2 (Іван Дорн, Йолка, Андрій Хливнюк, The Hardkiss)"
+    },
+    {
+      "ceremony": "3-тя",
+      "date_and_venue": "25 березня 2014 Палац «Україна»",
+      "broadcast_date_and_channel": "29 березня 2013 Інтер",
+      "best_album": "«Земля» (Океан Ельзи)",
+      "best_song": "40 градусов (Loboda)",
+      "best_male_artist": "Іван Дорн",
+      "best_female_artist": "Тіна Кароль",
+      "most_nominations": "8 (Океан Ельзи)",
+      "most_awards": "4 (Океан Ельзи)"
+    },
+    {
+      "ceremony": "4-та",
+      "date_and_venue": "25 березня 2015 Палац «Україна»",
+      "broadcast_date_and_channel": "28 березня Інтер",
+      "best_album": "«Stones and Honey» (The Hardkiss)",
+      "best_song": "«Stones» (The Hardkiss)",
+      "best_male_artist": "Іван Дорн",
+      "best_female_artist": "Тіна Кароль",
+      "most_nominations": "6 (The Hardkiss)",
+      "most_awards": "2 (The Hardkiss)"
+    },
+    {
+      "ceremony": "5-та",
+      "date_and_venue": "25 лютого 2016 Палац «Україна»",
+      "broadcast_date_and_channel": "28 лютого 2016 Новий канал",
+      "best_album": "«Подих» (Джамала)",
+      "best_song": "«Злива» (Джамала)",
+      "best_male_artist": "Джамала",
+      "best_female_artist": "Джамала",
+      "most_nominations": "7 (Потап: Потап и Настя / Mozgi)",
+      "most_awards": "4 (Джамала)"
+    },
+    {
+      "ceremony": "6-та",
+      "date_and_venue": "21 лютого 2017 Палац «Україна»",
+      "broadcast_date_and_channel": "21 лютого 2017 M1",
+      "best_album": "«Звучит» (Monatik)",
+      "best_song": "«1944» (Джамала)",
+      "best_male_artist": "Джамала",
+      "best_female_artist": "Джамала",
+      "most_nominations": "6 (Monatik)",
+      "most_awards": "3 (Джамала)"
+    },
+    {
+      "ceremony": "7-ма",
+      "date_and_venue": "26 лютого 2018 Палац «Україна»",
+      "broadcast_date_and_channel": "26 лютого 2018 Прямий",
+      "best_album": "«H2Lo» (Loboda)",
+      "best_song": "«Тает лёд» (Грибы)",
+      "best_male_artist": "Monatik",
+      "best_female_artist": "Тіна Кароль",
+      "most_nominations": "6 (The Hardkiss)",
+      "most_awards": "3 (Monatik)"
+    },
+    {
+      "ceremony": "8-ма",
+      "date_and_venue": "22 березня 2019 Палац «Україна»",
+      "broadcast_date_and_channel": "29 березня 2019 1+1",
+      "best_album": "«Залізна ластівка» (The Hardkiss)",
+      "best_song": "«Плакала» (Kazka)",
+      "best_male_artist": "Monatik",
+      "best_female_artist": "Джамала",
+      "most_nominations": "7 (Maruv)",
+      "most_awards": "4 (Maruv)"
+    },
+    {
+      "ceremony": "9-та",
+      "date_and_venue": "9 липня 2020",
+      "broadcast_date_and_channel": "-",
+      "best_album": "«Love it ритм» (Monatik)",
+      "best_song": "«Дим» (Время и Стекло)",
+      "best_male_artist": "Monatik",
+      "best_female_artist": "NK",
+      "most_nominations": "6 (Alyona Alyona)",
+      "most_awards": "5 (Monatik)"
+    },
+    {
+      "ceremony": "10-та",
+      "date_and_venue": "12 травня 2021 Палац «Україна»",
+      "broadcast_date_and_channel": "12 травня 2021 M1",
+      "best_album": "«13 Waves» (Tvorchi)",
+      "best_song": "«Дежавю» (Артем Пивоваров)",
+      "best_male_artist": "Monatik",
+      "best_female_artist": "Alyona Alyona",
+      "most_nominations": "10 (The Hardkiss)",
+      "most_awards": "5 (The Hardkiss)"
+    },
+    {
+      "ceremony": "11-та",
+      "date_and_venue": "17 липня 2022",
+      "broadcast_date_and_channel": "-",
+      "best_album": "«Жива і не залізна» (The Hardkiss)",
+      "best_song": "«Гуси» (Wellboy)",
+      "best_male_artist": "Артем Пивоваров",
+      "best_female_artist": "NK",
+      "most_nominations": "7 (Kalush)",
+      "most_awards": "3 (Monatik)"
+    },
+    {
+      "ceremony": "12-та",
+      "date_and_venue": "18 квітня 2023",
+      "broadcast_date_and_channel": "-",
+      "best_album": "Категорії не вручалися",
+      "best_song": "Категорії не вручалися",
+      "best_male_artist": "Категорії не вручалися",
+      "best_female_artist": "Категорії не вручалися",
+      "most_nominations": "Категорії не вручалися",
+      "most_awards": "Категорії не вручалися"
+    },
+    {
+      "ceremony": "13-та",
+      "date_and_venue": "23 травня 2024 МЦКМ",
+      "broadcast_date_and_channel": "22 червня 2024 M1",
+      "best_album": "«QIRIM» (Джамала)",
+      "best_song": "«Фортеця Бахмут» (Антитіла)",
+      "best_male_artist": "Артем Пивоваров",
+      "best_female_artist": "Kola",
+      "most_nominations": "6 (Kola)",
+      "most_awards": "3 (Антитіла)"
+    },
+    {
+      "ceremony": "14-та",
+      "date_and_venue": "23 квітня 2025 МЦКМ",
+      "broadcast_date_and_channel": "22 червня 2025 Суспільне Культура",
+      "best_album": "«Той день» (Океан Ельзи)",
+      "best_song": "«Teresa & Maria» (Alyona Alyona & Jerry Heil)",
+      "best_male_artist": "Артем Пивоваров",
+      "best_female_artist": "Kola",
+      "most_nominations": "6 (Артем Пивоваров)",
+      "most_awards": "3 (Океан Ельзи / Monatik)"
+    },
+    {
+      "ceremony": "15-та",
+      "date_and_venue": "15 квітня 2026 Палац «Україна»",
+      "broadcast_date_and_channel": "25 квітня 2026 M1",
+      "best_album": "«Nova Era» (The Maneken)",
+      "best_song": "«Смарагдове небо» (Drevo)",
+      "best_male_artist": "Артем Пивоваров",
+      "best_female_artist": "Альона Омаргалієва",
+      "most_nominations": "7 (Jerry Heil)",
+      "most_awards": "2 (Артем Пивоваров / Jerry Heil / Кажанна)"
+    }
+  ],
+  "meta": {
+    "title": "Музична премія YUNA — переможці основних категорій - Free Download",
+    "description": "Церемонії національної музичної премії YUNA: дата й місце проведення, телетрансляція, переможці в категоріях «Найкращий альбом», «Найкраща пісня», «Найкращий виконавець», «Найкраща виконавиця» та лідери за номінаціями й нагородами. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Музична премія YUNA — переможці основних категорій | ListBase",
+    "seo_description": "Download Музична премія YUNA — переможці основних категорій — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/YUNA"
+    ]
+  }
+}
