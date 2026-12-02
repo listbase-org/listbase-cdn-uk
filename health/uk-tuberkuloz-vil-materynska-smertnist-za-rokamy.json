@@ -1,0 +1,156 @@
+{
+  "id": "uk-tuberkuloz-vil-materynska-smertnist-za-rokamy",
+  "name": "Захворюваність на туберкульоз і ВІЛ та материнська смертність в Україні (2015–2023)",
+  "title": "Захворюваність на туберкульоз і ВІЛ та материнська смертність в Україні (2015–2023)",
+  "description": "Кількість уперше виявлених хворих на активний туберкульоз і ВІЛ (на 100 тис. населення, ВІЛ — також за статтю) та кількість випадків материнської смерті на 100 тис. живонароджених (усього, міська й сільська місцевість) за роками — показники ЦСР Держстату.",
+  "category": "health",
+  "source": "https://data.gov.ua/dataset/d1609e25-e304-4aaa-a1c9-218835dbcefd",
+  "source_url": "https://data.gov.ua/dataset/d1609e25-e304-4aaa-a1c9-218835dbcefd",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "tb_new_cases_per_100k",
+      "label": "Tb New Cases Per 100k",
+      "type": "number"
+    },
+    {
+      "key": "hiv_new_cases_per_100k",
+      "label": "Hiv New Cases Per 100k",
+      "type": "number"
+    },
+    {
+      "key": "hiv_new_cases_women_per_100k",
+      "label": "Hiv New Cases Women Per 100k",
+      "type": "number"
+    },
+    {
+      "key": "hiv_new_cases_men_per_100k",
+      "label": "Hiv New Cases Men Per 100k",
+      "type": "number"
+    },
+    {
+      "key": "maternal_deaths_per_100k_live_births",
+      "label": "Maternal Deaths Per 100k Live Births",
+      "type": "number"
+    },
+    {
+      "key": "maternal_deaths_urban",
+      "label": "Maternal Deaths Urban",
+      "type": "number"
+    },
+    {
+      "key": "maternal_deaths_rural",
+      "label": "Maternal Deaths Rural",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2015,
+      "tb_new_cases_per_100k": 55.9,
+      "hiv_new_cases_per_100k": 37,
+      "hiv_new_cases_women_per_100k": 23.8,
+      "hiv_new_cases_men_per_100k": 38,
+      "maternal_deaths_per_100k_live_births": 15.1,
+      "maternal_deaths_urban": 15.4,
+      "maternal_deaths_rural": 14.4
+    },
+    {
+      "year": 2016,
+      "tb_new_cases_per_100k": 54.7,
+      "hiv_new_cases_per_100k": 37,
+      "hiv_new_cases_women_per_100k": 25.8,
+      "hiv_new_cases_men_per_100k": 42.8,
+      "maternal_deaths_per_100k_live_births": 12.6,
+      "maternal_deaths_urban": 13.1,
+      "maternal_deaths_rural": 11.6
+    },
+    {
+      "year": 2017,
+      "tb_new_cases_per_100k": 51.9,
+      "hiv_new_cases_per_100k": 40.6,
+      "hiv_new_cases_women_per_100k": 30.7,
+      "hiv_new_cases_men_per_100k": 52.3,
+      "maternal_deaths_per_100k_live_births": 9.1,
+      "maternal_deaths_urban": 6.3,
+      "maternal_deaths_rural": 14.3
+    },
+    {
+      "year": 2018,
+      "tb_new_cases_per_100k": 50.5,
+      "hiv_new_cases_per_100k": 40.8,
+      "hiv_new_cases_women_per_100k": 29.9,
+      "hiv_new_cases_men_per_100k": 53.7,
+      "maternal_deaths_per_100k_live_births": 12.5,
+      "maternal_deaths_urban": 13.2,
+      "maternal_deaths_rural": 11.2
+    },
+    {
+      "year": 2019,
+      "tb_new_cases_per_100k": 49.2,
+      "hiv_new_cases_per_100k": 42.6,
+      "hiv_new_cases_women_per_100k": 33.4,
+      "hiv_new_cases_men_per_100k": 60.2,
+      "maternal_deaths_per_100k_live_births": 14.9,
+      "maternal_deaths_urban": 15.3,
+      "maternal_deaths_rural": 14.1
+    },
+    {
+      "year": 2020,
+      "tb_new_cases_per_100k": 34.3,
+      "hiv_new_cases_per_100k": 41.1,
+      "hiv_new_cases_women_per_100k": 28.2,
+      "hiv_new_cases_men_per_100k": 56.2,
+      "maternal_deaths_per_100k_live_births": 18.7,
+      "maternal_deaths_urban": 16.4,
+      "maternal_deaths_rural": 23
+    },
+    {
+      "year": 2021,
+      "tb_new_cases_per_100k": 35.5,
+      "hiv_new_cases_per_100k": 40.6,
+      "hiv_new_cases_women_per_100k": 27.3,
+      "hiv_new_cases_men_per_100k": 55.9,
+      "maternal_deaths_per_100k_live_births": 42.7,
+      "maternal_deaths_urban": 39.9,
+      "maternal_deaths_rural": 47.6
+    },
+    {
+      "year": 2022,
+      "tb_new_cases_per_100k": 36.7,
+      "hiv_new_cases_per_100k": 29.8,
+      "hiv_new_cases_women_per_100k": 18.6,
+      "hiv_new_cases_men_per_100k": 42.6,
+      "maternal_deaths_per_100k_live_births": "",
+      "maternal_deaths_urban": "",
+      "maternal_deaths_rural": ""
+    },
+    {
+      "year": 2023,
+      "tb_new_cases_per_100k": 39.1,
+      "hiv_new_cases_per_100k": 28.4,
+      "hiv_new_cases_women_per_100k": "",
+      "hiv_new_cases_men_per_100k": 39.8,
+      "maternal_deaths_per_100k_live_births": "",
+      "maternal_deaths_urban": "",
+      "maternal_deaths_rural": ""
+    }
+  ],
+  "meta": {
+    "title": "Захворюваність на туберкульоз і ВІЛ та материнська смертність в Україні (2015–2023) - Free Download",
+    "description": "Кількість уперше виявлених хворих на активний туберкульоз і ВІЛ (на 100 тис. населення, ВІЛ — також за статтю) та кількість випадків материнської смерті на 100 тис. живонароджених (усього, міська й сільська місцевість) за роками — показники ЦСР Держстату. Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Захворюваність на туберкульоз і ВІЛ та материнська смертність в Україні (2015–2023) | ListBase",
+    "seo_description": "Download Захворюваність на туберкульоз і ВІЛ та материнська смертність в Україні (2015–2023) — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.gov.ua/dataset/d1609e25-e304-4aaa-a1c9-218835dbcefd"
+    ]
+  }
+}

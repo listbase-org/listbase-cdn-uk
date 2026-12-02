@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-02T02:31:54.893Z",
-  "total_datasets": 538,
-  "total_records": 481478,
+  "generated": "2026-12-02T02:32:06.194Z",
+  "total_datasets": 539,
+  "total_records": 481487,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "history",
@@ -5184,6 +5184,35 @@
         "xlsx": {
           "name": "uk-smertnist-naselennia_UK.xlsx",
           "size": 7727
+        }
+      }
+    },
+    {
+      "id": "uk-tuberkuloz-vil-materynska-smertnist-za-rokamy",
+      "name": "Захворюваність на туберкульоз і ВІЛ та материнська смертність в Україні (2015–2023)",
+      "category": "health",
+      "record_count": 9,
+      "columns": [
+        "year",
+        "tb_new_cases_per_100k",
+        "hiv_new_cases_per_100k",
+        "hiv_new_cases_women_per_100k",
+        "hiv_new_cases_men_per_100k",
+        "maternal_deaths_per_100k_live_births",
+        "maternal_deaths_urban",
+        "maternal_deaths_rural"
+      ],
+      "source": "https://data.gov.ua/dataset/d1609e25-e304-4aaa-a1c9-218835dbcefd",
+      "updated": "2026-12",
+      "size": 6295,
+      "files": {
+        "csv": {
+          "name": "uk-tuberkuloz-vil-materynska-smertnist-za-rokamy_UK.csv",
+          "size": 671
+        },
+        "xlsx": {
+          "name": "uk-tuberkuloz-vil-materynska-smertnist-za-rokamy_UK.xlsx",
+          "size": 7230
         }
       }
     },
