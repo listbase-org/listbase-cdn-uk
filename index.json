@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-02T02:32:06.194Z",
-  "total_datasets": 539,
-  "total_records": 481487,
+  "generated": "2026-12-03T02:25:48.715Z",
+  "total_datasets": 540,
+  "total_records": 481523,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tech",
@@ -12687,6 +12687,34 @@
         "xlsx": {
           "name": "uk-chempiony-ukrainy-z-futbolu_UK.xlsx",
           "size": 9322
+        }
+      }
+    },
+    {
+      "id": "uk-chempiony-ukrainy-z-futzalu",
+      "name": "Чемпіони України з футзалу",
+      "category": "sports",
+      "record_count": 36,
+      "columns": [
+        "season",
+        "champion",
+        "runner_up",
+        "third_place",
+        "top_scorer",
+        "top_scorer_goals",
+        "clubs"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Чемпіонат_України_з_футзалу",
+      "updated": "2026-12",
+      "size": 15075,
+      "files": {
+        "csv": {
+          "name": "uk-chempiony-ukrainy-z-futzalu_UK.csv",
+          "size": 7404
+        },
+        "xlsx": {
+          "name": "uk-chempiony-ukrainy-z-futzalu_UK.xlsx",
+          "size": 9238
         }
       }
     },

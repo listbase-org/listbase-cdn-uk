@@ -1,0 +1,385 @@
+{
+  "id": "uk-chempiony-ukrainy-z-futzalu",
+  "name": "Чемпіони України з футзалу",
+  "title": "Чемпіони України з футзалу",
+  "description": "Призери чемпіонату України з футзалу за всі сезони з 1990 року: чемпіон, друге і третє місця, найкращий бомбардир (кількість голів) та кількість клубів-учасників.",
+  "category": "sports",
+  "source": "https://uk.wikipedia.org/wiki/Чемпіонат_України_з_футзалу",
+  "source_url": "https://uk.wikipedia.org/wiki/Чемпіонат_України_з_футзалу",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "season",
+      "label": "Season",
+      "type": "number"
+    },
+    {
+      "key": "champion",
+      "label": "Champion",
+      "type": "string"
+    },
+    {
+      "key": "runner_up",
+      "label": "Runner Up",
+      "type": "string"
+    },
+    {
+      "key": "third_place",
+      "label": "Third Place",
+      "type": "string"
+    },
+    {
+      "key": "top_scorer",
+      "label": "Top Scorer",
+      "type": "string"
+    },
+    {
+      "key": "top_scorer_goals",
+      "label": "Top Scorer Goals",
+      "type": "number"
+    },
+    {
+      "key": "clubs",
+      "label": "Clubs",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "season": "1990",
+      "champion": "«Механізатор» (Дніпропетровськ)",
+      "runner_up": "«Металург» (Світловодськ)",
+      "third_place": "«Факел» (Львів)",
+      "top_scorer": "Руслан Гресько («Факел»)",
+      "top_scorer_goals": 7,
+      "clubs": 5
+    },
+    {
+      "season": "1991",
+      "champion": "«Механізатор» (Дніпропетровськ)",
+      "runner_up": "ДХТУ (Харків)",
+      "third_place": "«Агроуніверситет» (Дніпропетровськ)",
+      "top_scorer": "Олександр Яценко («Авіатор»)",
+      "top_scorer_goals": "",
+      "clubs": 40
+    },
+    {
+      "season": "1992",
+      "champion": "«Надія» (Запоріжжя)",
+      "runner_up": "«Механізатор» (Дніпропетровськ)",
+      "third_place": "«Орбіта» (Запоріжжя)",
+      "top_scorer": "Олександр Яценко («Надія»)",
+      "top_scorer_goals": 28,
+      "clubs": 13
+    },
+    {
+      "season": "1993/94",
+      "champion": "«Слід» (Київ)",
+      "runner_up": "«Надія» (Запоріжжя)",
+      "third_place": "«Ніке» (Дніпропетровськ)",
+      "top_scorer": "Віктор Бакум («Авангард»)",
+      "top_scorer_goals": 56,
+      "clubs": 16
+    },
+    {
+      "season": "1994/95",
+      "champion": "«Механізатор» (Дніпропетровськ)",
+      "runner_up": "«Гірник» (Красногорівка)",
+      "third_place": "«Надія» (Запоріжжя)",
+      "top_scorer": "Ігор Москвичов («Гірник»)",
+      "top_scorer_goals": 60,
+      "clubs": 14
+    },
+    {
+      "season": "1995/96",
+      "champion": "«Локомотив» (Одеса)",
+      "runner_up": "«Механізатор» (Дніпропетровськ)",
+      "third_place": "«Дніпроспецсталь» (Запоріжжя)",
+      "top_scorer": "Олександр Яценко («Надія»)",
+      "top_scorer_goals": 59,
+      "clubs": 15
+    },
+    {
+      "season": "1996/97",
+      "champion": "«Локомотив» (Одеса)",
+      "runner_up": "«Інтеркас» (Київ)",
+      "third_place": "«Дніпроспецсталь» (Запоріжжя)",
+      "top_scorer": "Олександр Яценко («Надія»)",
+      "top_scorer_goals": 48,
+      "clubs": 14
+    },
+    {
+      "season": "1997/98",
+      "champion": "«Локомотив» (Одеса)",
+      "runner_up": "«Інтеркас» (Київ)",
+      "third_place": "«Віннер Форд-Університет» (Запоріжжя)",
+      "top_scorer": "Сергій Корідзе («Локомотив» (Одеса))",
+      "top_scorer_goals": 51,
+      "clubs": 15
+    },
+    {
+      "season": "1998/99",
+      "champion": "«Інтеркас» (Київ)",
+      "runner_up": "«Віннер Форд-Університет» (Запоріжжя)",
+      "third_place": "«Запоріжкокс» (Запоріжжя)",
+      "top_scorer": "Ігор Москвичов («Віннер Форд-Університет»)",
+      "top_scorer_goals": 52,
+      "clubs": 15
+    },
+    {
+      "season": "1999/00",
+      "champion": "«Інтеркас» (Київ)",
+      "runner_up": "«Запоріжкокс» (Запоріжжя)",
+      "third_place": "«Дніпроспецсталь» (Запоріжжя)",
+      "top_scorer": "Сергій Корідзе («Інтеркас»)",
+      "top_scorer_goals": 80,
+      "clubs": 14
+    },
+    {
+      "season": "2000/01",
+      "champion": "«Уніспорт-Будстар»",
+      "runner_up": "«ІнтерКрАЗ» (Київ)",
+      "third_place": "«Дніпроспецсталь» (Запоріжжя)",
+      "top_scorer": "Ігор Москвичов («Запоріжкокс»)",
+      "top_scorer_goals": 34,
+      "clubs": 12
+    },
+    {
+      "season": "2001/02",
+      "champion": "МФК «Шахтар» (Донецьк)",
+      "runner_up": "«ІнтерКрАЗ» (Київ)",
+      "third_place": "«Дніпроспецсталь» (Запоріжжя)",
+      "top_scorer": "Ігор Москвичов (МФК «Шахтар»)",
+      "top_scorer_goals": 45,
+      "clubs": 9
+    },
+    {
+      "season": "2002/03",
+      "champion": "«ІнтерКрАЗ» (Київ)",
+      "runner_up": "МФК «Шахтар» (Донецьк)",
+      "third_place": "«Дніпроспецсталь» (Запоріжжя)",
+      "top_scorer": "Ігор Москвичов (МФК «Шахтар»)",
+      "top_scorer_goals": 41,
+      "clubs": 9
+    },
+    {
+      "season": "2003/04",
+      "champion": "МФК «Шахтар» (Донецьк)",
+      "runner_up": "«Дніпроспецсталь» (Запоріжжя)",
+      "third_place": "«Єнакієвець» (Єнакієве)",
+      "top_scorer": "Ігор Москвичов (МФК «Шахтар»)",
+      "top_scorer_goals": 36,
+      "clubs": 12
+    },
+    {
+      "season": "2004/05",
+      "champion": "МФК «Шахтар» (Донецьк)",
+      "runner_up": "«Інтеркас» (Київ)",
+      "third_place": "«Єнакієвець» (Єнакієве)",
+      "top_scorer": "Валентин Цвелих («Ураган») (Івано-Франківськ)",
+      "top_scorer_goals": 44,
+      "clubs": 15
+    },
+    {
+      "season": "2005/06",
+      "champion": "МФК «Шахтар» (Донецьк)",
+      "runner_up": "«Енергія» (Львів)",
+      "third_place": "«Інтеркас» (Київ)",
+      "top_scorer": "Сергій Таранчук («Універ-Харків»)",
+      "top_scorer_goals": 34,
+      "clubs": 17
+    },
+    {
+      "season": "2006/07",
+      "champion": "«Енергія» (Львів)",
+      "runner_up": "«Інтеркас» (Київ)",
+      "third_place": "МФК «Шахтар» (Донецьк)",
+      "top_scorer": "Сергій Ситін (МФК «Шахтар»)",
+      "top_scorer_goals": 37,
+      "clubs": 14
+    },
+    {
+      "season": "2007/08",
+      "champion": "МФК «Шахтар» (Донецьк)",
+      "runner_up": "«Енергія» (Львів)",
+      "third_place": "«Єнакієвець» (Єнакієве)",
+      "top_scorer": "Валентин Цвелих («ЛТК»)",
+      "top_scorer_goals": 32,
+      "clubs": 15
+    },
+    {
+      "season": "2008/09",
+      "champion": "«Тайм» (Львів)",
+      "runner_up": "МФК «Шахтар» (Донецьк)",
+      "third_place": "«Єнакієвець» (Єнакієве)",
+      "top_scorer": "Максим Павленко («Тайм»)",
+      "top_scorer_goals": 38,
+      "clubs": 16
+    },
+    {
+      "season": "2009/10",
+      "champion": "«Тайм» (Львів)",
+      "runner_up": "МФК «Шахтар» (Донецьк)",
+      "third_place": "«Енергія» (Львів)",
+      "top_scorer": "Валентин Цвелих («Ураган»)",
+      "top_scorer_goals": 34,
+      "clubs": 12
+    },
+    {
+      "season": "2010/11",
+      "champion": "«Ураган» (Івано-Франківськ)",
+      "runner_up": "«Енергія-Тайм» (Львів)",
+      "third_place": "«Локомотив» (Харків)",
+      "top_scorer": "Сержао («Ураган»)",
+      "top_scorer_goals": 27,
+      "clubs": 11
+    },
+    {
+      "season": "2011/12",
+      "champion": "«Енергія» (Львів)",
+      "runner_up": "«Локомотив» (Харків)",
+      "third_place": "«Ураган» (Івано-Франківськ)",
+      "top_scorer": "Максим Павленко («Енергія» (Львів))",
+      "top_scorer_goals": 26,
+      "clubs": 7
+    },
+    {
+      "season": "2012/13",
+      "champion": "«Локомотив» (Харків)",
+      "runner_up": "«Ураган» (Івано-Франківськ)",
+      "third_place": "«Енергія» (Львів)",
+      "top_scorer": "Богдан Свірідов («ЛТК»)",
+      "top_scorer_goals": 26,
+      "clubs": 7
+    },
+    {
+      "season": "2013/14",
+      "champion": "«Локомотив» (Харків)",
+      "runner_up": "«Енергія» (Львів)",
+      "third_place": "«Ураган» (Івано-Франківськ)",
+      "top_scorer": "Євген Рогачов («Енергія» (Львів))",
+      "top_scorer_goals": 21,
+      "clubs": 7
+    },
+    {
+      "season": "2014/15",
+      "champion": "«Локомотив» (Харків)",
+      "runner_up": "«Спортлідер+» (Хмельницький)",
+      "third_place": "«Енергія» (Львів)",
+      "top_scorer": "Дмитро Калуков («Спортлідер+»)",
+      "top_scorer_goals": 29,
+      "clubs": 10
+    },
+    {
+      "season": "2015/16",
+      "champion": "«Енергія» (Львів)",
+      "runner_up": "«Локомотив» (Харків)",
+      "third_place": "«Продексім» (Херсон)",
+      "top_scorer": "Михайло Грицина («Енергія» (Львів)) Михайло Волянюк («Продексім»)",
+      "top_scorer_goals": 21,
+      "clubs": 9
+    },
+    {
+      "season": "2016/17",
+      "champion": "«Продексім» (Херсон)",
+      "runner_up": "«Енергія» (Львів)",
+      "third_place": "«Локомотив» (Харків)",
+      "top_scorer": "Михайло Грицина («Енергія» (Львів))",
+      "top_scorer_goals": 22,
+      "clubs": 10
+    },
+    {
+      "season": "2017/18",
+      "champion": "«Продексім» (Херсон)",
+      "runner_up": "«Енергія» (Львів)",
+      "third_place": "«Титан» (смт. Покровське)",
+      "top_scorer": "Олександр Педяш («Сокіл» / «ХІТ»)",
+      "top_scorer_goals": 26,
+      "clubs": 10
+    },
+    {
+      "season": "2018/19",
+      "champion": "«Продексім» (Херсон)",
+      "runner_up": "«Ураган» (Івано-Франківськ)",
+      "third_place": "«ХІТ» (Київ)",
+      "top_scorer": "Артем Фаренюк («Ураган»)",
+      "top_scorer_goals": 20,
+      "clubs": 10
+    },
+    {
+      "season": "2019/20",
+      "champion": "«Продексім» (Херсон)",
+      "runner_up": "«ХІТ» (Київ)",
+      "third_place": "«Ураган» (Івано-Франківськ)",
+      "top_scorer": "Даниіл Абакшин («Ураган»)",
+      "top_scorer_goals": 17,
+      "clubs": 9
+    },
+    {
+      "season": "2020/21",
+      "champion": "«Ураган» (Івано-Франківськ)",
+      "runner_up": "«Продексім» (Херсон)",
+      "third_place": "«ХІТ» (Київ)",
+      "top_scorer": "Даниіл Абакшин («Ураган»)",
+      "top_scorer_goals": 24,
+      "clubs": 10
+    },
+    {
+      "season": "2021/22",
+      "champion": "«Продексім» (Херсон)",
+      "runner_up": "«Ураган» (Івано-Франківськ)",
+      "third_place": "«ХІТ» (Київ)",
+      "top_scorer": "Михайло Волянюк («Кардинал-Рівнестандарт»)",
+      "top_scorer_goals": 18,
+      "clubs": 9
+    },
+    {
+      "season": "2022/23",
+      "champion": "«ХІТ» (Київ)",
+      "runner_up": "«Ураган» (Івано-Франківськ)",
+      "third_place": "«Кардинал-Рівнестандарт» (Рівне)",
+      "top_scorer": "Євгеній Жук («ХІТ»)",
+      "top_scorer_goals": 33,
+      "clubs": 10
+    },
+    {
+      "season": "2023/24",
+      "champion": "«ХІТ» (Київ)",
+      "runner_up": "«Енергія» (Львів)",
+      "third_place": "«Ураган» (Івано-Франківськ)",
+      "top_scorer": "Артем Фаренюк («Ураган»)",
+      "top_scorer_goals": 32,
+      "clubs": 10
+    },
+    {
+      "season": "2024/25",
+      "champion": "«ХІТ» (Київ)",
+      "runner_up": "«Аврора» (Київ)",
+      "third_place": "«SkyUp Futsal» (Київ)",
+      "top_scorer": "Євгеній Жук («ХІТ»)",
+      "top_scorer_goals": 38,
+      "clubs": 12
+    },
+    {
+      "season": "2025/26",
+      "champion": "«ХІТ» (Київ)",
+      "runner_up": "«Атлетик» (Дніпро)",
+      "third_place": "«Суха Балка» (Жовті Води)",
+      "top_scorer": "Владислав Первєєв («ХІТ»)",
+      "top_scorer_goals": 31,
+      "clubs": 11
+    }
+  ],
+  "meta": {
+    "title": "Чемпіони України з футзалу - Free Download",
+    "description": "Призери чемпіонату України з футзалу за всі сезони з 1990 року: чемпіон, друге і третє місця, найкращий бомбардир (кількість голів) та кількість клубів-учасників. Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Чемпіони України з футзалу | ListBase",
+    "seo_description": "Download Чемпіони України з футзалу — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Чемпіонат_України_з_футзалу"
+    ]
+  }
+}
