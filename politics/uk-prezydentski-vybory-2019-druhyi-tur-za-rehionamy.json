@@ -1,0 +1,233 @@
+{
+  "id": "uk-prezydentski-vybory-2019-druhyi-tur-za-rehionamy",
+  "name": "Президентські вибори в Україні 2019: другий тур за регіонами",
+  "title": "Президентські вибори в Україні 2019: другий тур за регіонами",
+  "description": "Результати другого туру президентських виборів в Україні 21 квітня 2019 року за областями, містом Київ і закордонним виборчим округом: частка голосів за В. Зеленського і П. Порошенка, недійсні бюлетені та явка (%). У Криму та Севастополі голосування не проводилося.",
+  "category": "politics",
+  "source": "https://uk.wikipedia.org/wiki/Президентські_вибори_в_Україні_2019",
+  "source_url": "https://uk.wikipedia.org/wiki/Президентські_вибори_в_Україні_2019",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "zelensky_pct",
+      "label": "Zelensky Pct",
+      "type": "number"
+    },
+    {
+      "key": "poroshenko_pct",
+      "label": "Poroshenko Pct",
+      "type": "number"
+    },
+    {
+      "key": "invalid_ballots_pct",
+      "label": "Invalid Ballots Pct",
+      "type": "number"
+    },
+    {
+      "key": "turnout_pct",
+      "label": "Turnout Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "region": "Вінницька область",
+      "zelensky_pct": 62.97,
+      "poroshenko_pct": 34.74,
+      "invalid_ballots_pct": 2.29,
+      "turnout_pct": 62.52
+    },
+    {
+      "region": "Волинська область",
+      "zelensky_pct": 63.42,
+      "poroshenko_pct": 33.97,
+      "invalid_ballots_pct": 2.61,
+      "turnout_pct": 64.25
+    },
+    {
+      "region": "Дніпропетровська область",
+      "zelensky_pct": 87.25,
+      "poroshenko_pct": 10.81,
+      "invalid_ballots_pct": 1.94,
+      "turnout_pct": 65.89
+    },
+    {
+      "region": "Донецька область",
+      "zelensky_pct": 86.94,
+      "poroshenko_pct": 10.59,
+      "invalid_ballots_pct": 2.47,
+      "turnout_pct": 57.23
+    },
+    {
+      "region": "Житомирська область",
+      "zelensky_pct": 73.62,
+      "poroshenko_pct": 24.23,
+      "invalid_ballots_pct": 2.15,
+      "turnout_pct": 61.16
+    },
+    {
+      "region": "Закарпатська область",
+      "zelensky_pct": 80.67,
+      "poroshenko_pct": 16.69,
+      "invalid_ballots_pct": 2.64,
+      "turnout_pct": 46.38
+    },
+    {
+      "region": "Запорізька область",
+      "zelensky_pct": 86.55,
+      "poroshenko_pct": 11.51,
+      "invalid_ballots_pct": 1.94,
+      "turnout_pct": 64.26
+    },
+    {
+      "region": "Івано-Франківська область",
+      "zelensky_pct": 54.58,
+      "poroshenko_pct": 42.46,
+      "invalid_ballots_pct": 2.96,
+      "turnout_pct": 59.96
+    },
+    {
+      "region": "Київська область",
+      "zelensky_pct": 70.02,
+      "poroshenko_pct": 27.68,
+      "invalid_ballots_pct": 2.3,
+      "turnout_pct": 64.22
+    },
+    {
+      "region": "Місто Київ",
+      "zelensky_pct": 60.17,
+      "poroshenko_pct": 36.95,
+      "invalid_ballots_pct": 2.88,
+      "turnout_pct": 65.85
+    },
+    {
+      "region": "Кіровоградська область",
+      "zelensky_pct": 80.47,
+      "poroshenko_pct": 17.51,
+      "invalid_ballots_pct": 2.02,
+      "turnout_pct": 60.53
+    },
+    {
+      "region": "Луганська область",
+      "zelensky_pct": 89.44,
+      "poroshenko_pct": 8.43,
+      "invalid_ballots_pct": 2.13,
+      "turnout_pct": 56.35
+    },
+    {
+      "region": "Львівська область",
+      "zelensky_pct": 34.49,
+      "poroshenko_pct": 62.79,
+      "invalid_ballots_pct": 2.72,
+      "turnout_pct": 67.34
+    },
+    {
+      "region": "Миколаївська область",
+      "zelensky_pct": 85.52,
+      "poroshenko_pct": 12.52,
+      "invalid_ballots_pct": 1.66,
+      "turnout_pct": 60.66
+    },
+    {
+      "region": "Одеська область",
+      "zelensky_pct": 87.21,
+      "poroshenko_pct": 10.6,
+      "invalid_ballots_pct": 2.19,
+      "turnout_pct": 58.95
+    },
+    {
+      "region": "Полтавська область",
+      "zelensky_pct": 82.15,
+      "poroshenko_pct": 15.62,
+      "invalid_ballots_pct": 2.23,
+      "turnout_pct": 64.9
+    },
+    {
+      "region": "Рівненська область",
+      "zelensky_pct": 60.06,
+      "poroshenko_pct": 37.49,
+      "invalid_ballots_pct": 2.45,
+      "turnout_pct": 60.7
+    },
+    {
+      "region": "Сумська область",
+      "zelensky_pct": 82.12,
+      "poroshenko_pct": 15.87,
+      "invalid_ballots_pct": 2.01,
+      "turnout_pct": 62.85
+    },
+    {
+      "region": "Тернопільська область",
+      "zelensky_pct": 50.43,
+      "poroshenko_pct": 46.64,
+      "invalid_ballots_pct": 2.93,
+      "turnout_pct": 64.05
+    },
+    {
+      "region": "Харківська область",
+      "zelensky_pct": 86.88,
+      "poroshenko_pct": 11.17,
+      "invalid_ballots_pct": 1.95,
+      "turnout_pct": 64.66
+    },
+    {
+      "region": "Херсонська область",
+      "zelensky_pct": 83.02,
+      "poroshenko_pct": 15.05,
+      "invalid_ballots_pct": 1.93,
+      "turnout_pct": 57.42
+    },
+    {
+      "region": "Хмельницька область",
+      "zelensky_pct": 70.8,
+      "poroshenko_pct": 26.83,
+      "invalid_ballots_pct": 2.37,
+      "turnout_pct": 62.67
+    },
+    {
+      "region": "Черкаська область",
+      "zelensky_pct": 77.43,
+      "poroshenko_pct": 20.13,
+      "invalid_ballots_pct": 2.44,
+      "turnout_pct": 60.93
+    },
+    {
+      "region": "Чернівецька область",
+      "zelensky_pct": 75.87,
+      "poroshenko_pct": 21.64,
+      "invalid_ballots_pct": 2.49,
+      "turnout_pct": 54.09
+    },
+    {
+      "region": "Чернігівська область",
+      "zelensky_pct": 77.8,
+      "poroshenko_pct": 19.99,
+      "invalid_ballots_pct": 2.21,
+      "turnout_pct": 62.61
+    },
+    {
+      "region": "Закордонний виборчий округ",
+      "zelensky_pct": 43.78,
+      "poroshenko_pct": 54.73,
+      "invalid_ballots_pct": 1.49,
+      "turnout_pct": 13.33
+    }
+  ],
+  "meta": {
+    "title": "Президентські вибори в Україні 2019: другий тур за регіонами - Free Download",
+    "description": "Результати другого туру президентських виборів в Україні 21 квітня 2019 року за областями, містом Київ і закордонним виборчим округом: частка голосів за В. Зеленського і П. Порошенка, недійсні бюлетені та явка (%). У Криму та Севастополі голосування не проводилося. Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Президентські вибори в Україні 2019: другий тур за регіонами | ListBase",
+    "seo_description": "Download Президентські вибори в Україні 2019: другий тур за регіонами — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Президентські_вибори_в_Україні_2019"
+    ]
+  }
+}

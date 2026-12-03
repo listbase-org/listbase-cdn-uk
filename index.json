@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-03T02:25:48.715Z",
-  "total_datasets": 540,
-  "total_records": 481523,
+  "generated": "2026-12-03T02:25:59.627Z",
+  "total_datasets": 541,
+  "total_records": 481549,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "reference",
@@ -6323,6 +6323,32 @@
         "xlsx": {
           "name": "uk-premier-ministry-ukrainy_UK.xlsx",
           "size": 9020
+        }
+      }
+    },
+    {
+      "id": "uk-prezydentski-vybory-2019-druhyi-tur-za-rehionamy",
+      "name": "Президентські вибори в Україні 2019: другий тур за регіонами",
+      "category": "politics",
+      "record_count": 26,
+      "columns": [
+        "region",
+        "zelensky_pct",
+        "poroshenko_pct",
+        "invalid_ballots_pct",
+        "turnout_pct"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Президентські_вибори_в_Україні_2019",
+      "updated": "2026-12",
+      "size": 7882,
+      "files": {
+        "csv": {
+          "name": "uk-prezydentski-vybory-2019-druhyi-tur-za-rehionamy_UK.csv",
+          "size": 1892
+        },
+        "xlsx": {
+          "name": "uk-prezydentski-vybory-2019-druhyi-tur-za-rehionamy_UK.xlsx",
+          "size": 7965
         }
       }
     },
