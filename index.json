@@ -1,12 +1,12 @@
 {
   "lang": "uk",
-  "generated": "2026-12-04T02:29:11.001Z",
-  "total_datasets": 543,
-  "total_records": 481705,
+  "generated": "2026-12-04T02:29:22.817Z",
+  "total_datasets": 544,
+  "total_records": 481838,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "culture",
@@ -303,6 +303,32 @@
         "xlsx": {
           "name": "uk-urozhainist-silskohospodarskykh-kultur-za-rehionamy_UK.xlsx",
           "size": 18339
+        }
+      }
+    },
+    {
+      "id": "uk-vyrobnytstvo-osnovnykh-kultur-za-katehoriiamy-hospodarstv",
+      "name": "Виробництво основних сільськогосподарських культур за категоріями господарств (2000–2022)",
+      "category": "agriculture",
+      "record_count": 133,
+      "columns": [
+        "year",
+        "crop",
+        "enterprises_thousand_t",
+        "households_thousand_t",
+        "total_thousand_t"
+      ],
+      "source": "https://data.gov.ua/dataset/2d105dc7-2e32-4da9-baf4-324c5ccf36e5",
+      "updated": "2026-12",
+      "size": 29805,
+      "files": {
+        "csv": {
+          "name": "uk-vyrobnytstvo-osnovnykh-kultur-za-katehoriiamy-hospodarstv_UK.csv",
+          "size": 10173
+        },
+        "xlsx": {
+          "name": "uk-vyrobnytstvo-osnovnykh-kultur-za-katehoriiamy-hospodarstv_UK.xlsx",
+          "size": 10550
         }
       }
     },

@@ -1,0 +1,982 @@
+{
+  "id": "uk-vyrobnytstvo-osnovnykh-kultur-za-katehoriiamy-hospodarstv",
+  "name": "Виробництво основних сільськогосподарських культур за категоріями господарств (2000–2022)",
+  "title": "Виробництво основних сільськогосподарських культур за категоріями господарств (2000–2022)",
+  "description": "Виробництво зернових і зернобобових, цукрового буряку, соняшнику, картоплі, овочів, плодів і ягід та винограду в Україні за роками — у підприємствах, у господарствах населення та разом, тис. т (Держстат України).",
+  "category": "agriculture",
+  "source": "https://data.gov.ua/dataset/2d105dc7-2e32-4da9-baf4-324c5ccf36e5",
+  "source_url": "https://data.gov.ua/dataset/2d105dc7-2e32-4da9-baf4-324c5ccf36e5",
+  "updated": "2026-12",
+  "record_count": 133,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "crop",
+      "label": "Crop",
+      "type": "string"
+    },
+    {
+      "key": "enterprises_thousand_t",
+      "label": "Enterprises Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "households_thousand_t",
+      "label": "Households Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "total_thousand_t",
+      "label": "Total Thousand T",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 19964,
+      "households_thousand_t": 4495,
+      "total_thousand_t": 24459
+    },
+    {
+      "year": 2000,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 11594,
+      "households_thousand_t": 1605,
+      "total_thousand_t": 13199
+    },
+    {
+      "year": 2000,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 3025,
+      "households_thousand_t": 432,
+      "total_thousand_t": 3457
+    },
+    {
+      "year": 2000,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 277,
+      "households_thousand_t": 19561,
+      "total_thousand_t": 19838
+    },
+    {
+      "year": 2000,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 986,
+      "households_thousand_t": 4835,
+      "total_thousand_t": 5821
+    },
+    {
+      "year": 2000,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 264,
+      "households_thousand_t": 1189,
+      "total_thousand_t": 1453
+    },
+    {
+      "year": 2000,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 360,
+      "households_thousand_t": 154,
+      "total_thousand_t": 514
+    },
+    {
+      "year": 2005,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 28791,
+      "households_thousand_t": 9225,
+      "total_thousand_t": 38016
+    },
+    {
+      "year": 2005,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 12146,
+      "households_thousand_t": 3322,
+      "total_thousand_t": 15468
+    },
+    {
+      "year": 2005,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 3710,
+      "households_thousand_t": 996,
+      "total_thousand_t": 4706
+    },
+    {
+      "year": 2005,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 239,
+      "households_thousand_t": 19223,
+      "total_thousand_t": 19462
+    },
+    {
+      "year": 2005,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 781,
+      "households_thousand_t": 6514,
+      "total_thousand_t": 7295
+    },
+    {
+      "year": 2005,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 200,
+      "households_thousand_t": 1490,
+      "total_thousand_t": 1690
+    },
+    {
+      "year": 2005,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 258,
+      "households_thousand_t": 185,
+      "total_thousand_t": 443
+    },
+    {
+      "year": 2006,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 25698,
+      "households_thousand_t": 8560,
+      "total_thousand_t": 34258
+    },
+    {
+      "year": 2006,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 19042,
+      "households_thousand_t": 3379,
+      "total_thousand_t": 22421
+    },
+    {
+      "year": 2006,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 4156,
+      "households_thousand_t": 1168,
+      "total_thousand_t": 5324
+    },
+    {
+      "year": 2006,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 275,
+      "households_thousand_t": 19192,
+      "total_thousand_t": 19467
+    },
+    {
+      "year": 2006,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 974,
+      "households_thousand_t": 7084,
+      "total_thousand_t": 8058
+    },
+    {
+      "year": 2006,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 136,
+      "households_thousand_t": 978,
+      "total_thousand_t": 1114
+    },
+    {
+      "year": 2006,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 155,
+      "households_thousand_t": 146,
+      "total_thousand_t": 301
+    },
+    {
+      "year": 2007,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 22848,
+      "households_thousand_t": 6447,
+      "total_thousand_t": 29295
+    },
+    {
+      "year": 2007,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 14764,
+      "households_thousand_t": 2214,
+      "total_thousand_t": 16978
+    },
+    {
+      "year": 2007,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 3374,
+      "households_thousand_t": 800,
+      "total_thousand_t": 4174
+    },
+    {
+      "year": 2007,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 389,
+      "households_thousand_t": 18713,
+      "total_thousand_t": 19102
+    },
+    {
+      "year": 2007,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 713,
+      "households_thousand_t": 6122,
+      "total_thousand_t": 6835
+    },
+    {
+      "year": 2007,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 198,
+      "households_thousand_t": 1272,
+      "total_thousand_t": 1470
+    },
+    {
+      "year": 2007,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 235,
+      "households_thousand_t": 125,
+      "total_thousand_t": 360
+    },
+    {
+      "year": 2008,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 42094,
+      "households_thousand_t": 11196,
+      "total_thousand_t": 53290
+    },
+    {
+      "year": 2008,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 11796,
+      "households_thousand_t": 1642,
+      "total_thousand_t": 13438
+    },
+    {
+      "year": 2008,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 5289,
+      "households_thousand_t": 1237,
+      "total_thousand_t": 6526
+    },
+    {
+      "year": 2008,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 437,
+      "households_thousand_t": 19108,
+      "total_thousand_t": 19545
+    },
+    {
+      "year": 2008,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 1109,
+      "households_thousand_t": 6856,
+      "total_thousand_t": 7965
+    },
+    {
+      "year": 2008,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 232,
+      "households_thousand_t": 1272,
+      "total_thousand_t": 1504
+    },
+    {
+      "year": 2008,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 282,
+      "households_thousand_t": 133,
+      "total_thousand_t": 415
+    },
+    {
+      "year": 2009,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 35842,
+      "households_thousand_t": 10186,
+      "total_thousand_t": 46028
+    },
+    {
+      "year": 2009,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 9151,
+      "households_thousand_t": 916,
+      "total_thousand_t": 10067
+    },
+    {
+      "year": 2009,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 5177,
+      "households_thousand_t": 1187,
+      "total_thousand_t": 6364
+    },
+    {
+      "year": 2009,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 518,
+      "households_thousand_t": 19148,
+      "total_thousand_t": 19666
+    },
+    {
+      "year": 2009,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 1120,
+      "households_thousand_t": 7221,
+      "total_thousand_t": 8341
+    },
+    {
+      "year": 2009,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 215,
+      "households_thousand_t": 1403,
+      "total_thousand_t": 1618
+    },
+    {
+      "year": 2009,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 310,
+      "households_thousand_t": 159,
+      "total_thousand_t": 469
+    },
+    {
+      "year": 2010,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 28786,
+      "households_thousand_t": 9081,
+      "total_thousand_t": 37867
+    },
+    {
+      "year": 2010,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 12663,
+      "households_thousand_t": 1086,
+      "total_thousand_t": 13749
+    },
+    {
+      "year": 2010,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 5553,
+      "households_thousand_t": 1182,
+      "total_thousand_t": 6735
+    },
+    {
+      "year": 2010,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 477,
+      "households_thousand_t": 17861,
+      "total_thousand_t": 18338
+    },
+    {
+      "year": 2010,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 932,
+      "households_thousand_t": 6792,
+      "total_thousand_t": 7724
+    },
+    {
+      "year": 2010,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 230,
+      "households_thousand_t": 1401,
+      "total_thousand_t": 1631
+    },
+    {
+      "year": 2010,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 154,
+      "households_thousand_t": 142,
+      "total_thousand_t": 296
+    },
+    {
+      "year": 2011,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 42829,
+      "households_thousand_t": 11987,
+      "total_thousand_t": 54816
+    },
+    {
+      "year": 2011,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 17145,
+      "households_thousand_t": 1595,
+      "total_thousand_t": 18740
+    },
+    {
+      "year": 2011,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 7237,
+      "households_thousand_t": 1377,
+      "total_thousand_t": 8614
+    },
+    {
+      "year": 2011,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 742,
+      "households_thousand_t": 23039,
+      "total_thousand_t": 23781
+    },
+    {
+      "year": 2011,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 1490,
+      "households_thousand_t": 7910,
+      "total_thousand_t": 9400
+    },
+    {
+      "year": 2011,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 255,
+      "households_thousand_t": 1542,
+      "total_thousand_t": 1797
+    },
+    {
+      "year": 2011,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 218,
+      "households_thousand_t": 179,
+      "total_thousand_t": 397
+    },
+    {
+      "year": 2012,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 35399,
+      "households_thousand_t": 9909,
+      "total_thousand_t": 45308
+    },
+    {
+      "year": 2012,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 16838,
+      "households_thousand_t": 1601,
+      "total_thousand_t": 18439
+    },
+    {
+      "year": 2012,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 7062,
+      "households_thousand_t": 1251,
+      "total_thousand_t": 8313
+    },
+    {
+      "year": 2012,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 750,
+      "households_thousand_t": 22156,
+      "total_thousand_t": 22906
+    },
+    {
+      "year": 2012,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 1388,
+      "households_thousand_t": 8237,
+      "total_thousand_t": 9625
+    },
+    {
+      "year": 2012,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 299,
+      "households_thousand_t": 1587,
+      "total_thousand_t": 1886
+    },
+    {
+      "year": 2012,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 205,
+      "households_thousand_t": 157,
+      "total_thousand_t": 362
+    },
+    {
+      "year": 2013,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 49058,
+      "households_thousand_t": 13227,
+      "total_thousand_t": 62285
+    },
+    {
+      "year": 2013,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 9101,
+      "households_thousand_t": 1688,
+      "total_thousand_t": 10789
+    },
+    {
+      "year": 2013,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 9342,
+      "households_thousand_t": 1599,
+      "total_thousand_t": 10941
+    },
+    {
+      "year": 2013,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 654,
+      "households_thousand_t": 21198,
+      "total_thousand_t": 21852
+    },
+    {
+      "year": 2013,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 1118,
+      "households_thousand_t": 8278,
+      "total_thousand_t": 9396
+    },
+    {
+      "year": 2013,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 373,
+      "households_thousand_t": 1795,
+      "total_thousand_t": 2168
+    },
+    {
+      "year": 2013,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 271,
+      "households_thousand_t": 185,
+      "total_thousand_t": 456
+    },
+    {
+      "year": 2014,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 49902,
+      "households_thousand_t": 13957,
+      "total_thousand_t": 63859
+    },
+    {
+      "year": 2014,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 14599,
+      "households_thousand_t": 1135,
+      "total_thousand_t": 15734
+    },
+    {
+      "year": 2014,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 8682,
+      "households_thousand_t": 1452,
+      "total_thousand_t": 10134
+    },
+    {
+      "year": 2014,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 759,
+      "households_thousand_t": 22934,
+      "total_thousand_t": 23693
+    },
+    {
+      "year": 2014,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 1341,
+      "households_thousand_t": 8297,
+      "total_thousand_t": 9638
+    },
+    {
+      "year": 2014,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 332,
+      "households_thousand_t": 1667,
+      "total_thousand_t": 1999
+    },
+    {
+      "year": 2014,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 241,
+      "households_thousand_t": 195,
+      "total_thousand_t": 436
+    },
+    {
+      "year": 2015,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 46507,
+      "households_thousand_t": 13619,
+      "total_thousand_t": 60126
+    },
+    {
+      "year": 2015,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 9554,
+      "households_thousand_t": 777,
+      "total_thousand_t": 10331
+    },
+    {
+      "year": 2015,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 9549,
+      "households_thousand_t": 1632,
+      "total_thousand_t": 11181
+    },
+    {
+      "year": 2015,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 456,
+      "households_thousand_t": 20383,
+      "total_thousand_t": 20839
+    },
+    {
+      "year": 2015,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 1282,
+      "households_thousand_t": 7932,
+      "total_thousand_t": 9214
+    },
+    {
+      "year": 2015,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 412,
+      "households_thousand_t": 1741,
+      "total_thousand_t": 2153
+    },
+    {
+      "year": 2015,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 206,
+      "households_thousand_t": 180,
+      "total_thousand_t": 386
+    },
+    {
+      "year": 2016,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 52022,
+      "households_thousand_t": 14066,
+      "total_thousand_t": 66088
+    },
+    {
+      "year": 2016,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 13349,
+      "households_thousand_t": 662,
+      "total_thousand_t": 14011
+    },
+    {
+      "year": 2016,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 11730,
+      "households_thousand_t": 1897,
+      "total_thousand_t": 13627
+    },
+    {
+      "year": 2016,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 468,
+      "households_thousand_t": 21282,
+      "total_thousand_t": 21750
+    },
+    {
+      "year": 2016,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 1323,
+      "households_thousand_t": 8092,
+      "total_thousand_t": 9415
+    },
+    {
+      "year": 2016,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 370,
+      "households_thousand_t": 1637,
+      "total_thousand_t": 2007
+    },
+    {
+      "year": 2016,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 221,
+      "households_thousand_t": 157,
+      "total_thousand_t": 378
+    },
+    {
+      "year": 2017,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 47905,
+      "households_thousand_t": 14012,
+      "total_thousand_t": 61917
+    },
+    {
+      "year": 2017,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 14227,
+      "households_thousand_t": 655,
+      "total_thousand_t": 14882
+    },
+    {
+      "year": 2017,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 10597,
+      "households_thousand_t": 1639,
+      "total_thousand_t": 12236
+    },
+    {
+      "year": 2017,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 429,
+      "households_thousand_t": 21779,
+      "total_thousand_t": 22208
+    },
+    {
+      "year": 2017,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 1344,
+      "households_thousand_t": 7942,
+      "total_thousand_t": 9286
+    },
+    {
+      "year": 2017,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 334,
+      "households_thousand_t": 1714,
+      "total_thousand_t": 2048
+    },
+    {
+      "year": 2017,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 240,
+      "households_thousand_t": 170,
+      "total_thousand_t": 410
+    },
+    {
+      "year": 2018,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 56096,
+      "households_thousand_t": 13961,
+      "total_thousand_t": 70057
+    },
+    {
+      "year": 2018,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 13317,
+      "households_thousand_t": 651,
+      "total_thousand_t": 13968
+    },
+    {
+      "year": 2018,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 12194,
+      "households_thousand_t": 1971,
+      "total_thousand_t": 14165
+    },
+    {
+      "year": 2018,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 416,
+      "households_thousand_t": 22088,
+      "total_thousand_t": 22504
+    },
+    {
+      "year": 2018,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 1357,
+      "households_thousand_t": 8083,
+      "total_thousand_t": 9440
+    },
+    {
+      "year": 2018,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 556,
+      "households_thousand_t": 2015,
+      "total_thousand_t": 2571
+    },
+    {
+      "year": 2018,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 263,
+      "households_thousand_t": 205,
+      "total_thousand_t": 468
+    },
+    {
+      "year": 2019,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 59982,
+      "households_thousand_t": 15161,
+      "total_thousand_t": 75143
+    },
+    {
+      "year": 2019,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 9658,
+      "households_thousand_t": 546,
+      "total_thousand_t": 10204
+    },
+    {
+      "year": 2019,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 13089,
+      "households_thousand_t": 2165,
+      "total_thousand_t": 15254
+    },
+    {
+      "year": 2019,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 373,
+      "households_thousand_t": 19896,
+      "total_thousand_t": 20269
+    },
+    {
+      "year": 2019,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 1421,
+      "households_thousand_t": 8267,
+      "total_thousand_t": 9688
+    },
+    {
+      "year": 2019,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 351,
+      "households_thousand_t": 1768,
+      "total_thousand_t": 2119
+    },
+    {
+      "year": 2019,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 144,
+      "households_thousand_t": 222,
+      "total_thousand_t": 366
+    },
+    {
+      "year": 2020,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 51718,
+      "households_thousand_t": 13215,
+      "total_thousand_t": 64933
+    },
+    {
+      "year": 2020,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 8627,
+      "households_thousand_t": 523,
+      "total_thousand_t": 9150
+    },
+    {
+      "year": 2020,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 11493,
+      "households_thousand_t": 1617,
+      "total_thousand_t": 13110
+    },
+    {
+      "year": 2020,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 398,
+      "households_thousand_t": 20440,
+      "total_thousand_t": 20838
+    },
+    {
+      "year": 2020,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 1491,
+      "households_thousand_t": 8162,
+      "total_thousand_t": 9653
+    },
+    {
+      "year": 2020,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 341,
+      "households_thousand_t": 1683,
+      "total_thousand_t": 2024
+    },
+    {
+      "year": 2020,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 99,
+      "households_thousand_t": 182,
+      "total_thousand_t": 281
+    },
+    {
+      "year": 2021,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 69689,
+      "households_thousand_t": 16321,
+      "total_thousand_t": 86010
+    },
+    {
+      "year": 2021,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 10354,
+      "households_thousand_t": 500,
+      "total_thousand_t": 10854
+    },
+    {
+      "year": 2021,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 14214,
+      "households_thousand_t": 2178,
+      "total_thousand_t": 16392
+    },
+    {
+      "year": 2021,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 495,
+      "households_thousand_t": 20861,
+      "total_thousand_t": 21356
+    },
+    {
+      "year": 2021,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 1402,
+      "households_thousand_t": 8533,
+      "total_thousand_t": 9935
+    },
+    {
+      "year": 2021,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 464,
+      "households_thousand_t": 1771,
+      "total_thousand_t": 2235
+    },
+    {
+      "year": 2021,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 101,
+      "households_thousand_t": 163,
+      "total_thousand_t": 264
+    },
+    {
+      "year": 2022,
+      "crop": "Культури зернові та зернобобові (у масі після доробки)",
+      "enterprises_thousand_t": 42315,
+      "households_thousand_t": 11549,
+      "total_thousand_t": 53864
+    },
+    {
+      "year": 2022,
+      "crop": "Буряк цукровий фабричний",
+      "enterprises_thousand_t": 9508,
+      "households_thousand_t": 433,
+      "total_thousand_t": 9941
+    },
+    {
+      "year": 2022,
+      "crop": "Соняшник (у масі після доробки)",
+      "enterprises_thousand_t": 9989,
+      "households_thousand_t": 1340,
+      "total_thousand_t": 11329
+    },
+    {
+      "year": 2022,
+      "crop": "Картопля",
+      "enterprises_thousand_t": 433,
+      "households_thousand_t": 20466,
+      "total_thousand_t": 20899
+    },
+    {
+      "year": 2022,
+      "crop": "Культури овочеві",
+      "enterprises_thousand_t": 445,
+      "households_thousand_t": 7067,
+      "total_thousand_t": 7512
+    },
+    {
+      "year": 2022,
+      "crop": "Культури плодові та ягідні",
+      "enterprises_thousand_t": 353,
+      "households_thousand_t": 1642,
+      "total_thousand_t": 1995
+    },
+    {
+      "year": 2022,
+      "crop": "Виноград",
+      "enterprises_thousand_t": 83,
+      "households_thousand_t": 175,
+      "total_thousand_t": 258
+    }
+  ],
+  "meta": {
+    "title": "Виробництво основних сільськогосподарських культур за категоріями господарств (2000–2022) - Free Download",
+    "description": "Виробництво зернових і зернобобових, цукрового буряку, соняшнику, картоплі, овочів, плодів і ягід та винограду в Україні за роками — у підприємствах, у господарствах населення та разом, тис. т (Держстат України). Contains 133 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Виробництво основних сільськогосподарських культур за категоріями господарств (2000–2022) | ListBase",
+    "seo_description": "Download Виробництво основних сільськогосподарських культур за категоріями господарств (2000–2022) — 133 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 133 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.gov.ua/dataset/2d105dc7-2e32-4da9-baf4-324c5ccf36e5"
+    ]
+  }
+}
