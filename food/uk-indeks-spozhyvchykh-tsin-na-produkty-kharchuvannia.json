@@ -1,0 +1,198 @@
+{
+  "id": "uk-indeks-spozhyvchykh-tsin-na-produkty-kharchuvannia",
+  "name": "Індекс споживчих цін на продукти харчування в Україні (2015–2023)",
+  "title": "Індекс споживчих цін на продукти харчування в Україні (2015–2023)",
+  "description": "Індекси споживчих цін на продукти харчування в Україні — усього та за групами (хліб, м’ясо, молоко, риба, овочі, фрукти, цукор, олія соняшникова, яйця), у відсотках до попереднього року (Держстат, індикатор ЦСР 2.4.1).",
+  "category": "food",
+  "source": "https://data.gov.ua/dataset/d45ff4a4-6052-49ec-a1b4-9b068dd5940d",
+  "source_url": "https://data.gov.ua/dataset/d45ff4a4-6052-49ec-a1b4-9b068dd5940d",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "usi_produkty_kharchuvannia",
+      "label": "Usi Produkty Kharchuvannia",
+      "type": "number"
+    },
+    {
+      "key": "khlib_i_khliboprodukty",
+      "label": "Khlib I Khliboprodukty",
+      "type": "number"
+    },
+    {
+      "key": "miaso_i_miasoprodukty",
+      "label": "Miaso I Miasoprodukty",
+      "type": "number"
+    },
+    {
+      "key": "moloko",
+      "label": "Moloko",
+      "type": "number"
+    },
+    {
+      "key": "ryba_ta_produkty_z_ryby",
+      "label": "Ryba Ta Produkty Z Ryby",
+      "type": "number"
+    },
+    {
+      "key": "ovochi",
+      "label": "Ovochi",
+      "type": "number"
+    },
+    {
+      "key": "frukty",
+      "label": "Frukty",
+      "type": "number"
+    },
+    {
+      "key": "tsukor",
+      "label": "Tsukor",
+      "type": "number"
+    },
+    {
+      "key": "oliia_sonyashnykova",
+      "label": "Oliia Sonyashnykova",
+      "type": "number"
+    },
+    {
+      "key": "yaitsia",
+      "label": "Yaitsia",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2015,
+      "usi_produkty_kharchuvannia": 144.4,
+      "khlib_i_khliboprodukty": 160.6,
+      "miaso_i_miasoprodukty": 131.3,
+      "moloko": 122.6,
+      "ryba_ta_produkty_z_ryby": 160.2,
+      "ovochi": 130.8,
+      "frukty": 172.4,
+      "tsukor": 136,
+      "oliia_sonyashnykova": 177.2,
+      "yaitsia": 160.5
+    },
+    {
+      "year": 2016,
+      "usi_produkty_kharchuvannia": 108.5,
+      "khlib_i_khliboprodukty": 111.1,
+      "miaso_i_miasoprodukty": 107.3,
+      "moloko": 119.6,
+      "ryba_ta_produkty_z_ryby": 105.1,
+      "ovochi": 93.6,
+      "frukty": 98.2,
+      "tsukor": 117.8,
+      "oliia_sonyashnykova": 111.5,
+      "yaitsia": 98.1
+    },
+    {
+      "year": 2017,
+      "usi_produkty_kharchuvannia": 113.4,
+      "khlib_i_khliboprodukty": 108.4,
+      "miaso_i_miasoprodukty": 120.9,
+      "moloko": 126.3,
+      "ryba_ta_produkty_z_ryby": 101.7,
+      "ovochi": 110.3,
+      "frukty": 115.2,
+      "tsukor": 106.8,
+      "oliia_sonyashnykova": 105.5,
+      "yaitsia": 105.7
+    },
+    {
+      "year": 2018,
+      "usi_produkty_kharchuvannia": 111.5,
+      "khlib_i_khliboprodukty": 110.5,
+      "miaso_i_miasoprodukty": 116.6,
+      "moloko": 114.7,
+      "ryba_ta_produkty_z_ryby": 105.6,
+      "ovochi": 107.6,
+      "frukty": 105.4,
+      "tsukor": 84.2,
+      "oliia_sonyashnykova": 103,
+      "yaitsia": 134.1
+    },
+    {
+      "year": 2019,
+      "usi_produkty_kharchuvannia": 108.3,
+      "khlib_i_khliboprodukty": 113.6,
+      "miaso_i_miasoprodukty": 106.6,
+      "moloko": 110.6,
+      "ryba_ta_produkty_z_ryby": 108.4,
+      "ovochi": 131.3,
+      "frukty": 97.3,
+      "tsukor": 99.9,
+      "oliia_sonyashnykova": 100.8,
+      "yaitsia": 79.3
+    },
+    {
+      "year": 2020,
+      "usi_produkty_kharchuvannia": 102.9,
+      "khlib_i_khliboprodukty": 108.6,
+      "miaso_i_miasoprodukty": 99.9,
+      "moloko": 105.7,
+      "ryba_ta_produkty_z_ryby": 102.4,
+      "ovochi": 83.4,
+      "frukty": 122.2,
+      "tsukor": 109.7,
+      "oliia_sonyashnykova": 102.7,
+      "yaitsia": 98.6
+    },
+    {
+      "year": 2021,
+      "usi_produkty_kharchuvannia": 111.3,
+      "khlib_i_khliboprodukty": 114.3,
+      "miaso_i_miasoprodukty": 109.3,
+      "moloko": 106.9,
+      "ryba_ta_produkty_z_ryby": 107.1,
+      "ovochi": 96.1,
+      "frukty": 97.9,
+      "tsukor": 161.5,
+      "oliia_sonyashnykova": 157.7,
+      "yaitsia": 147
+    },
+    {
+      "year": 2022,
+      "usi_produkty_kharchuvannia": 127.1,
+      "khlib_i_khliboprodukty": 129.7,
+      "miaso_i_miasoprodukty": 118.8,
+      "moloko": 118.4,
+      "ryba_ta_produkty_z_ryby": 130.3,
+      "ovochi": 168.5,
+      "frukty": 127.7,
+      "tsukor": 123.2,
+      "oliia_sonyashnykova": 113.9,
+      "yaitsia": 121.8
+    },
+    {
+      "year": 2023,
+      "usi_produkty_kharchuvannia": 114.3,
+      "khlib_i_khliboprodukty": 106.7,
+      "miaso_i_miasoprodukty": 119.4,
+      "moloko": 112.1,
+      "ryba_ta_produkty_z_ryby": 119.4,
+      "ovochi": 109.6,
+      "frukty": 119.8,
+      "tsukor": 111,
+      "oliia_sonyashnykova": 97.3,
+      "yaitsia": 136.6
+    }
+  ],
+  "meta": {
+    "title": "Індекс споживчих цін на продукти харчування в Україні (2015–2023) - Free Download",
+    "description": "Індекси споживчих цін на продукти харчування в Україні — усього та за групами (хліб, м’ясо, молоко, риба, овочі, фрукти, цукор, олія соняшникова, яйця), у відсотках до попереднього року (Держстат, індикатор ЦСР 2.4.1). Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Індекс споживчих цін на продукти харчування в Україні (2015–2023) | ListBase",
+    "seo_description": "Download Індекс споживчих цін на продукти харчування в Україні (2015–2023) — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 11 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.gov.ua/dataset/d45ff4a4-6052-49ec-a1b4-9b068dd5940d"
+    ]
+  }
+}

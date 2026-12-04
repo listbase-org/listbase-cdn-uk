@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-03T02:25:59.627Z",
-  "total_datasets": 541,
-  "total_records": 481549,
+  "generated": "2026-12-04T02:28:59.418Z",
+  "total_datasets": 542,
+  "total_records": 481558,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "geography",
@@ -3412,6 +3412,38 @@
         "xlsx": {
           "name": "uk-heohrafichni-zaznachennia-ukrainy_UK.xlsx",
           "size": 8067
+        }
+      }
+    },
+    {
+      "id": "uk-indeks-spozhyvchykh-tsin-na-produkty-kharchuvannia",
+      "name": "Індекс споживчих цін на продукти харчування в Україні (2015–2023)",
+      "category": "food",
+      "record_count": 9,
+      "columns": [
+        "year",
+        "usi_produkty_kharchuvannia",
+        "khlib_i_khliboprodukty",
+        "miaso_i_miasoprodukty",
+        "moloko",
+        "ryba_ta_produkty_z_ryby",
+        "ovochi",
+        "frukty",
+        "tsukor",
+        "oliia_sonyashnykova",
+        "yaitsia"
+      ],
+      "source": "https://data.gov.ua/dataset/d45ff4a4-6052-49ec-a1b4-9b068dd5940d",
+      "updated": "2026-12",
+      "size": 6361,
+      "files": {
+        "csv": {
+          "name": "uk-indeks-spozhyvchykh-tsin-na-produkty-kharchuvannia_UK.csv",
+          "size": 943
+        },
+        "xlsx": {
+          "name": "uk-indeks-spozhyvchykh-tsin-na-produkty-kharchuvannia_UK.xlsx",
+          "size": 7436
         }
       }
     },
