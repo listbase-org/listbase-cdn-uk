@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-04T02:28:59.418Z",
-  "total_datasets": 542,
-  "total_records": 481558,
+  "generated": "2026-12-04T02:29:11.001Z",
+  "total_datasets": 543,
+  "total_records": 481705,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "politics",
@@ -6173,6 +6173,33 @@
         "xlsx": {
           "name": "uk-ukraina-na-yevrobachenni_UK.xlsx",
           "size": 9341
+        }
+      }
+    },
+    {
+      "id": "uk-ukrainski-operni-spivaky",
+      "name": "Українські оперні співаки",
+      "category": "music",
+      "record_count": 147,
+      "columns": [
+        "name",
+        "birth_year",
+        "death_year",
+        "voice_type",
+        "birthplace",
+        "wikidata_id"
+      ],
+      "source": "https://www.wikidata.org/wiki/Wikidata:Main_Page",
+      "updated": "2026-12",
+      "size": 37066,
+      "files": {
+        "csv": {
+          "name": "uk-ukrainski-operni-spivaky_UK.csv",
+          "size": 15861
+        },
+        "xlsx": {
+          "name": "uk-ukrainski-operni-spivaky_UK.xlsx",
+          "size": 15421
         }
       }
     },

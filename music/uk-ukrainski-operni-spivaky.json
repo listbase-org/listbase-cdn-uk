@@ -1,0 +1,1232 @@
+{
+  "id": "uk-ukrainski-operni-spivaky",
+  "name": "Українські оперні співаки",
+  "title": "Українські оперні співаки",
+  "description": "Оперні співаки й співачки України та УРСР — роки народження і смерті, тип голосу та місце народження (за даними Вікіданих; лише записи з українською назвою).",
+  "category": "music",
+  "source": "https://www.wikidata.org/wiki/Wikidata:Main_Page",
+  "source_url": "https://www.wikidata.org/wiki/Wikidata:Main_Page",
+  "updated": "2026-12",
+  "record_count": 147,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "birth_year",
+      "label": "Birth Year",
+      "type": "number"
+    },
+    {
+      "key": "death_year",
+      "label": "Death Year",
+      "type": "number"
+    },
+    {
+      "key": "voice_type",
+      "label": "Voice Type",
+      "type": "string"
+    },
+    {
+      "key": "birthplace",
+      "label": "Birthplace",
+      "type": "string"
+    },
+    {
+      "key": "wikidata_id",
+      "label": "Wikidata Id",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Донець-Тессейр Марія Едуардівна",
+      "birth_year": 1889,
+      "death_year": 1974,
+      "voice_type": "колоратурне сопрано",
+      "birthplace": "Київ",
+      "wikidata_id": "Q12101985"
+    },
+    {
+      "name": "Ахматова Олена Давидівна",
+      "birth_year": 1894,
+      "death_year": 1974,
+      "voice_type": "сопрано",
+      "birthplace": "Київ",
+      "wikidata_id": "Q96678659"
+    },
+    {
+      "name": "Капара Семен Макарович",
+      "birth_year": 1894,
+      "death_year": 1971,
+      "voice_type": "",
+      "birthplace": "Люботин",
+      "wikidata_id": "Q84168141"
+    },
+    {
+      "name": "Стешенко Іван Никифорович",
+      "birth_year": 1894,
+      "death_year": 1937,
+      "voice_type": "бас",
+      "birthplace": "Лебедин",
+      "wikidata_id": "Q12157909"
+    },
+    {
+      "name": "Колодуб Олександр Олексійович",
+      "birth_year": 1900,
+      "death_year": 1994,
+      "voice_type": "тенор",
+      "birthplace": "Турівка",
+      "wikidata_id": "Q110979629"
+    },
+    {
+      "name": "Білинник Петро Сергійович",
+      "birth_year": 1906,
+      "death_year": 1998,
+      "voice_type": "тенор",
+      "birthplace": "Охтирка",
+      "wikidata_id": "Q4081944"
+    },
+    {
+      "name": "Захарченко Наталія Йосипівна",
+      "birth_year": 1907,
+      "death_year": 1992,
+      "voice_type": "сопрано",
+      "birthplace": "Ковель",
+      "wikidata_id": "Q16700017"
+    },
+    {
+      "name": "Андрусів Наталка Юліанівна",
+      "birth_year": 1910,
+      "death_year": 2002,
+      "voice_type": "",
+      "birthplace": "Косів",
+      "wikidata_id": "Q18690432"
+    },
+    {
+      "name": "Лобанова Лілія Данилівна",
+      "birth_year": 1922,
+      "death_year": 1992,
+      "voice_type": "сопрано",
+      "birthplace": "Черкаси",
+      "wikidata_id": "Q4264637"
+    },
+    {
+      "name": "Михайло Шевченко",
+      "birth_year": 1923,
+      "death_year": 1993,
+      "voice_type": "баритон",
+      "birthplace": "Олексіївка",
+      "wikidata_id": "Q12171496"
+    },
+    {
+      "name": "Бурцева Таїсія Миколаївна",
+      "birth_year": 1924,
+      "death_year": 1997,
+      "voice_type": "драматичне сопрано",
+      "birthplace": "Щигри",
+      "wikidata_id": "Q4099974"
+    },
+    {
+      "name": "Таранець Олександр Михайлович",
+      "birth_year": 1924,
+      "death_year": 1998,
+      "voice_type": "баритон",
+      "birthplace": "Зелене",
+      "wikidata_id": "Q12159967"
+    },
+    {
+      "name": "Дмитро Гнатюк",
+      "birth_year": 1925,
+      "death_year": 2016,
+      "voice_type": "баритон",
+      "birthplace": "Румунське королівство",
+      "wikidata_id": "Q2560981"
+    },
+    {
+      "name": "Любимова Віра Михайлівна",
+      "birth_year": 1925,
+      "death_year": 2020,
+      "voice_type": "драматичне сопрано",
+      "birthplace": "Ічня",
+      "wikidata_id": "Q108742921"
+    },
+    {
+      "name": "Огнєвий Костянтин Дмитрович",
+      "birth_year": 1926,
+      "death_year": 1999,
+      "voice_type": "ліричний тенор, тенор",
+      "birthplace": "Дніпро",
+      "wikidata_id": "Q4331090"
+    },
+    {
+      "name": "Войцеховська Наталія Феодосіївна",
+      "birth_year": 1927,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Дачне",
+      "wikidata_id": "Q99863077"
+    },
+    {
+      "name": "Манойло Микола Федорович",
+      "birth_year": 1927,
+      "death_year": 1998,
+      "voice_type": "баритон",
+      "birthplace": "Манили",
+      "wikidata_id": "Q4280543"
+    },
+    {
+      "name": "Чайка Володимира Павлівна",
+      "birth_year": 1928,
+      "death_year": 2015,
+      "voice_type": "сопрано",
+      "birthplace": "Шили",
+      "wikidata_id": "Q12169055"
+    },
+    {
+      "name": "Дубінін Андрій Дмитрович",
+      "birth_year": 1929,
+      "death_year": 1999,
+      "voice_type": "тенор",
+      "birthplace": "Бєлгородська область",
+      "wikidata_id": "Q4169148"
+    },
+    {
+      "name": "Радченко Клавдія Павлівна",
+      "birth_year": 1929,
+      "death_year": 1997,
+      "voice_type": "ліричне сопрано, сопрано",
+      "birthplace": "Біла Церква",
+      "wikidata_id": "Q12146674"
+    },
+    {
+      "name": "Волкова Аліна Іванівна",
+      "birth_year": 1930,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Бахмут",
+      "wikidata_id": "Q51129696"
+    },
+    {
+      "name": "Добрянський Андрій Агатонович",
+      "birth_year": 1930,
+      "death_year": 2012,
+      "voice_type": "бас-баритон",
+      "birthplace": "Львів",
+      "wikidata_id": "Q4759335"
+    },
+    {
+      "name": "Лисак Зінаїда Петрівна",
+      "birth_year": 1930,
+      "death_year": 2006,
+      "voice_type": "",
+      "birthplace": "Запоріжжя",
+      "wikidata_id": "Q100491958"
+    },
+    {
+      "name": "Петриненко Діана Гнатівна",
+      "birth_year": 1930,
+      "death_year": 2018,
+      "voice_type": "сопрано",
+      "birthplace": "Драбівський район",
+      "wikidata_id": "Q4360576"
+    },
+    {
+      "name": "Врабель Олександр Михайлович",
+      "birth_year": 1931,
+      "death_year": 2002,
+      "voice_type": "баритон",
+      "birthplace": "Мукачівський район",
+      "wikidata_id": "Q3537825"
+    },
+    {
+      "name": "Кондратюк Микола Кіндратович",
+      "birth_year": 1931,
+      "death_year": 2006,
+      "voice_type": "баритон",
+      "birthplace": "Старокостянтинів",
+      "wikidata_id": "Q4230630"
+    },
+    {
+      "name": "Морозова-Тарасова Лариса Всеволодівна",
+      "birth_year": 1931,
+      "death_year": 2020,
+      "voice_type": "",
+      "birthplace": "Харків",
+      "wikidata_id": "Q132798486"
+    },
+    {
+      "name": "Мірошниченко Євгенія Семенівна",
+      "birth_year": 1931,
+      "death_year": 2009,
+      "voice_type": "сопрано",
+      "birthplace": "Графське",
+      "wikidata_id": "Q458179"
+    },
+    {
+      "name": "Євген Гаврилович Кібкало",
+      "birth_year": 1932,
+      "death_year": 2003,
+      "voice_type": "баритон",
+      "birthplace": "Київ",
+      "wikidata_id": "Q4219973"
+    },
+    {
+      "name": "Солов'яненко Анатолій Борисович",
+      "birth_year": 1932,
+      "death_year": 1999,
+      "voice_type": "тенор",
+      "birthplace": "Донецьк",
+      "wikidata_id": "Q488006"
+    },
+    {
+      "name": "Христич Зоя Петрівна",
+      "birth_year": 1932,
+      "death_year": 2016,
+      "voice_type": "сопрано",
+      "birthplace": "Тирасполь",
+      "wikidata_id": "Q12167868"
+    },
+    {
+      "name": "Авдєєв Вадим Миколайович",
+      "birth_year": 1933,
+      "death_year": 1997,
+      "voice_type": "тенор",
+      "birthplace": "Кропивницький",
+      "wikidata_id": "Q12075852"
+    },
+    {
+      "name": "Грицюк Владилен Григорович",
+      "birth_year": 1933,
+      "death_year": 2004,
+      "voice_type": "бас",
+      "birthplace": "Томашпіль",
+      "wikidata_id": "Q12097838"
+    },
+    {
+      "name": "Мокренко Анатолій Юрійович",
+      "birth_year": 1933,
+      "death_year": 2020,
+      "voice_type": "баритон",
+      "birthplace": "Терни",
+      "wikidata_id": "Q4300049"
+    },
+    {
+      "name": "Туфтіна Галина Опанасівна",
+      "birth_year": 1933,
+      "death_year": 2007,
+      "voice_type": "мецо-сопрано",
+      "birthplace": "Новосибірськ",
+      "wikidata_id": "Q12163061"
+    },
+    {
+      "name": "Арканова Валентина Федорівна",
+      "birth_year": 1934,
+      "death_year": 2013,
+      "voice_type": "колоратурне сопрано",
+      "birthplace": "Херсон",
+      "wikidata_id": "Q12079033"
+    },
+    {
+      "name": "Бабак Рената Володимирівна",
+      "birth_year": 1934,
+      "death_year": 2003,
+      "voice_type": "мецо-сопрано",
+      "birthplace": "Харків",
+      "wikidata_id": "Q7312570"
+    },
+    {
+      "name": "Курін Віктор Миколайович",
+      "birth_year": 1934,
+      "death_year": 2005,
+      "voice_type": "баритон",
+      "birthplace": "Довжанськ",
+      "wikidata_id": "Q4248382"
+    },
+    {
+      "name": "Лосицький Володимир Всеволодович",
+      "birth_year": 1935,
+      "death_year": 1997,
+      "voice_type": "бас",
+      "birthplace": "Челябінськ",
+      "wikidata_id": "Q130297903"
+    },
+    {
+      "name": "Ончул Петро Єпіфанович",
+      "birth_year": 1936,
+      "death_year": "",
+      "voice_type": "баритон",
+      "birthplace": "Коритне",
+      "wikidata_id": "Q106122412"
+    },
+    {
+      "name": "Тришин Віктор Миколайович",
+      "birth_year": 1936,
+      "death_year": 2005,
+      "voice_type": "",
+      "birthplace": "",
+      "wikidata_id": "Q12162457"
+    },
+    {
+      "name": "Іщенко Андрій Венедиктович",
+      "birth_year": 1937,
+      "death_year": 2005,
+      "voice_type": "тенор",
+      "birthplace": "Ободівка",
+      "wikidata_id": "Q4205733"
+    },
+    {
+      "name": "Бобошко Тамара Михайлівна",
+      "birth_year": 1937,
+      "death_year": "",
+      "voice_type": "мецо-сопрано",
+      "birthplace": "Полтава",
+      "wikidata_id": "Q33010361"
+    },
+    {
+      "name": "Огренич Микола Леонідович",
+      "birth_year": 1937,
+      "death_year": 2000,
+      "voice_type": "тенор",
+      "birthplace": "Іванівка",
+      "wikidata_id": "Q12135163"
+    },
+    {
+      "name": "Пікульський Святослав Михайлович",
+      "birth_year": 1937,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Любомль",
+      "wikidata_id": "Q12146174"
+    },
+    {
+      "name": "Суржина Нонна Андріївна",
+      "birth_year": 1937,
+      "death_year": "",
+      "voice_type": "мецо-сопрано",
+      "birthplace": "Дніпро",
+      "wikidata_id": "Q12158801"
+    },
+    {
+      "name": "Цуркан Людмила Георгіївна",
+      "birth_year": 1937,
+      "death_year": 2019,
+      "voice_type": "сопрано",
+      "birthplace": "Миколаїв",
+      "wikidata_id": "Q4506197"
+    },
+    {
+      "name": "Базиликут Богдан Омелянович",
+      "birth_year": 1938,
+      "death_year": 2020,
+      "voice_type": "тенор",
+      "birthplace": "Гадинківці",
+      "wikidata_id": "Q12080316"
+    },
+    {
+      "name": "Грінченко В'ячеслав Олександрович",
+      "birth_year": 1938,
+      "death_year": 1998,
+      "voice_type": "бас",
+      "birthplace": "Берестин",
+      "wikidata_id": "Q15078148"
+    },
+    {
+      "name": "Калікін Геннадій Георгійович",
+      "birth_year": 1938,
+      "death_year": 2006,
+      "voice_type": "баритон",
+      "birthplace": "Алтайський край",
+      "wikidata_id": "Q12107938"
+    },
+    {
+      "name": "Полуденний Микола Михайлович",
+      "birth_year": 1938,
+      "death_year": 2005,
+      "voice_type": "",
+      "birthplace": "Дніпро",
+      "wikidata_id": "Q12141952"
+    },
+    {
+      "name": "Анатолій Капустін",
+      "birth_year": 1939,
+      "death_year": 2020,
+      "voice_type": "тенор",
+      "birthplace": "Ростов-на-Дону",
+      "wikidata_id": "Q4213268"
+    },
+    {
+      "name": "Колесник Раїса Самсонівна",
+      "birth_year": 1939,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Буринь",
+      "wikidata_id": "Q12111593"
+    },
+    {
+      "name": "Галій-Моравська Марія Василівна",
+      "birth_year": 1940,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Львів",
+      "wikidata_id": "Q117883556"
+    },
+    {
+      "name": "Божко Людмила Федорівна",
+      "birth_year": 1941,
+      "death_year": "",
+      "voice_type": "колоратурне сопрано",
+      "birthplace": "Полтава",
+      "wikidata_id": "Q12083526"
+    },
+    {
+      "name": "Васько Геннадій Іванович",
+      "birth_year": 1941,
+      "death_year": 2006,
+      "voice_type": "тенор",
+      "birthplace": "Кияниця",
+      "wikidata_id": "Q33038049"
+    },
+    {
+      "name": "Кочур Валентина Олексіївна",
+      "birth_year": 1941,
+      "death_year": "",
+      "voice_type": "мецо-сопрано",
+      "birthplace": "Донецьк",
+      "wikidata_id": "Q15070292"
+    },
+    {
+      "name": "Колесник Євдокія Василівна",
+      "birth_year": 1942,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Пустельникове",
+      "wikidata_id": "Q12111588"
+    },
+    {
+      "name": "Литвиненко Варвара Прокопівна",
+      "birth_year": 1942,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Павлодар",
+      "wikidata_id": "Q20068122"
+    },
+    {
+      "name": "Майборода Роман Георгійович",
+      "birth_year": 1943,
+      "death_year": 2018,
+      "voice_type": "баритон",
+      "birthplace": "Кирияківка",
+      "wikidata_id": "Q12120402"
+    },
+    {
+      "name": "Юрченко Людмила Володимирівна",
+      "birth_year": 1943,
+      "death_year": 2026,
+      "voice_type": "мецо-сопрано",
+      "birthplace": "Харків",
+      "wikidata_id": "Q12173100"
+    },
+    {
+      "name": "Лагунова Тамара Олексіївна",
+      "birth_year": 1944,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Бахчисарай",
+      "wikidata_id": "Q4252459"
+    },
+    {
+      "name": "Ципола Гізела Альбертівна",
+      "birth_year": 1944,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Гать",
+      "wikidata_id": "Q12168835"
+    },
+    {
+      "name": "Бойко Анатолій Іванович",
+      "birth_year": 1945,
+      "death_year": 2021,
+      "voice_type": "бас",
+      "birthplace": "Чугуїв",
+      "wikidata_id": "Q84216434"
+    },
+    {
+      "name": "Пономаренко Іван Вікторович",
+      "birth_year": 1945,
+      "death_year": 2019,
+      "voice_type": "баритон",
+      "birthplace": "Вітовський район",
+      "wikidata_id": "Q12142247"
+    },
+    {
+      "name": "Свобода Наталія Борисівна",
+      "birth_year": 1945,
+      "death_year": "",
+      "voice_type": "мецо-сопрано",
+      "birthplace": "Селянщина",
+      "wikidata_id": "Q132777527"
+    },
+    {
+      "name": "Гливка Богдан Миколайович",
+      "birth_year": 1946,
+      "death_year": "",
+      "voice_type": "тенор",
+      "birthplace": "Рогізна",
+      "wikidata_id": "Q25442239"
+    },
+    {
+      "name": "Данильчук Олексій Федорович",
+      "birth_year": 1946,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Тернопіль",
+      "wikidata_id": "Q30972496"
+    },
+    {
+      "name": "Дуда Анатолій Іванович",
+      "birth_year": 1946,
+      "death_year": 2020,
+      "voice_type": "тенор",
+      "birthplace": "Новий Буг",
+      "wikidata_id": "Q56026831"
+    },
+    {
+      "name": "Лупалов В'ячеслав Іванович",
+      "birth_year": 1946,
+      "death_year": "",
+      "voice_type": "баритон",
+      "birthplace": "Мала Виска",
+      "wikidata_id": "Q12118884"
+    },
+    {
+      "name": "Федотов Володимир Іванович",
+      "birth_year": 1946,
+      "death_year": 2019,
+      "voice_type": "",
+      "birthplace": "Красноярський край",
+      "wikidata_id": "Q12165488"
+    },
+    {
+      "name": "Коробко Аліна Миколаївна",
+      "birth_year": 1947,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Єрки",
+      "wikidata_id": "Q4233520"
+    },
+    {
+      "name": "Кочерга Анатолій Іванович",
+      "birth_year": 1947,
+      "death_year": "",
+      "voice_type": "бас",
+      "birthplace": "Самгородок",
+      "wikidata_id": "Q487830"
+    },
+    {
+      "name": "Стеф'юк Марія Юріївна",
+      "birth_year": 1948,
+      "death_year": "",
+      "voice_type": "лірико-колоратурне сопрано",
+      "birthplace": "Рожнів",
+      "wikidata_id": "Q4442496"
+    },
+    {
+      "name": "Ширіна Людмила Сергіївна",
+      "birth_year": 1948,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Білозерка",
+      "wikidata_id": "Q4524251"
+    },
+    {
+      "name": "Васильєва Валентина Борисівна",
+      "birth_year": 1949,
+      "death_year": "",
+      "voice_type": "мецо-сопрано",
+      "birthplace": "Кривий Ріг",
+      "wikidata_id": "Q20066186"
+    },
+    {
+      "name": "Кушплер Ігор Федорович",
+      "birth_year": 1949,
+      "death_year": 2012,
+      "voice_type": "",
+      "birthplace": "Покрівці",
+      "wikidata_id": "Q4250288"
+    },
+    {
+      "name": "Басистюк-Гаптар Ольга Іванівна",
+      "birth_year": 1950,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Поляни",
+      "wikidata_id": "Q4079007"
+    },
+    {
+      "name": "Громиш Олександр Якович",
+      "birth_year": 1950,
+      "death_year": 2016,
+      "voice_type": "",
+      "birthplace": "Золочівський район",
+      "wikidata_id": "Q28665553"
+    },
+    {
+      "name": "Лариса Шевченко",
+      "birth_year": 1950,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Львів",
+      "wikidata_id": "Q4522078"
+    },
+    {
+      "name": "Єрмоленко Павло Васильович",
+      "birth_year": 1951,
+      "death_year": 2020,
+      "voice_type": "баритон",
+      "birthplace": "Херсон",
+      "wikidata_id": "Q97185693"
+    },
+    {
+      "name": "Фіцич Степан Миколайович",
+      "birth_year": 1951,
+      "death_year": 2014,
+      "voice_type": "",
+      "birthplace": "Нижній Березів",
+      "wikidata_id": "Q12166727"
+    },
+    {
+      "name": "Коваль Микола Олексійович",
+      "birth_year": 1952,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "",
+      "wikidata_id": "Q12110966"
+    },
+    {
+      "name": "Антонюк Валентина Геніївна",
+      "birth_year": 1954,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Новокатеринівка",
+      "wikidata_id": "Q4067552"
+    },
+    {
+      "name": "Костроба Катерина Іванівна",
+      "birth_year": 1954,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Бунів",
+      "wikidata_id": "Q15069680"
+    },
+    {
+      "name": "Стаховська Олена Володимирівна",
+      "birth_year": 1954,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Одеса",
+      "wikidata_id": "Q56026838"
+    },
+    {
+      "name": "Грицюк Григорій Владиленович",
+      "birth_year": 1955,
+      "death_year": 2000,
+      "voice_type": "баритон",
+      "birthplace": "Львів",
+      "wikidata_id": "Q12097839"
+    },
+    {
+      "name": "Степан Тарасович",
+      "birth_year": 1955,
+      "death_year": 2023,
+      "voice_type": "",
+      "birthplace": "Велика Білина",
+      "wikidata_id": "Q132777869"
+    },
+    {
+      "name": "Бельська Людмила Василівна",
+      "birth_year": 1956,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Мотовилівська Слобідка",
+      "wikidata_id": "Q21683355"
+    },
+    {
+      "name": "Гурець Олександр Васильович",
+      "birth_year": 1957,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Перемога",
+      "wikidata_id": "Q20066694"
+    },
+    {
+      "name": "Косопуд Богдан Йосипович",
+      "birth_year": 1957,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Кротошин",
+      "wikidata_id": "Q30961567"
+    },
+    {
+      "name": "П'ятничко Стефан Васильович",
+      "birth_year": 1959,
+      "death_year": 2023,
+      "voice_type": "",
+      "birthplace": "Гниловоди",
+      "wikidata_id": "Q116745246"
+    },
+    {
+      "name": "Плеханова Тетяна Олександрівна",
+      "birth_year": 1959,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Пущино",
+      "wikidata_id": "Q85997337"
+    },
+    {
+      "name": "Гришко Володимир Данилович",
+      "birth_year": 1960,
+      "death_year": "",
+      "voice_type": "тенор",
+      "birthplace": "Київ",
+      "wikidata_id": "Q12097858"
+    },
+    {
+      "name": "Цилінко Олександр Петрович",
+      "birth_year": 1960,
+      "death_year": "",
+      "voice_type": "бас",
+      "birthplace": "Херсон",
+      "wikidata_id": "Q4505657"
+    },
+    {
+      "name": "Борко Ігор Миколайович",
+      "birth_year": 1961,
+      "death_year": "",
+      "voice_type": "тенор",
+      "birthplace": "",
+      "wikidata_id": "Q12084121"
+    },
+    {
+      "name": "Лемішка Ярослав Петрович",
+      "birth_year": 1961,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Соснів",
+      "wikidata_id": "Q22984148"
+    },
+    {
+      "name": "Сидір Орест Ярославович",
+      "birth_year": 1961,
+      "death_year": "",
+      "voice_type": "баритон",
+      "birthplace": "Старосамбірська міська громада",
+      "wikidata_id": "Q39385693"
+    },
+    {
+      "name": "Даць Ірина Вільямівна",
+      "birth_year": 1963,
+      "death_year": "",
+      "voice_type": "лірико-драматичне сопрано",
+      "birthplace": "Житомир",
+      "wikidata_id": "Q12099610"
+    },
+    {
+      "name": "Дерда Іван Михайлович",
+      "birth_year": 1963,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Заставнівський район",
+      "wikidata_id": "Q12100228"
+    },
+    {
+      "name": "Савчук Людмила Юріївна",
+      "birth_year": 1965,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Завітне",
+      "wikidata_id": "Q126075052"
+    },
+    {
+      "name": "Лук'янець Вікторія Іванівна",
+      "birth_year": 1966,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Київ",
+      "wikidata_id": "Q435893"
+    },
+    {
+      "name": "Штонда Тарас Борисович",
+      "birth_year": 1966,
+      "death_year": "",
+      "voice_type": "бас",
+      "birthplace": "Київ",
+      "wikidata_id": "Q4526924"
+    },
+    {
+      "name": "Горай Владислав Вікентійович",
+      "birth_year": 1967,
+      "death_year": 2025,
+      "voice_type": "тенор",
+      "birthplace": "Малин",
+      "wikidata_id": "Q134767253"
+    },
+    {
+      "name": "Підгородецький Анатолій Миколайович",
+      "birth_year": 1967,
+      "death_year": "",
+      "voice_type": "тенор",
+      "birthplace": "Абай",
+      "wikidata_id": "Q4362458"
+    },
+    {
+      "name": "Віталій Ковальов",
+      "birth_year": 1968,
+      "death_year": "",
+      "voice_type": "бас",
+      "birthplace": "Черкаси",
+      "wikidata_id": "Q1693646"
+    },
+    {
+      "name": "Павло Приймак",
+      "birth_year": 1968,
+      "death_year": 2023,
+      "voice_type": "",
+      "birthplace": "Садки",
+      "wikidata_id": "Q12144130"
+    },
+    {
+      "name": "Пасічник Ольга Ігорівна",
+      "birth_year": 1968,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Рівне",
+      "wikidata_id": "Q7086652"
+    },
+    {
+      "name": "Петро Приймак",
+      "birth_year": 1968,
+      "death_year": 2026,
+      "voice_type": "",
+      "birthplace": "Садки",
+      "wikidata_id": "Q138948039"
+    },
+    {
+      "name": "Нагорна Ольга Василівна",
+      "birth_year": 1969,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Київ",
+      "wikidata_id": "Q12132022"
+    },
+    {
+      "name": "Якобінчук Руслана Анатоліївна",
+      "birth_year": 1970,
+      "death_year": "",
+      "voice_type": "мецо-сопрано",
+      "birthplace": "Рівне",
+      "wikidata_id": "Q28702243"
+    },
+    {
+      "name": "Андреєв Костянтин Костянтинович",
+      "birth_year": 1971,
+      "death_year": "",
+      "voice_type": "тенор",
+      "birthplace": "Одеса",
+      "wikidata_id": "Q21843309"
+    },
+    {
+      "name": "Мамчук Юрій Євстахієвич",
+      "birth_year": 1971,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Київ",
+      "wikidata_id": "Q12121091"
+    },
+    {
+      "name": "Романенко Андрій Вікторович",
+      "birth_year": 1971,
+      "death_year": "",
+      "voice_type": "тенор",
+      "birthplace": "Ульяновськ",
+      "wikidata_id": "Q4397067"
+    },
+    {
+      "name": "Швачка Анжеліна Олексіївна",
+      "birth_year": 1971,
+      "death_year": "",
+      "voice_type": "мецо-сопрано",
+      "birthplace": "Дніпро",
+      "wikidata_id": "Q12171389"
+    },
+    {
+      "name": "Магера Сергій Ігорович",
+      "birth_year": 1972,
+      "death_year": "",
+      "voice_type": "бас",
+      "birthplace": "Золочів",
+      "wikidata_id": "Q12120239"
+    },
+    {
+      "name": "Гревцова Лілія Іванівна",
+      "birth_year": 1974,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Київ",
+      "wikidata_id": "Q30961694"
+    },
+    {
+      "name": "Микитенко Ольга Леонтіївна",
+      "birth_year": 1974,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Житомир",
+      "wikidata_id": "Q1277817"
+    },
+    {
+      "name": "Сліпак Василь Ярославович",
+      "birth_year": 1974,
+      "death_year": 2016,
+      "voice_type": "бас-баритон, баритон",
+      "birthplace": "Львів",
+      "wikidata_id": "Q25050824"
+    },
+    {
+      "name": "Юрій Годо",
+      "birth_year": 1974,
+      "death_year": "",
+      "voice_type": "тенор",
+      "birthplace": "Зеленодольськ",
+      "wikidata_id": "Q106001460"
+    },
+    {
+      "name": "Гребенюк Олена Степанівна",
+      "birth_year": 1975,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Баку",
+      "wikidata_id": "Q4148289"
+    },
+    {
+      "name": "Монастирська Людмила Вікторівна",
+      "birth_year": 1975,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Іркліїв",
+      "wikidata_id": "Q6654017"
+    },
+    {
+      "name": "Швидкий Вадим Семенович",
+      "birth_year": 1975,
+      "death_year": "",
+      "voice_type": "бас",
+      "birthplace": "Київ",
+      "wikidata_id": "Q1708389"
+    },
+    {
+      "name": "Олександр Цимбалюк",
+      "birth_year": 1976,
+      "death_year": "",
+      "voice_type": "бас-баритон, бас",
+      "birthplace": "Одеса",
+      "wikidata_id": "Q2643166"
+    },
+    {
+      "name": "Степанюк Оксана Анатоліївна",
+      "birth_year": 1977,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "",
+      "wikidata_id": "Q97276657"
+    },
+    {
+      "name": "Оксана Дика",
+      "birth_year": 1978,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Буки",
+      "wikidata_id": "Q7082613"
+    },
+    {
+      "name": "Міненко Юрій",
+      "birth_year": 1979,
+      "death_year": "",
+      "voice_type": "контратенор",
+      "birthplace": "Радомишль",
+      "wikidata_id": "Q18280486"
+    },
+    {
+      "name": "Віктор Руд",
+      "birth_year": 1981,
+      "death_year": "",
+      "voice_type": "баритон",
+      "birthplace": "Київ",
+      "wikidata_id": "Q2524380"
+    },
+    {
+      "name": "Фощанка Дмитро Анатолійович",
+      "birth_year": 1982,
+      "death_year": "",
+      "voice_type": "тенор",
+      "birthplace": "Біла Церква",
+      "wikidata_id": "Q137988764"
+    },
+    {
+      "name": "Джамала",
+      "birth_year": 1983,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Ош",
+      "wikidata_id": "Q2662517"
+    },
+    {
+      "name": "Ольга Безсмертна",
+      "birth_year": 1983,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Богуслав",
+      "wikidata_id": "Q20631407"
+    },
+    {
+      "name": "Христина Далецька",
+      "birth_year": 1984,
+      "death_year": "",
+      "voice_type": "мецо-сопрано",
+      "birthplace": "Львів",
+      "wikidata_id": "Q369460"
+    },
+    {
+      "name": "Бережанський Тарас Григорович",
+      "birth_year": 1985,
+      "death_year": "",
+      "voice_type": "бас",
+      "birthplace": "Павлоград",
+      "wikidata_id": "Q132777961"
+    },
+    {
+      "name": "Калінкіна Тамара Костянтинівна",
+      "birth_year": 1985,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Київ",
+      "wikidata_id": "Q139906090"
+    },
+    {
+      "name": "Семенов Артем",
+      "birth_year": 1986,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Кривий Ріг",
+      "wikidata_id": "Q16715881"
+    },
+    {
+      "name": "Бондаренко Андрій Володимирович",
+      "birth_year": 1987,
+      "death_year": "",
+      "voice_type": "баритон",
+      "birthplace": "Кам'янець-Подільський",
+      "wikidata_id": "Q3400809"
+    },
+    {
+      "name": "Бєлкіна Олена Юріївна",
+      "birth_year": 1987,
+      "death_year": "",
+      "voice_type": "мецо-сопрано",
+      "birthplace": "Ташкент",
+      "wikidata_id": "Q6522077"
+    },
+    {
+      "name": "Гатіна Гульнора Рустамжонівна",
+      "birth_year": 1987,
+      "death_year": "",
+      "voice_type": "мецо-сопрано",
+      "birthplace": "Туракурган",
+      "wikidata_id": "Q20578774"
+    },
+    {
+      "name": "Токар Олена Миколаївна",
+      "birth_year": 1987,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Новотошківське",
+      "wikidata_id": "Q12161762"
+    },
+    {
+      "name": "Лановий Олег Андрійович",
+      "birth_year": 1988,
+      "death_year": "",
+      "voice_type": "ліричний тенор",
+      "birthplace": "Чернилівка",
+      "wikidata_id": "Q20068034"
+    },
+    {
+      "name": "Білокіз Маргарита Вікторівна",
+      "birth_year": 1989,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Світлогірське",
+      "wikidata_id": "Q133545716"
+    },
+    {
+      "name": "Волков Богдан Віталійович",
+      "birth_year": 1989,
+      "death_year": "",
+      "voice_type": "тенор",
+      "birthplace": "Чистякове",
+      "wikidata_id": "Q16739594"
+    },
+    {
+      "name": "Вікторія Вітренко",
+      "birth_year": 1990,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Звягель",
+      "wikidata_id": "Q138673434"
+    },
+    {
+      "name": "Кульчинська Ольга Сергіївна",
+      "birth_year": 1990,
+      "death_year": "",
+      "voice_type": "сопрано",
+      "birthplace": "Рівне",
+      "wikidata_id": "Q16739217"
+    },
+    {
+      "name": "Дитюк Валентин",
+      "birth_year": 1991,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "",
+      "wikidata_id": "Q44059768"
+    },
+    {
+      "name": "Рахманін Євген Володимирович",
+      "birth_year": 1993,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Енергодар",
+      "wikidata_id": "Q89189792"
+    },
+    {
+      "name": "Тарас Конощенко",
+      "birth_year": 2000,
+      "death_year": "",
+      "voice_type": "бас",
+      "birthplace": "Київ",
+      "wikidata_id": "Q2393954"
+    }
+  ],
+  "meta": {
+    "title": "Українські оперні співаки - Free Download",
+    "description": "Оперні співаки й співачки України та УРСР — роки народження і смерті, тип голосу та місце народження (за даними Вікіданих; лише записи з українською назвою). Contains 147 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Українські оперні співаки | ListBase",
+    "seo_description": "Download Українські оперні співаки — 147 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 147 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+  }
+}
