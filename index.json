@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-05T02:31:00.496Z",
-  "total_datasets": 545,
-  "total_records": 481861,
+  "generated": "2026-12-05T02:31:12.765Z",
+  "total_datasets": 546,
+  "total_records": 481905,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "sports",
@@ -12678,6 +12678,34 @@
         "xlsx": {
           "name": "uk-natsionalnyi-sklad-perepysy-1897-1989_UK.xlsx",
           "size": 8118
+        }
+      }
+    },
+    {
+      "id": "uk-prozhytkovyi-minimum-2000-2018",
+      "name": "Прожитковий мінімум в Україні за соціальними групами (2000–2018)",
+      "category": "society",
+      "record_count": 44,
+      "columns": [
+        "date_from",
+        "children_under_6_uah",
+        "children_6_18_uah",
+        "able_bodied_uah",
+        "disabled_persons_uah",
+        "general_uah",
+        "legal_basis"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Прожитковий_мінімум",
+      "updated": "2026-12",
+      "size": 15349,
+      "files": {
+        "csv": {
+          "name": "uk-prozhytkovyi-minimum-2000-2018_UK.csv",
+          "size": 4507
+        },
+        "xlsx": {
+          "name": "uk-prozhytkovyi-minimum-2000-2018_UK.xlsx",
+          "size": 8961
         }
       }
     },

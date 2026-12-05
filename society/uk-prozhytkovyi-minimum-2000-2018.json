@@ -1,0 +1,457 @@
+{
+  "id": "uk-prozhytkovyi-minimum-2000-2018",
+  "name": "Прожитковий мінімум в Україні за соціальними групами (2000–2018)",
+  "title": "Прожитковий мінімум в Україні за соціальними групами (2000–2018)",
+  "description": "Розміри прожиткового мінімуму в Україні (грн на місяць) для дітей до 6 років, дітей 6–18 років, працездатних та непрацездатних осіб і загальний показник з датою початку дії та законодавчою підставою, 2000–2018 (українська Вікіпедія).",
+  "category": "society",
+  "source": "https://uk.wikipedia.org/wiki/Прожитковий_мінімум",
+  "source_url": "https://uk.wikipedia.org/wiki/Прожитковий_мінімум",
+  "updated": "2026-12",
+  "record_count": 44,
+  "columns": [
+    {
+      "key": "date_from",
+      "label": "Date From",
+      "type": "string"
+    },
+    {
+      "key": "children_under_6_uah",
+      "label": "Children Under 6 Uah",
+      "type": "number"
+    },
+    {
+      "key": "children_6_18_uah",
+      "label": "Children 6 18 Uah",
+      "type": "number"
+    },
+    {
+      "key": "able_bodied_uah",
+      "label": "Able Bodied Uah",
+      "type": "number"
+    },
+    {
+      "key": "disabled_persons_uah",
+      "label": "Disabled Persons Uah",
+      "type": "number"
+    },
+    {
+      "key": "general_uah",
+      "label": "General Uah",
+      "type": "number"
+    },
+    {
+      "key": "legal_basis",
+      "label": "Legal Basis",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "date_from": "01.01.2000",
+      "children_under_6_uah": 240.71,
+      "children_6_18_uah": 297.29,
+      "able_bodied_uah": 287.63,
+      "disabled_persons_uah": 216.56,
+      "general_uah": 270.1,
+      "legal_basis": "ст. 1 Закону від 05.10.2000 № 2025-III"
+    },
+    {
+      "date_from": "01.01.2001",
+      "children_under_6_uah": 276.48,
+      "children_6_18_uah": 345.66,
+      "able_bodied_uah": 331.05,
+      "disabled_persons_uah": 248.77,
+      "general_uah": 311.3,
+      "legal_basis": "ст. 1 Закону від 22.03.2001 № 2330-III"
+    },
+    {
+      "date_from": "01.01.2002",
+      "children_under_6_uah": 307,
+      "children_6_18_uah": 384,
+      "able_bodied_uah": 365,
+      "disabled_persons_uah": 268,
+      "general_uah": 342,
+      "legal_basis": "ст. 1 Закону від 15.11.2001 № 2780-III"
+    },
+    {
+      "date_from": "01.01.2004",
+      "children_under_6_uah": 324.49,
+      "children_6_18_uah": 404.79,
+      "able_bodied_uah": 386.73,
+      "disabled_persons_uah": 284.69,
+      "general_uah": 362.23,
+      "legal_basis": "ст. 1 Законувід 11.05.2004 № 1704-IV"
+    },
+    {
+      "date_from": "01.01.2005",
+      "children_under_6_uah": 376,
+      "children_6_18_uah": 468,
+      "able_bodied_uah": 453,
+      "disabled_persons_uah": 332,
+      "general_uah": 423,
+      "legal_basis": "ст. 1 Закону від 19.10.2004 № 2089-IV"
+    },
+    {
+      "date_from": "01.01.2006",
+      "children_under_6_uah": 400,
+      "children_6_18_uah": 514,
+      "able_bodied_uah": 483,
+      "disabled_persons_uah": 350,
+      "general_uah": 453,
+      "legal_basis": "ст. 65 Закону від 20.12.2005 № 3235-IV"
+    },
+    {
+      "date_from": "01.04.2006",
+      "children_under_6_uah": 410,
+      "children_6_18_uah": 527,
+      "able_bodied_uah": 496,
+      "disabled_persons_uah": 359,
+      "general_uah": 465,
+      "legal_basis": "ст. 65 Закону від 20.12.2005 № 3235-IV"
+    },
+    {
+      "date_from": "01.10.2006",
+      "children_under_6_uah": 418,
+      "children_6_18_uah": 536,
+      "able_bodied_uah": 505,
+      "disabled_persons_uah": 366,
+      "general_uah": 472,
+      "legal_basis": "ст. 65 Закону від 20.12.2005 № 3235-IV"
+    },
+    {
+      "date_from": "01.01.2007",
+      "children_under_6_uah": 434,
+      "children_6_18_uah": 558,
+      "able_bodied_uah": 525,
+      "disabled_persons_uah": 380,
+      "general_uah": 492,
+      "legal_basis": "ст. 62 Закону від 19.12.2006 № 489-V"
+    },
+    {
+      "date_from": "01.04.2007",
+      "children_under_6_uah": 463,
+      "children_6_18_uah": 595,
+      "able_bodied_uah": 561,
+      "disabled_persons_uah": 406,
+      "general_uah": 525,
+      "legal_basis": "ст. 62 Закону від 19.12.2006 № 489-V"
+    },
+    {
+      "date_from": "01.10.2007",
+      "children_under_6_uah": 470,
+      "children_6_18_uah": 604,
+      "able_bodied_uah": 568,
+      "disabled_persons_uah": 411,
+      "general_uah": 532,
+      "legal_basis": "ст. 62 Закону від 19.12.2006 № 489-V"
+    },
+    {
+      "date_from": "01.01.2008",
+      "children_under_6_uah": 526,
+      "children_6_18_uah": 663,
+      "able_bodied_uah": 633,
+      "disabled_persons_uah": 470,
+      "general_uah": 592,
+      "legal_basis": "ст. 58 Закону від 28.12.2007 № 107-VI"
+    },
+    {
+      "date_from": "01.04.2008",
+      "children_under_6_uah": 538,
+      "children_6_18_uah": 678,
+      "able_bodied_uah": 647,
+      "disabled_persons_uah": 481,
+      "general_uah": 605,
+      "legal_basis": "ст. 58 Закону від 28.12.2007 № 107-VI"
+    },
+    {
+      "date_from": "01.07.2008",
+      "children_under_6_uah": 540,
+      "children_6_18_uah": 680,
+      "able_bodied_uah": 649,
+      "disabled_persons_uah": 482,
+      "general_uah": 607,
+      "legal_basis": "ст. 58 Закону від 28.12.2007 № 107-VI"
+    },
+    {
+      "date_from": "01.10.2008",
+      "children_under_6_uah": 557,
+      "children_6_18_uah": 701,
+      "able_bodied_uah": 669,
+      "disabled_persons_uah": 498,
+      "general_uah": 626,
+      "legal_basis": "ст. 58 Закону від 28.12.2007 № 107-VI"
+    },
+    {
+      "date_from": "01.11.2009",
+      "children_under_6_uah": 632,
+      "children_6_18_uah": 776,
+      "able_bodied_uah": 744,
+      "disabled_persons_uah": 573,
+      "general_uah": 701,
+      "legal_basis": "ст. 54 Закону від 26.12.2008 № 835-VI"
+    },
+    {
+      "date_from": "01.01.2010",
+      "children_under_6_uah": 755,
+      "children_6_18_uah": 901,
+      "able_bodied_uah": 869,
+      "disabled_persons_uah": 695,
+      "general_uah": 825,
+      "legal_basis": "ст. 52 Закону від 27.04.2010 № 2154-VI"
+    },
+    {
+      "date_from": "01.04.2010",
+      "children_under_6_uah": 767,
+      "children_6_18_uah": 917,
+      "able_bodied_uah": 884,
+      "disabled_persons_uah": 706,
+      "general_uah": 839,
+      "legal_basis": "ст. 52 Закону від 27.04.2010 № 2154-VI"
+    },
+    {
+      "date_from": "01.07.2010",
+      "children_under_6_uah": 771,
+      "children_6_18_uah": 921,
+      "able_bodied_uah": 888,
+      "disabled_persons_uah": 709,
+      "general_uah": 843,
+      "legal_basis": "ст. 52 Закону від 27.04.2010 № 2154-VI"
+    },
+    {
+      "date_from": "01.10.2010",
+      "children_under_6_uah": 787,
+      "children_6_18_uah": 941,
+      "able_bodied_uah": 907,
+      "disabled_persons_uah": 723,
+      "general_uah": 861,
+      "legal_basis": "ст. 52 Закону від 27.04.2010 № 2154-VI"
+    },
+    {
+      "date_from": "01.12.2010",
+      "children_under_6_uah": 799,
+      "children_6_18_uah": 957,
+      "able_bodied_uah": 922,
+      "disabled_persons_uah": 734,
+      "general_uah": 875,
+      "legal_basis": "ст. 52 Закону від 27.04.2010 № 2154-VI"
+    },
+    {
+      "date_from": "01.01.2011",
+      "children_under_6_uah": 816,
+      "children_6_18_uah": 977,
+      "able_bodied_uah": 941,
+      "disabled_persons_uah": 750,
+      "general_uah": 894,
+      "legal_basis": "ст. 21 Закону від 23.12.2010 № 2857-VI"
+    },
+    {
+      "date_from": "01.04.2011",
+      "children_under_6_uah": 832,
+      "children_6_18_uah": 997,
+      "able_bodied_uah": 960,
+      "disabled_persons_uah": 764,
+      "general_uah": 911,
+      "legal_basis": "ст. 21 Закону від 23.12.2010 № 2857-VI"
+    },
+    {
+      "date_from": "01.10.2011",
+      "children_under_6_uah": 853,
+      "children_6_18_uah": 1022,
+      "able_bodied_uah": 985,
+      "disabled_persons_uah": 784,
+      "general_uah": 934,
+      "legal_basis": "ст. 21 Закону від 23.12.2010 № 2857-VI"
+    },
+    {
+      "date_from": "01.12.2011",
+      "children_under_6_uah": 870,
+      "children_6_18_uah": 1042,
+      "able_bodied_uah": 1004,
+      "disabled_persons_uah": 800,
+      "general_uah": 953,
+      "legal_basis": "ст. 21 Закону від 23.12.2010 № 2857-VI"
+    },
+    {
+      "date_from": "01.01.2012",
+      "children_under_6_uah": 893,
+      "children_6_18_uah": 1112,
+      "able_bodied_uah": 1073,
+      "disabled_persons_uah": 822,
+      "general_uah": 1017,
+      "legal_basis": "ст. 12 Закону від 22.12.2011 № 4282-VI"
+    },
+    {
+      "date_from": "01.04.2012",
+      "children_under_6_uah": 911,
+      "children_6_18_uah": 1134,
+      "able_bodied_uah": 1094,
+      "disabled_persons_uah": 838,
+      "general_uah": 1037,
+      "legal_basis": "ст. 12 Закону від 22.12.2011 № 4282-VI"
+    },
+    {
+      "date_from": "01.07.2012",
+      "children_under_6_uah": 917,
+      "children_6_18_uah": 1144,
+      "able_bodied_uah": 1102,
+      "disabled_persons_uah": 844,
+      "general_uah": 1044,
+      "legal_basis": "ст. 12 Закону від 22.12.2011 № 4282-VI"
+    },
+    {
+      "date_from": "01.10.2012",
+      "children_under_6_uah": 930,
+      "children_6_18_uah": 1161,
+      "able_bodied_uah": 1118,
+      "disabled_persons_uah": 856,
+      "general_uah": 1060,
+      "legal_basis": "ст. 12 Закону від 22.12.2011 № 4282-VI"
+    },
+    {
+      "date_from": "01.12.2012",
+      "children_under_6_uah": 961,
+      "children_6_18_uah": 1197,
+      "able_bodied_uah": 1134,
+      "disabled_persons_uah": 884,
+      "general_uah": 1095,
+      "legal_basis": "ст. 12 Закону від 22.12.2011 № 4282-VI"
+    },
+    {
+      "date_from": "01.01.2013",
+      "children_under_6_uah": 972,
+      "children_6_18_uah": 1210,
+      "able_bodied_uah": 1147,
+      "disabled_persons_uah": 894,
+      "general_uah": 1108,
+      "legal_basis": "ст. 7 Закону від 06.12.2012 № 5515-VI"
+    },
+    {
+      "date_from": "01.12.2013",
+      "children_under_6_uah": 1032,
+      "children_6_18_uah": 1286,
+      "able_bodied_uah": 1218,
+      "disabled_persons_uah": 949,
+      "general_uah": 1176,
+      "legal_basis": "ст. 7 Закону від 06.12.2012 № 5515-VI"
+    },
+    {
+      "date_from": "01.01.2014",
+      "children_under_6_uah": 1032,
+      "children_6_18_uah": 1286,
+      "able_bodied_uah": 1218,
+      "disabled_persons_uah": 949,
+      "general_uah": 1176,
+      "legal_basis": "ст. 7 Закону від 16.01.2014 № 719-VII"
+    },
+    {
+      "date_from": "01.01.2015",
+      "children_under_6_uah": 1032,
+      "children_6_18_uah": 1286,
+      "able_bodied_uah": 1218,
+      "disabled_persons_uah": 949,
+      "general_uah": 1176,
+      "legal_basis": "ст. 7 Закону від 28.12.2014 № 80-VIII"
+    },
+    {
+      "date_from": "01.09.2015",
+      "children_under_6_uah": 1167,
+      "children_6_18_uah": 1455,
+      "able_bodied_uah": 1378,
+      "disabled_persons_uah": 1074,
+      "general_uah": 1330,
+      "legal_basis": "ст. 7 Закону від 28.12.2014 № 80-VIII"
+    },
+    {
+      "date_from": "01.01.2016",
+      "children_under_6_uah": 1167,
+      "children_6_18_uah": 1455,
+      "able_bodied_uah": 1378,
+      "disabled_persons_uah": 1074,
+      "general_uah": 1330,
+      "legal_basis": "ст. 7 Закону від 25.12.2015 № 928-VIII"
+    },
+    {
+      "date_from": "01.05.2016",
+      "children_under_6_uah": 1228,
+      "children_6_18_uah": 1531,
+      "able_bodied_uah": 1450,
+      "disabled_persons_uah": 1130,
+      "general_uah": 1399,
+      "legal_basis": "ст. 7 Закону від 25.12.2015 № 928-VIII"
+    },
+    {
+      "date_from": "01.12.2016",
+      "children_under_6_uah": 1355,
+      "children_6_18_uah": 1689,
+      "able_bodied_uah": 1600,
+      "disabled_persons_uah": 1247,
+      "general_uah": 1544,
+      "legal_basis": "ст. 7 Закону від 25.12.2015 № 928-VIII"
+    },
+    {
+      "date_from": "01.01.2017",
+      "children_under_6_uah": 1355,
+      "children_6_18_uah": 1689,
+      "able_bodied_uah": 1600,
+      "disabled_persons_uah": 1247,
+      "general_uah": 1544,
+      "legal_basis": "ст. 7 Закону від 21.12.2016 № 1801-VIII"
+    },
+    {
+      "date_from": "01.05.2017",
+      "children_under_6_uah": 1426,
+      "children_6_18_uah": 1777,
+      "able_bodied_uah": 1684,
+      "disabled_persons_uah": 1312,
+      "general_uah": 1624,
+      "legal_basis": "ст. 7 Закону від 21.12.2016 № 1801-VIII"
+    },
+    {
+      "date_from": "01.12.2017",
+      "children_under_6_uah": 1492,
+      "children_6_18_uah": 1860,
+      "able_bodied_uah": 1762,
+      "disabled_persons_uah": 1373,
+      "general_uah": 1700,
+      "legal_basis": "ст. 7 Закону від 21.12.2016 № 1801-VIII"
+    },
+    {
+      "date_from": "01.01.2018",
+      "children_under_6_uah": 1492,
+      "children_6_18_uah": 1860,
+      "able_bodied_uah": 1762,
+      "disabled_persons_uah": 1373,
+      "general_uah": 1700,
+      "legal_basis": "ст. 7 Закону від 07.12.2017 № 2246-VIII"
+    },
+    {
+      "date_from": "01.07.2018",
+      "children_under_6_uah": 1559,
+      "children_6_18_uah": 1944,
+      "able_bodied_uah": 1841,
+      "disabled_persons_uah": 1435,
+      "general_uah": 1777,
+      "legal_basis": "ст. 7 Закону від 07.12.2017 № 2246-VIII"
+    },
+    {
+      "date_from": "01.12.2018",
+      "children_under_6_uah": 1626,
+      "children_6_18_uah": 2027,
+      "able_bodied_uah": 1921,
+      "disabled_persons_uah": 1497,
+      "general_uah": 1853,
+      "legal_basis": "ст. 7 Закону від 07.12.2017 № 2246-VIII"
+    }
+  ],
+  "meta": {
+    "title": "Прожитковий мінімум в Україні за соціальними групами (2000–2018) - Free Download",
+    "description": "Розміри прожиткового мінімуму в Україні (грн на місяць) для дітей до 6 років, дітей 6–18 років, працездатних та непрацездатних осіб і загальний показник з датою початку дії та законодавчою підставою, 2000–2018 (українська Вікіпедія). Contains 44 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Прожитковий мінімум в Україні за соціальними групами (2000–2018) | ListBase",
+    "seo_description": "Download Прожитковий мінімум в Україні за соціальними групами (2000–2018) — 44 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 44 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Прожитковий_мінімум"
+    ]
+  }
+}
