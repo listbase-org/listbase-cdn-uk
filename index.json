@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-04T02:29:22.817Z",
-  "total_datasets": 544,
-  "total_records": 481838,
+  "generated": "2026-12-05T02:31:00.496Z",
+  "total_datasets": 545,
+  "total_records": 481861,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "music",
@@ -5786,6 +5786,31 @@
         "xlsx": {
           "name": "uk-apeliatsiini-hospodarski-ta-administratyvni-sudy_UK.xlsx",
           "size": 8225
+        }
+      }
+    },
+    {
+      "id": "uk-chynni-kodeksy-ukrainy",
+      "name": "Чинні кодекси України: номери та дати ухвалення",
+      "category": "law",
+      "record_count": 23,
+      "columns": [
+        "name",
+        "law_number",
+        "adopted",
+        "in_force_from"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Категорія:Кодекси_України",
+      "updated": "2026-12",
+      "size": 7067,
+      "files": {
+        "csv": {
+          "name": "uk-chynni-kodeksy-ukrainy_UK.csv",
+          "size": 2657
+        },
+        "xlsx": {
+          "name": "uk-chynni-kodeksy-ukrainy_UK.xlsx",
+          "size": 8038
         }
       }
     },

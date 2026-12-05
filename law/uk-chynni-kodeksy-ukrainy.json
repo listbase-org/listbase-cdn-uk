@@ -1,0 +1,184 @@
+{
+  "id": "uk-chynni-kodeksy-ukrainy",
+  "name": "Чинні кодекси України: номери та дати ухвалення",
+  "title": "Чинні кодекси України: номери та дати ухвалення",
+  "description": "Перелік чинних кодексів України (Цивільний, Кримінальний, Податковий, Кодекс законів про працю та ін.) з номером закону, датою ухвалення та датою набрання чинності за даними української Вікіпедії.",
+  "category": "law",
+  "source": "https://uk.wikipedia.org/wiki/Категорія:Кодекси_України",
+  "source_url": "https://uk.wikipedia.org/wiki/Категорія:Кодекси_України",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "law_number",
+      "label": "Law Number",
+      "type": "string"
+    },
+    {
+      "key": "adopted",
+      "label": "Adopted",
+      "type": "string"
+    },
+    {
+      "key": "in_force_from",
+      "label": "In Force From",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Бюджетний кодекс України",
+      "law_number": "2456-VI",
+      "adopted": "8 липня 2010",
+      "in_force_from": "1 січня 2011"
+    },
+    {
+      "name": "Виборчий кодекс України",
+      "law_number": "396-IX",
+      "adopted": "19 грудня 2019",
+      "in_force_from": ""
+    },
+    {
+      "name": "Водний кодекс України",
+      "law_number": "213-95",
+      "adopted": "6 червня 1995",
+      "in_force_from": "20 липня 1995"
+    },
+    {
+      "name": "Господарський процесуальний кодекс України",
+      "law_number": "1798-XII",
+      "adopted": "6 листопада 1991",
+      "in_force_from": "1 березня 1992"
+    },
+    {
+      "name": "Житловий кодекс України",
+      "law_number": "5464-X",
+      "adopted": "30 червня 1983",
+      "in_force_from": "1 січня 1984"
+    },
+    {
+      "name": "Земельний кодекс України",
+      "law_number": "2768-III",
+      "adopted": "25 жовтня 2001",
+      "in_force_from": ""
+    },
+    {
+      "name": "Кодекс адміністративного судочинства України",
+      "law_number": "2747-IV",
+      "adopted": "6 липня 2005",
+      "in_force_from": "1 вересня 2005"
+    },
+    {
+      "name": "Кодекс законів про працю України",
+      "law_number": "322-VIII",
+      "adopted": "10 грудня 1971",
+      "in_force_from": "17 грудня 1971"
+    },
+    {
+      "name": "Кодекс торговельного мореплавства України",
+      "law_number": "176-95",
+      "adopted": "23 травня 1995",
+      "in_force_from": "12 липня 1995"
+    },
+    {
+      "name": "Кодекс України з процедур банкрутства",
+      "law_number": "2597-VIII",
+      "adopted": "18 жовтня 2018",
+      "in_force_from": "21 жовтня 2019"
+    },
+    {
+      "name": "Кодекс України про адміністративні правопорушення",
+      "law_number": "80731-X",
+      "adopted": "7 грудня 1984",
+      "in_force_from": ""
+    },
+    {
+      "name": "Кодекс України про надра",
+      "law_number": "132/94-вр",
+      "adopted": "14 липня 1994",
+      "in_force_from": "27 липня 1994"
+    },
+    {
+      "name": "Кодекс цивільного захисту України",
+      "law_number": "5403-VI",
+      "adopted": "2 жовтня 2012",
+      "in_force_from": "21 листопада 2012"
+    },
+    {
+      "name": "Кримінальний кодекс України",
+      "law_number": "2341-XIV",
+      "adopted": "5 квітня 2001",
+      "in_force_from": "1 вересня 2001"
+    },
+    {
+      "name": "Кримінальний процесуальний кодекс України",
+      "law_number": "4651-VI",
+      "adopted": "13 квітня 2012",
+      "in_force_from": "20 листопада 2012"
+    },
+    {
+      "name": "Кримінально-виконавчий кодекс України",
+      "law_number": "1129-IV",
+      "adopted": "11 липня 2003",
+      "in_force_from": "1 січня 2004"
+    },
+    {
+      "name": "Лісовий кодекс України",
+      "law_number": "3852-XII",
+      "adopted": "21 січня 1994",
+      "in_force_from": "13 квітня 1994"
+    },
+    {
+      "name": "Митний кодекс України",
+      "law_number": "4495-VI",
+      "adopted": "13 березня 2012",
+      "in_force_from": ""
+    },
+    {
+      "name": "Повітряний кодекс України",
+      "law_number": "3393-VI",
+      "adopted": "19 травня 2011",
+      "in_force_from": "16 вересня 2011"
+    },
+    {
+      "name": "Податковий кодекс України",
+      "law_number": "2755-VI",
+      "adopted": "2 грудня 2010",
+      "in_force_from": "1 січня 2011"
+    },
+    {
+      "name": "Сімейний кодекс України",
+      "law_number": "2947-XIV",
+      "adopted": "10 січня 2002",
+      "in_force_from": "26 лютого 2002"
+    },
+    {
+      "name": "Цивільний кодекс України",
+      "law_number": "435-IV",
+      "adopted": "16 січня 2003",
+      "in_force_from": "1 січня 2004"
+    },
+    {
+      "name": "Цивільний процесуальний кодекс України",
+      "law_number": "1618-IV",
+      "adopted": "18 березня 2004",
+      "in_force_from": "1 вересня 2005"
+    }
+  ],
+  "meta": {
+    "title": "Чинні кодекси України: номери та дати ухвалення - Free Download",
+    "description": "Перелік чинних кодексів України (Цивільний, Кримінальний, Податковий, Кодекс законів про працю та ін.) з номером закону, датою ухвалення та датою набрання чинності за даними української Вікіпедії. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Чинні кодекси України: номери та дати ухвалення | ListBase",
+    "seo_description": "Download Чинні кодекси України: номери та дати ухвалення — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Категорія:Кодекси_України"
+    ]
+  }
+}
