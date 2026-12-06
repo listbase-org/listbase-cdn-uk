@@ -1,0 +1,502 @@
+{
+  "id": "uk-minimalna-zarobitna-plata-istoriia",
+  "name": "Мінімальна заробітна плата в Україні: історія змін (1964–2026)",
+  "title": "Мінімальна заробітна плата в Україні: історія змін (1964–2026)",
+  "description": "Розмір мінімальної місячної заробітної плати в Україні (у гривнях, до 1996 року — у карбованцях/рублях) з датою набрання чинності та нормативним актом, від радянських часів до 2026 року, за даними україномовної Вікіпедії.",
+  "category": "economy",
+  "source": "https://uk.wikipedia.org/wiki/Мінімальна_заробітна_плата_в_Україні",
+  "source_url": "https://uk.wikipedia.org/wiki/Мінімальна_заробітна_плата_в_Україні",
+  "updated": "2026-12",
+  "record_count": 76,
+  "columns": [
+    {
+      "key": "effective_from",
+      "label": "Effective From",
+      "type": "string"
+    },
+    {
+      "key": "minimum_wage",
+      "label": "Minimum Wage",
+      "type": "number"
+    },
+    {
+      "key": "currency",
+      "label": "Currency",
+      "type": "string"
+    },
+    {
+      "key": "legal_basis",
+      "label": "Legal Basis",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "effective_from": "01.01.2026",
+      "minimum_wage": 8647,
+      "currency": "грн",
+      "legal_basis": "стаття 8 Закону України «Про Державний бюджет України на 2026 рік»"
+    },
+    {
+      "effective_from": "01.01.2025",
+      "minimum_wage": 8000,
+      "currency": "грн",
+      "legal_basis": "стаття 8 Закону України «Про Державний бюджет України на 2025 рік»"
+    },
+    {
+      "effective_from": "01.04.2024",
+      "minimum_wage": 8000,
+      "currency": "грн",
+      "legal_basis": "стаття 8 Закону України «Про Державний бюджет України на 2024 рік»"
+    },
+    {
+      "effective_from": "01.01.2024",
+      "minimum_wage": 7100,
+      "currency": "грн",
+      "legal_basis": "стаття 8 Закону України «Про Державний бюджет України на 2024 рік»"
+    },
+    {
+      "effective_from": "01.01.2023",
+      "minimum_wage": 6700,
+      "currency": "грн",
+      "legal_basis": "стаття 8 Закону України «Про Державний бюджет України на 2023 рік»"
+    },
+    {
+      "effective_from": "01.10.2022",
+      "minimum_wage": 6700,
+      "currency": "грн",
+      "legal_basis": "стаття 8 Закону України «Про Державний бюджет України на 2022 рік»"
+    },
+    {
+      "effective_from": "01.01.2022",
+      "minimum_wage": 6500,
+      "currency": "грн",
+      "legal_basis": "стаття 8 Закону України «Про Державний бюджет України на 2022 рік»"
+    },
+    {
+      "effective_from": "01.12.2021",
+      "minimum_wage": 6500,
+      "currency": "грн",
+      "legal_basis": "стаття 8 Закону України «Про Державний бюджет України на 2021 рік»"
+    },
+    {
+      "effective_from": "01.01.2021",
+      "minimum_wage": 6000,
+      "currency": "грн",
+      "legal_basis": "стаття 8 Закону України «Про Державний бюджет України на 2021 рік»"
+    },
+    {
+      "effective_from": "01.09.2020",
+      "minimum_wage": 5000,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.01.2020",
+      "minimum_wage": 4723,
+      "currency": "грн",
+      "legal_basis": "Закон України «Про Державний бюджет України на 2020 рік»"
+    },
+    {
+      "effective_from": "01.01.2019",
+      "minimum_wage": 4173,
+      "currency": "грн",
+      "legal_basis": "Закон України «Про Державний бюджет України на 2019 рік»"
+    },
+    {
+      "effective_from": "01.01.2018",
+      "minimum_wage": 3723,
+      "currency": "грн",
+      "legal_basis": "Закон України «Про Державний бюджет України на 2018 рік»"
+    },
+    {
+      "effective_from": "01.01.2017",
+      "minimum_wage": 3200,
+      "currency": "грн",
+      "legal_basis": "Закон України «Про Державний бюджет України на 2017 рік»"
+    },
+    {
+      "effective_from": "01.12.2016",
+      "minimum_wage": 1600,
+      "currency": "грн",
+      "legal_basis": "Закон України «Про Державний бюджет України на 2016 рік»"
+    },
+    {
+      "effective_from": "01.05.2016",
+      "minimum_wage": 1450,
+      "currency": "грн",
+      "legal_basis": "Закон України «Про Державний бюджет України на 2016 рік»"
+    },
+    {
+      "effective_from": "01.09.2015",
+      "minimum_wage": 1378,
+      "currency": "грн",
+      "legal_basis": "Закон України «Про Державний бюджет України на 2015 рік» від 28.12.2014 № 80-VIII, (стаття 8)"
+    },
+    {
+      "effective_from": "01.12.2013",
+      "minimum_wage": 1218,
+      "currency": "грн",
+      "legal_basis": "Закон України «Про Державний бюджет України на 2014 рік» від 16.01.2014 № 719-VII, (стаття 8)"
+    },
+    {
+      "effective_from": "01.01.2013",
+      "minimum_wage": 1147,
+      "currency": "грн",
+      "legal_basis": "Закон України «Про Державний бюджет України на 2013 рік» від 06.12.2012 № 5515-VI, (стаття 8)"
+    },
+    {
+      "effective_from": "01.12.2012",
+      "minimum_wage": 1134,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.10.2012",
+      "minimum_wage": 1118,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.07.2012",
+      "minimum_wage": 1102,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.04.2012",
+      "minimum_wage": 1094,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.01.2012",
+      "minimum_wage": 1073,
+      "currency": "грн",
+      "legal_basis": "Закон України «Про Державний бюджет України на 2012 рік» від 22.12.2011 № 4282-VI, (стаття 13)"
+    },
+    {
+      "effective_from": "01.12.2011",
+      "minimum_wage": 1004,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.10.2011",
+      "minimum_wage": 985,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.04.2011",
+      "minimum_wage": 960,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.01.2011",
+      "minimum_wage": 941,
+      "currency": "грн",
+      "legal_basis": "Закон України «Про Державний бюджет України на 2011 рік» від 23.12.2010 № 2857-VI, (стаття 22)"
+    },
+    {
+      "effective_from": "01.12.2010",
+      "minimum_wage": 922,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.10.2010",
+      "minimum_wage": 907,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.07.2010",
+      "minimum_wage": 888,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.04.2010",
+      "minimum_wage": 884,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.01.2010",
+      "minimum_wage": 869,
+      "currency": "грн",
+      "legal_basis": "Закон України «Про Державний бюджет України на 2010 рік» від 27.04.2010 № 2154-VI (стаття 53)-/-"
+    },
+    {
+      "effective_from": "01.11.2009",
+      "minimum_wage": 744,
+      "currency": "грн",
+      "legal_basis": "Закон України «Про встановлення прожиткового мінімуму та мінімальної заробітної плати» від 20 жовтня 2009 року N 1646-VI (стаття 2), Закон України «Про внесення змін до Закону України „Про Державний бюджет України на 2009 рік“» від 06 листопада 2009 року N 1715-VI (п. 2), -/-"
+    },
+    {
+      "effective_from": "01.10.2009",
+      "minimum_wage": 650,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.07.2009",
+      "minimum_wage": 630,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.04.2009",
+      "minimum_wage": 625,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.01.2009",
+      "minimum_wage": 605,
+      "currency": "грн",
+      "legal_basis": "Закон України «Про Державний бюджет України на 2009 рік» від 26 грудня 2008 року N 835-VI (стаття 55)"
+    },
+    {
+      "effective_from": "01.12.2008",
+      "minimum_wage": 605,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.10.2008",
+      "minimum_wage": 545,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.04.2008",
+      "minimum_wage": 525,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.01.2008",
+      "minimum_wage": 515,
+      "currency": "грн",
+      "legal_basis": "Закон України «Про Державний бюджет України на 2008 рік та про внесення змін до деяких законодавчих актів України» від 28 грудня 2007 року N 107-VI (стаття 59)"
+    },
+    {
+      "effective_from": "01.10.2007",
+      "minimum_wage": 460,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.07.2007",
+      "minimum_wage": 440,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.04.2007",
+      "minimum_wage": 420,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.12.2006",
+      "minimum_wage": 400,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.07.2006",
+      "minimum_wage": 375,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.01.2006",
+      "minimum_wage": 350,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.09.2005",
+      "minimum_wage": 332,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.07.2005",
+      "minimum_wage": 310,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.04.2005",
+      "minimum_wage": 290,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.01.2005",
+      "minimum_wage": 262,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.09.2004",
+      "minimum_wage": 237,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.12.2003",
+      "minimum_wage": 205,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.01.2003",
+      "minimum_wage": 185,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.07.2002",
+      "minimum_wage": 165,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.01.2002",
+      "minimum_wage": 140,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.07.2000",
+      "minimum_wage": 118,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.04.2000",
+      "minimum_wage": 90,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.01.1999",
+      "minimum_wage": 74,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.07.1998",
+      "minimum_wage": 55,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.01.1998",
+      "minimum_wage": 45,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "02.09.1996",
+      "minimum_wage": 15,
+      "currency": "грн",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.03.1996",
+      "minimum_wage": 1500000,
+      "currency": "крб",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.12.1993",
+      "minimum_wage": 60000,
+      "currency": "крб",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.09.1993",
+      "minimum_wage": 20000,
+      "currency": "крб",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.06.1993",
+      "minimum_wage": 6900,
+      "currency": "крб",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.01.1993",
+      "minimum_wage": 4600,
+      "currency": "крб",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.11.1992",
+      "minimum_wage": 2300,
+      "currency": "крб",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.05.1992",
+      "minimum_wage": 900,
+      "currency": "крб",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.12.1991",
+      "minimum_wage": 400,
+      "currency": "крб",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.07.1991",
+      "minimum_wage": 185,
+      "currency": "крб",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "з 1990 року",
+      "minimum_wage": 100,
+      "currency": "крб",
+      "legal_basis": ""
+    },
+    {
+      "effective_from": "01.01.1977",
+      "minimum_wage": 70,
+      "currency": "крб",
+      "legal_basis": "Для робітників, зайнятих у виробничих галузях народного хозяйства - з 1973 року Для інших робітників - з 1977 року"
+    },
+    {
+      "effective_from": "01.01.1968",
+      "minimum_wage": 60,
+      "currency": "крб",
+      "legal_basis": "Постанова ЦК КПРС від 20.11.1967 про затвердження нових тарифних ставок і окладів і підвищення мінімальної заробітної плати до 60 крб в місяць"
+    },
+    {
+      "effective_from": "1964-1965",
+      "minimum_wage": 45,
+      "currency": "крб",
+      "legal_basis": "Постанова ЦК КПРС від 15.07.1964 про підвищення заробітної плати робітникам просвіти, охорони здоров'я, ЖКХ, торгівлі, культури, що обслуговувають населення"
+    }
+  ],
+  "meta": {
+    "title": "Мінімальна заробітна плата в Україні: історія змін (1964–2026) - Free Download",
+    "description": "Розмір мінімальної місячної заробітної плати в Україні (у гривнях, до 1996 року — у карбованцях/рублях) з датою набрання чинності та нормативним актом, від радянських часів до 2026 року, за даними україномовної Вікіпедії. Contains 76 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Мінімальна заробітна плата в Україні: історія змін (1964–2026) | ListBase",
+    "seo_description": "Download Мінімальна заробітна плата в Україні: історія змін (1964–2026) — 76 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 76 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Мінімальна_заробітна_плата_в_Україні"
+    ]
+  }
+}

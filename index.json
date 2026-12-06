@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-06T02:38:11.766Z",
-  "total_datasets": 548,
-  "total_records": 482045,
+  "generated": "2026-12-06T02:39:06.730Z",
+  "total_datasets": 549,
+  "total_records": 482121,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "education",
@@ -818,6 +818,31 @@
         "xlsx": {
           "name": "uk-holovy-natsbanku_UK.xlsx",
           "size": 7615
+        }
+      }
+    },
+    {
+      "id": "uk-minimalna-zarobitna-plata-istoriia",
+      "name": "Мінімальна заробітна плата в Україні: історія змін (1964–2026)",
+      "category": "economy",
+      "record_count": 76,
+      "columns": [
+        "effective_from",
+        "minimum_wage",
+        "currency",
+        "legal_basis"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Мінімальна_заробітна_плата_в_Україні",
+      "updated": "2026-12",
+      "size": 16751,
+      "files": {
+        "csv": {
+          "name": "uk-minimalna-zarobitna-plata-istoriia_UK.csv",
+          "size": 6624
+        },
+        "xlsx": {
+          "name": "uk-minimalna-zarobitna-plata-istoriia_UK.xlsx",
+          "size": 9488
         }
       }
     },
