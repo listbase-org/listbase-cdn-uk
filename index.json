@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-06T02:38:00.338Z",
-  "total_datasets": 547,
-  "total_records": 482034,
+  "generated": "2026-12-06T02:38:11.766Z",
+  "total_datasets": 548,
+  "total_records": 482045,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "society",
@@ -12531,6 +12531,35 @@
         "xlsx": {
           "name": "uk-roslyny-chervonoi-knyhy-ukrainy_UK.xlsx",
           "size": 38958
+        }
+      }
+    },
+    {
+      "id": "uk-ukrainski-kosmichni-aparaty-na-orbiti",
+      "name": "Українські космічні апарати, виведені на навколоземну орбіту",
+      "category": "science",
+      "record_count": 11,
+      "columns": [
+        "no",
+        "launch_date",
+        "name",
+        "launch_vehicle",
+        "launch_site",
+        "status",
+        "mass_kg",
+        "purpose"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Список_українських_космічних_апаратів,_виведених_на_навколоземну_орбіту",
+      "updated": "2026-12",
+      "size": 8576,
+      "files": {
+        "csv": {
+          "name": "uk-ukrainski-kosmichni-aparaty-na-orbiti_UK.csv",
+          "size": 3807
+        },
+        "xlsx": {
+          "name": "uk-ukrainski-kosmichni-aparaty-na-orbiti_UK.xlsx",
+          "size": 8510
         }
       }
     },
