@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-05T02:31:12.765Z",
-  "total_datasets": 546,
-  "total_records": 481905,
+  "generated": "2026-12-06T02:38:00.338Z",
+  "total_datasets": 547,
+  "total_records": 482034,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "economy",
@@ -469,6 +469,31 @@
         "xlsx": {
           "name": "uk-muzei_UK.xlsx",
           "size": 35656
+        }
+      }
+    },
+    {
+      "id": "uk-natsionalnyi-perelik-nematerialnoi-kulturnoi-spadshchyny",
+      "name": "Національний перелік елементів нематеріальної культурної спадщини України",
+      "category": "culture",
+      "record_count": 129,
+      "columns": [
+        "no",
+        "year_inscribed",
+        "element",
+        "description"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Нематеріальна_культурна_спадщина_України",
+      "updated": "2026-12",
+      "size": 55603,
+      "files": {
+        "csv": {
+          "name": "uk-natsionalnyi-perelik-nematerialnoi-kulturnoi-spadshchyny_UK.csv",
+          "size": 41825
+        },
+        "xlsx": {
+          "name": "uk-natsionalnyi-perelik-nematerialnoi-kulturnoi-spadshchyny_UK.xlsx",
+          "size": 19723
         }
       }
     },
