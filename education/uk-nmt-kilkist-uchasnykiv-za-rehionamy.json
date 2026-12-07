@@ -1,0 +1,280 @@
+{
+  "id": "uk-nmt-kilkist-uchasnykiv-za-rehionamy",
+  "name": "Кількість учасників НМТ за регіонами (2022–2026)",
+  "title": "Кількість учасників НМТ за регіонами (2022–2026)",
+  "description": "Кількість учасників національного мультипредметного тесту (НМТ) за областями України та містом Київ у 2022–2026 роках, за даними Вікіпедії українською мовою (на основі звітів Українського центру оцінювання якості освіти).",
+  "category": "education",
+  "source": "https://uk.wikipedia.org/wiki/Національний_мультипредметний_тест",
+  "source_url": "https://uk.wikipedia.org/wiki/Національний_мультипредметний_тест",
+  "updated": "2026-12",
+  "record_count": 28,
+  "columns": [
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "participants_2022",
+      "label": "Participants 2022",
+      "type": "number"
+    },
+    {
+      "key": "participants_2023",
+      "label": "Participants 2023",
+      "type": "number"
+    },
+    {
+      "key": "participants_2024",
+      "label": "Participants 2024",
+      "type": "number"
+    },
+    {
+      "key": "participants_2025",
+      "label": "Participants 2025",
+      "type": "number"
+    },
+    {
+      "key": "participants_2026",
+      "label": "Participants 2026",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "region": "Вінницька",
+      "participants_2022": 10512,
+      "participants_2023": 12876,
+      "participants_2024": 13822,
+      "participants_2025": 14278,
+      "participants_2026": 16243
+    },
+    {
+      "region": "Волинська",
+      "participants_2022": 7728,
+      "participants_2023": 10411,
+      "participants_2024": 12380,
+      "participants_2025": 12057,
+      "participants_2026": 13813
+    },
+    {
+      "region": "Дніпропетровська",
+      "participants_2022": 20859,
+      "participants_2023": 23610,
+      "participants_2024": 26374,
+      "participants_2025": 24769,
+      "participants_2026": 27569
+    },
+    {
+      "region": "Донецька",
+      "participants_2022": 6284,
+      "participants_2023": 5240,
+      "participants_2024": 4823,
+      "participants_2025": 3930,
+      "participants_2026": 3444
+    },
+    {
+      "region": "Житомирська",
+      "participants_2022": 8108,
+      "participants_2023": 10402,
+      "participants_2024": 11099,
+      "participants_2025": 11202,
+      "participants_2026": 12301
+    },
+    {
+      "region": "Закарпатська",
+      "participants_2022": 6711,
+      "participants_2023": 8406,
+      "participants_2024": 8973,
+      "participants_2025": 9094,
+      "participants_2026": 11003
+    },
+    {
+      "region": "Запорізька",
+      "participants_2022": 7358,
+      "participants_2023": 8616,
+      "participants_2024": 8168,
+      "participants_2025": 7028,
+      "participants_2026": 7980
+    },
+    {
+      "region": "Івано-Франківська",
+      "participants_2022": 9161,
+      "participants_2023": 12023,
+      "participants_2024": 12959,
+      "participants_2025": 13718,
+      "participants_2026": 15994
+    },
+    {
+      "region": "Київська",
+      "participants_2022": 12550,
+      "participants_2023": 14253,
+      "participants_2024": 15651,
+      "participants_2025": 17322,
+      "participants_2026": 20204
+    },
+    {
+      "region": "Кіровоградська",
+      "participants_2022": 5560,
+      "participants_2023": 6701,
+      "participants_2024": 7130,
+      "participants_2025": 7158,
+      "participants_2026": 8228
+    },
+    {
+      "region": "Луганська",
+      "participants_2022": 1528,
+      "participants_2023": 1155,
+      "participants_2024": 681,
+      "participants_2025": 660,
+      "participants_2026": 572
+    },
+    {
+      "region": "Львівська",
+      "participants_2022": 18857,
+      "participants_2023": 23216,
+      "participants_2024": 26721,
+      "participants_2025": 27044,
+      "participants_2026": 31490
+    },
+    {
+      "region": "Миколаївська",
+      "participants_2022": 5466,
+      "participants_2023": 6914,
+      "participants_2024": 7458,
+      "participants_2025": 7337,
+      "participants_2026": 8262
+    },
+    {
+      "region": "Одеська",
+      "participants_2022": 15195,
+      "participants_2023": 18263,
+      "participants_2024": 19368,
+      "participants_2025": 20429,
+      "participants_2026": 22938
+    },
+    {
+      "region": "Полтавська",
+      "participants_2022": 8501,
+      "participants_2023": 11311,
+      "participants_2024": 12515,
+      "participants_2025": 12951,
+      "participants_2026": 14971
+    },
+    {
+      "region": "Рівненська",
+      "participants_2022": 8903,
+      "participants_2023": 11081,
+      "participants_2024": 12102,
+      "participants_2025": 12559,
+      "participants_2026": 14510
+    },
+    {
+      "region": "Сумська",
+      "participants_2022": 6634,
+      "participants_2023": 8308,
+      "participants_2024": 9026,
+      "participants_2025": 8361,
+      "participants_2026": 8764
+    },
+    {
+      "region": "Тернопільська",
+      "participants_2022": 7227,
+      "participants_2023": 9247,
+      "participants_2024": 10048,
+      "participants_2025": 10390,
+      "participants_2026": 12202
+    },
+    {
+      "region": "Харківська",
+      "participants_2022": 13715,
+      "participants_2023": 16305,
+      "participants_2024": 17360,
+      "participants_2025": 16845,
+      "participants_2026": 18207
+    },
+    {
+      "region": "Херсонська",
+      "participants_2022": 2300,
+      "participants_2023": 2529,
+      "participants_2024": 2117,
+      "participants_2025": 2073,
+      "participants_2026": 1868
+    },
+    {
+      "region": "Хмельницька",
+      "participants_2022": 8345,
+      "participants_2023": 10820,
+      "participants_2024": 11358,
+      "participants_2025": 11939,
+      "participants_2026": 13207
+    },
+    {
+      "region": "Черкаська",
+      "participants_2022": 6967,
+      "participants_2023": 8962,
+      "participants_2024": 9915,
+      "participants_2025": 9946,
+      "participants_2026": 10895
+    },
+    {
+      "region": "Чернівецька",
+      "participants_2022": 5153,
+      "participants_2023": 6869,
+      "participants_2024": 7328,
+      "participants_2025": 7678,
+      "participants_2026": 8719
+    },
+    {
+      "region": "Чернігівська",
+      "participants_2022": 6054,
+      "participants_2023": 7155,
+      "participants_2024": 7674,
+      "participants_2025": 7836,
+      "participants_2026": 8646
+    },
+    {
+      "region": "м. Київ",
+      "participants_2022": 24428,
+      "participants_2023": 30568,
+      "participants_2024": 33759,
+      "participants_2025": 36107,
+      "participants_2026": 42087
+    },
+    {
+      "region": "Україна",
+      "participants_2022": 234104,
+      "participants_2023": 285241,
+      "participants_2024": 308809,
+      "participants_2025": 312711,
+      "participants_2026": 354117
+    },
+    {
+      "region": "За межами України",
+      "participants_2022": "",
+      "participants_2023": 3694,
+      "participants_2024": 3699,
+      "participants_2025": 4380,
+      "participants_2026": 5864
+    },
+    {
+      "region": "Всього",
+      "participants_2022": 234104,
+      "participants_2023": 288935,
+      "participants_2024": 312508,
+      "participants_2025": 317091,
+      "participants_2026": 359981
+    }
+  ],
+  "meta": {
+    "title": "Кількість учасників НМТ за регіонами (2022–2026) - Free Download",
+    "description": "Кількість учасників національного мультипредметного тесту (НМТ) за областями України та містом Київ у 2022–2026 роках, за даними Вікіпедії українською мовою (на основі звітів Українського центру оцінювання якості освіти). Contains 28 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Кількість учасників НМТ за регіонами (2022–2026) | ListBase",
+    "seo_description": "Download Кількість учасників НМТ за регіонами (2022–2026) — 28 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 28 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Національний_мультипредметний_тест"
+    ]
+  }
+}

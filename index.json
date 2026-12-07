@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-07T02:20:30.990Z",
-  "total_datasets": 551,
-  "total_records": 482267,
+  "generated": "2026-12-07T02:20:43.172Z",
+  "total_datasets": 552,
+  "total_records": 482295,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 27
+      "dataset_count": 28
     },
     {
       "id": "entertainment",
@@ -1676,6 +1676,33 @@
         "xlsx": {
           "name": "uk-mykolaivska-zaklady-serednoyi-osvity_UK.xlsx",
           "size": 94566
+        }
+      }
+    },
+    {
+      "id": "uk-nmt-kilkist-uchasnykiv-za-rehionamy",
+      "name": "Кількість учасників НМТ за регіонами (2022–2026)",
+      "category": "education",
+      "record_count": 28,
+      "columns": [
+        "region",
+        "participants_2022",
+        "participants_2023",
+        "participants_2024",
+        "participants_2025",
+        "participants_2026"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Національний_мультипредметний_тест",
+      "updated": "2026-12",
+      "size": 8952,
+      "files": {
+        "csv": {
+          "name": "uk-nmt-kilkist-uchasnykiv-za-rehionamy_UK.csv",
+          "size": 1829
+        },
+        "xlsx": {
+          "name": "uk-nmt-kilkist-uchasnykiv-za-rehionamy_UK.xlsx",
+          "size": 8120
         }
       }
     },
