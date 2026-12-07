@@ -1,0 +1,345 @@
+{
+  "id": "uk-krymskotatarska-abetka-vidpovidnist-alfavitiv",
+  "name": "Кримськотатарська абетка: відповідність латиниці, кирилиці та арабиці",
+  "title": "Кримськотатарська абетка: відповідність латиниці, кирилиці та арабиці",
+  "description": "Таблиця відповідності літер кримськотатарської абетки — сучасна латиниця (з 1992 р.), кирилиця, латиниця 1928–1938 рр., арабиця та вимова за МФА, за даними Вікіпедії українською мовою.",
+  "category": "language",
+  "source": "https://uk.wikipedia.org/wiki/Кримськотатарська_абетка",
+  "source_url": "https://uk.wikipedia.org/wiki/Кримськотатарська_абетка",
+  "updated": "2026-12",
+  "record_count": 42,
+  "columns": [
+    {
+      "key": "latin_since_1992",
+      "label": "Latin Since 1992",
+      "type": "string"
+    },
+    {
+      "key": "cyrillic",
+      "label": "Cyrillic",
+      "type": "string"
+    },
+    {
+      "key": "latin_1928_1938",
+      "label": "Latin 1928 1938",
+      "type": "string"
+    },
+    {
+      "key": "arabic",
+      "label": "Arabic",
+      "type": "string"
+    },
+    {
+      "key": "ipa",
+      "label": "Ipa",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "latin_since_1992": "А а",
+      "cyrillic": "А а",
+      "latin_1928_1938": "A a",
+      "arabic": "ﻩ,ا,آ",
+      "ipa": "/a/"
+    },
+    {
+      "latin_since_1992": "B b",
+      "cyrillic": "Б б",
+      "latin_1928_1938": "B в",
+      "arabic": "ب",
+      "ipa": "/b/"
+    },
+    {
+      "latin_since_1992": "C c",
+      "cyrillic": "Дж дж",
+      "latin_1928_1938": "Ç ç",
+      "arabic": "ﺝ",
+      "ipa": "/ʤ/"
+    },
+    {
+      "latin_since_1992": "Ç ç",
+      "cyrillic": "Ч ч",
+      "latin_1928_1938": "C c",
+      "arabic": "چ",
+      "ipa": "/ʧ/"
+    },
+    {
+      "latin_since_1992": "D d",
+      "cyrillic": "Д д",
+      "latin_1928_1938": "D d",
+      "arabic": "ﺽ,د",
+      "ipa": "/d/"
+    },
+    {
+      "latin_since_1992": "E e",
+      "cyrillic": "Е е, Э э",
+      "latin_1928_1938": "E e",
+      "arabic": "ا,ﻩ, -",
+      "ipa": "/e/"
+    },
+    {
+      "latin_since_1992": "F f",
+      "cyrillic": "Ф ф",
+      "latin_1928_1938": "F f",
+      "arabic": "ﻑ",
+      "ipa": "/f/, /ɸ/"
+    },
+    {
+      "latin_since_1992": "G g",
+      "cyrillic": "Г г",
+      "latin_1928_1938": "G g",
+      "arabic": "گ",
+      "ipa": "/g/"
+    },
+    {
+      "latin_since_1992": "Ğ ğ",
+      "cyrillic": "Гъ гъ",
+      "latin_1928_1938": "Ƣ ƣ",
+      "arabic": "ﻍ",
+      "ipa": "/ʁ/"
+    },
+    {
+      "latin_since_1992": "H h",
+      "cyrillic": "Х х",
+      "latin_1928_1938": "X x",
+      "arabic": "ﺥ",
+      "ipa": "/x/"
+    },
+    {
+      "latin_since_1992": "I ı",
+      "cyrillic": "Ы ы",
+      "latin_1928_1938": "Ь ь",
+      "arabic": "اي,ي, —",
+      "ipa": "/ɯ/"
+    },
+    {
+      "latin_since_1992": "İ i",
+      "cyrillic": "И и",
+      "latin_1928_1938": "I i",
+      "arabic": "اي,ي, —",
+      "ipa": "/i/, /ɨ/"
+    },
+    {
+      "latin_since_1992": "J j",
+      "cyrillic": "Ж ж",
+      "latin_1928_1938": "Ƶ ƶ",
+      "arabic": "ژ",
+      "ipa": "/ʐ/"
+    },
+    {
+      "latin_since_1992": "K k",
+      "cyrillic": "К к",
+      "latin_1928_1938": "K k",
+      "arabic": "ك",
+      "ipa": "/k/"
+    },
+    {
+      "latin_since_1992": "L l",
+      "cyrillic": "Л л",
+      "latin_1928_1938": "L l",
+      "arabic": "ل",
+      "ipa": "/l/"
+    },
+    {
+      "latin_since_1992": "M m",
+      "cyrillic": "М м",
+      "latin_1928_1938": "M m",
+      "arabic": "م",
+      "ipa": "/m/"
+    },
+    {
+      "latin_since_1992": "N n",
+      "cyrillic": "Н н",
+      "latin_1928_1938": "N n",
+      "arabic": "ن",
+      "ipa": "/n/"
+    },
+    {
+      "latin_since_1992": "Ñ ñ",
+      "cyrillic": "Нъ нъ",
+      "latin_1928_1938": "Ꞑ ꞑ",
+      "arabic": "ڭ",
+      "ipa": "/ŋ/"
+    },
+    {
+      "latin_since_1992": "O o",
+      "cyrillic": "О о",
+      "latin_1928_1938": "O o",
+      "arabic": "او,و",
+      "ipa": "/o/"
+    },
+    {
+      "latin_since_1992": "Ö ö",
+      "cyrillic": "ё, о",
+      "latin_1928_1938": "Ɵ ɵ",
+      "arabic": "او,و",
+      "ipa": "/ø/, /ʲo/"
+    },
+    {
+      "latin_since_1992": "P p",
+      "cyrillic": "П п",
+      "latin_1928_1938": "P p",
+      "arabic": "پ",
+      "ipa": "/p/"
+    },
+    {
+      "latin_since_1992": "Q q",
+      "cyrillic": "Къ къ",
+      "latin_1928_1938": "Q q",
+      "arabic": "ق",
+      "ipa": "/q/"
+    },
+    {
+      "latin_since_1992": "R r",
+      "cyrillic": "Р р",
+      "latin_1928_1938": "R r",
+      "arabic": "ﺭ",
+      "ipa": "/r/"
+    },
+    {
+      "latin_since_1992": "S s",
+      "cyrillic": "С с",
+      "latin_1928_1938": "S s",
+      "arabic": "ﺹ,ﺱ",
+      "ipa": "/s/"
+    },
+    {
+      "latin_since_1992": "Ş ş",
+      "cyrillic": "Ш ш",
+      "latin_1928_1938": "Ş ş",
+      "arabic": "ش",
+      "ipa": "/ʃ/"
+    },
+    {
+      "latin_since_1992": "T t",
+      "cyrillic": "Т т",
+      "latin_1928_1938": "T t",
+      "arabic": "ﻁ,ت",
+      "ipa": "/t/"
+    },
+    {
+      "latin_since_1992": "U u",
+      "cyrillic": "У у",
+      "latin_1928_1938": "U u",
+      "arabic": "او,و",
+      "ipa": "/u/"
+    },
+    {
+      "latin_since_1992": "Ü ü",
+      "cyrillic": "ю, у",
+      "latin_1928_1938": "Y y",
+      "arabic": "او,و",
+      "ipa": "/y/, /ʲu/"
+    },
+    {
+      "latin_since_1992": "V v",
+      "cyrillic": "В в",
+      "latin_1928_1938": "V v",
+      "arabic": "و",
+      "ipa": "/v/, /w/"
+    },
+    {
+      "latin_since_1992": "Y y",
+      "cyrillic": "Й й",
+      "latin_1928_1938": "J j",
+      "arabic": "ي",
+      "ipa": "/j/"
+    },
+    {
+      "latin_since_1992": "Z z",
+      "cyrillic": "З з",
+      "latin_1928_1938": "Z z",
+      "arabic": "ﻅ,ﺽ,ﺬ,ز",
+      "ipa": "/z/"
+    },
+    {
+      "latin_since_1992": "â",
+      "cyrillic": "Я я",
+      "latin_1928_1938": "'a",
+      "arabic": "يا",
+      "ipa": "/ʲa/"
+    },
+    {
+      "latin_since_1992": "ö, yo, yö",
+      "cyrillic": "Ё ё",
+      "latin_1928_1938": "ɵ, jo, jɵ",
+      "arabic": "او,يو,و",
+      "ipa": "/jo/, /jø/, /ø/, /ʲo/"
+    },
+    {
+      "latin_since_1992": "ts",
+      "cyrillic": "Ц ц",
+      "latin_1928_1938": "ts",
+      "arabic": "تس",
+      "ipa": "/ʦ/"
+    },
+    {
+      "latin_since_1992": "şç",
+      "cyrillic": "Щ щ",
+      "latin_1928_1938": "şc",
+      "arabic": "شچ",
+      "ipa": "/ɕ/"
+    },
+    {
+      "latin_since_1992": "-",
+      "cyrillic": "Ь ь",
+      "latin_1928_1938": "-",
+      "arabic": "-",
+      "ipa": "-"
+    },
+    {
+      "latin_since_1992": "-",
+      "cyrillic": "Ъ ъ",
+      "latin_1928_1938": "-",
+      "arabic": "-",
+      "ipa": "-"
+    },
+    {
+      "latin_since_1992": "e",
+      "cyrillic": "Э э",
+      "latin_1928_1938": "e",
+      "arabic": "ﻩ, -",
+      "ipa": "/e/"
+    },
+    {
+      "latin_since_1992": "ü, yu, yü",
+      "cyrillic": "Ю ю",
+      "latin_1928_1938": "y, ju, jy",
+      "arabic": "او,يو,و",
+      "ipa": "/y/, /jy/, /ju/, /ʲu/"
+    },
+    {
+      "latin_since_1992": "â, ya",
+      "cyrillic": "Я я",
+      "latin_1928_1938": "' a, ja",
+      "arabic": "يا,ا",
+      "ipa": "/ja/"
+    },
+    {
+      "latin_since_1992": "-",
+      "cyrillic": "-",
+      "latin_1928_1938": "H h",
+      "arabic": "ﺡ,ﻩ",
+      "ipa": "/ħ/"
+    },
+    {
+      "latin_since_1992": "-",
+      "cyrillic": "-",
+      "latin_1928_1938": "-",
+      "arabic": "ﻉ",
+      "ipa": "/ʕ/"
+    }
+  ],
+  "meta": {
+    "title": "Кримськотатарська абетка: відповідність латиниці, кирилиці та арабиці - Free Download",
+    "description": "Таблиця відповідності літер кримськотатарської абетки — сучасна латиниця (з 1992 р.), кирилиця, латиниця 1928–1938 рр., арабиця та вимова за МФА, за даними Вікіпедії українською мовою. Contains 42 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Кримськотатарська абетка: відповідність латиниці, кирилиці та арабиці | ListBase",
+    "seo_description": "Download Кримськотатарська абетка: відповідність латиниці, кирилиці та арабиці — 42 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 42 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Кримськотатарська_абетка"
+    ]
+  }
+}

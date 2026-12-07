@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-07T02:20:18.498Z",
-  "total_datasets": 550,
-  "total_records": 482225,
+  "generated": "2026-12-07T02:20:30.990Z",
+  "total_datasets": 551,
+  "total_records": 482267,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "law",
@@ -5659,6 +5659,32 @@
         "xlsx": {
           "name": "uk-hovory-ukrainskoi-movy_UK.xlsx",
           "size": 7230
+        }
+      }
+    },
+    {
+      "id": "uk-krymskotatarska-abetka-vidpovidnist-alfavitiv",
+      "name": "Кримськотатарська абетка: відповідність латиниці, кирилиці та арабиці",
+      "category": "language",
+      "record_count": 42,
+      "columns": [
+        "latin_since_1992",
+        "cyrillic",
+        "latin_1928_1938",
+        "arabic",
+        "ipa"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Кримськотатарська_абетка",
+      "updated": "2026-12",
+      "size": 9063,
+      "files": {
+        "csv": {
+          "name": "uk-krymskotatarska-abetka-vidpovidnist-alfavitiv_UK.csv",
+          "size": 1638
+        },
+        "xlsx": {
+          "name": "uk-krymskotatarska-abetka-vidpovidnist-alfavitiv_UK.xlsx",
+          "size": 8558
         }
       }
     },
