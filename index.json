@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-06T02:39:06.730Z",
-  "total_datasets": 549,
-  "total_records": 482121,
+  "generated": "2026-12-07T02:20:18.498Z",
+  "total_datasets": 550,
+  "total_records": 482225,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "education",
@@ -763,6 +763,44 @@
         "xlsx": {
           "name": "uk-200-naibilshykh-kompanii-2012_UK.xlsx",
           "size": 20289
+        }
+      }
+    },
+    {
+      "id": "uk-derzhavnyi-borh-ukrainy-za-datamy",
+      "name": "Державний та гарантований державою борг України (1992–2026)",
+      "category": "economy",
+      "record_count": 104,
+      "columns": [
+        "date",
+        "public_debt_total_mln_uah",
+        "public_debt_total_mln_usd",
+        "domestic_debt_mln_uah",
+        "domestic_debt_mln_usd",
+        "external_debt_mln_uah",
+        "external_debt_mln_usd",
+        "guaranteed_debt_total_mln_uah",
+        "guaranteed_debt_total_mln_usd",
+        "guaranteed_domestic_mln_uah",
+        "guaranteed_domestic_mln_usd",
+        "guaranteed_external_mln_uah",
+        "guaranteed_external_mln_usd",
+        "public_and_guaranteed_debt_mln_uah",
+        "public_and_guaranteed_debt_mln_usd",
+        "prime_minister",
+        "president"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Державний_борг_України",
+      "updated": "2026-12",
+      "size": 89200,
+      "files": {
+        "csv": {
+          "name": "uk-derzhavnyi-borh-ukrainy-za-datamy_UK.csv",
+          "size": 26392
+        },
+        "xlsx": {
+          "name": "uk-derzhavnyi-borh-ukrainy-za-datamy_UK.xlsx",
+          "size": 20774
         }
       }
     },
