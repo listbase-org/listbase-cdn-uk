@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-07T02:20:43.172Z",
-  "total_datasets": 552,
-  "total_records": 482295,
+  "generated": "2026-12-07T02:20:54.670Z",
+  "total_datasets": 553,
+  "total_records": 482339,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -12964,6 +12964,31 @@
         "xlsx": {
           "name": "uk-ukrainomovni-internet-zmi_UK.xlsx",
           "size": 18970
+        }
+      }
+    },
+    {
+      "id": "uk-ukrainska-diaspora-za-krainamy",
+      "name": "Українська діаспора за країнами світу",
+      "category": "society",
+      "record_count": 44,
+      "columns": [
+        "country",
+        "number_of_ukrainians",
+        "data_year",
+        "places_of_compact_settlement"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Українська_діаспора",
+      "updated": "2026-12",
+      "size": 15728,
+      "files": {
+        "csv": {
+          "name": "uk-ukrainska-diaspora-za-krainamy_UK.csv",
+          "size": 8330
+        },
+        "xlsx": {
+          "name": "uk-ukrainska-diaspora-za-krainamy_UK.xlsx",
+          "size": 10779
         }
       }
     },

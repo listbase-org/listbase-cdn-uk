@@ -1,0 +1,310 @@
+{
+  "id": "uk-ukrainska-diaspora-za-krainamy",
+  "name": "Українська діаспора за країнами світу",
+  "title": "Українська діаспора за країнами світу",
+  "description": "Чисельність українців (українська діаспора) у країнах Європи, Азії, Австралії та Америки з роком даних і місцями компактного проживання, за даними Вікіпедії українською мовою.",
+  "category": "society",
+  "source": "https://uk.wikipedia.org/wiki/Українська_діаспора",
+  "source_url": "https://uk.wikipedia.org/wiki/Українська_діаспора",
+  "updated": "2026-12",
+  "record_count": 44,
+  "columns": [
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string"
+    },
+    {
+      "key": "number_of_ukrainians",
+      "label": "Number Of Ukrainians",
+      "type": "number"
+    },
+    {
+      "key": "data_year",
+      "label": "Data Year",
+      "type": "number"
+    },
+    {
+      "key": "places_of_compact_settlement",
+      "label": "Places Of Compact Settlement",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "country": "Австрія",
+      "number_of_ukrainians": "15",
+      "data_year": 2020,
+      "places_of_compact_settlement": "Відень"
+    },
+    {
+      "country": "Білорусь",
+      "number_of_ukrainians": "159",
+      "data_year": 2009,
+      "places_of_compact_settlement": "Берестейська (40,0 тис.), Гомельська (30,9 тис.) області, Мінськ (27,4 тис.) Станом на 2023 рік до Білорусі поїхало 124000 українців."
+    },
+    {
+      "country": "Бельгія",
+      "number_of_ukrainians": "~ 5",
+      "data_year": "",
+      "places_of_compact_settlement": "Середня і Східна Бельгія, Генк, Антверпен."
+    },
+    {
+      "country": "Болгарія",
+      "number_of_ukrainians": "2— 5",
+      "data_year": 2011,
+      "places_of_compact_settlement": "Софія, Пловдив, Бургас, Варна"
+    },
+    {
+      "country": "Боснія та Герцеговина",
+      "number_of_ukrainians": "4",
+      "data_year": 1991,
+      "places_of_compact_settlement": "Муніципалітети Прнявор (1,3 тис.), Предор (0,8 тис.), Баня-Лука (0,6 тис.)"
+    },
+    {
+      "country": "Велика Британія",
+      "number_of_ukrainians": "200+",
+      "data_year": 2024,
+      "places_of_compact_settlement": "Лондон, Манчестер, Ноттінгем"
+    },
+    {
+      "country": "Вірменія",
+      "number_of_ukrainians": "2",
+      "data_year": 2001,
+      "places_of_compact_settlement": "м. Єреван (0,9 тис.), марзи Ширак (0,2 тис.), Лорі (0,1 тис.)"
+    },
+    {
+      "country": "Грузія",
+      "number_of_ukrainians": "7— 9",
+      "data_year": 2002,
+      "places_of_compact_settlement": "Грузія: Тбілісі (3,3 тис.), Батумі (0,8 тис.), Руставі (0,4 тис.). Абхазія: Сухумі (0,7 тис.), Гагра (0,6 тис.)"
+    },
+    {
+      "country": "Данія",
+      "number_of_ukrainians": "14",
+      "data_year": 2019,
+      "places_of_compact_settlement": "Ютландія"
+    },
+    {
+      "country": "Естонія",
+      "number_of_ukrainians": "60",
+      "data_year": 2024,
+      "places_of_compact_settlement": "Гар'юмаа (14 тис., в тому числі Таллінн 12 тис.), Іда-Вірумаа (3 тис.) тис."
+    },
+    {
+      "country": "Іспанія",
+      "number_of_ukrainians": "324",
+      "data_year": 2024,
+      "places_of_compact_settlement": "Мадрид, Барселона, Валенсія, Альбасете, Аліканте, Торев'єха, Мурсія, Малага, Марбелья, Уельва, Севілья, Хіхон.Станом на 2023 рік в Іспанії проживають 178000 українців."
+    },
+    {
+      "country": "Італія",
+      "number_of_ukrainians": "250",
+      "data_year": 2024,
+      "places_of_compact_settlement": "Рим, Неаполь. Станом на 2023 рік в Італії проживає 158000 українців."
+    },
+    {
+      "country": "Латвія",
+      "number_of_ukrainians": "76",
+      "data_year": 2024,
+      "places_of_compact_settlement": "Рига (22,7 тис.), Лієпая (3,6 тис.), Даугавпілс (1,8 тис.), Вентспілс (1,7 тис.)"
+    },
+    {
+      "country": "Литва",
+      "number_of_ukrainians": "41",
+      "data_year": 2024,
+      "places_of_compact_settlement": "Вільнюс (7,2 тис.), Клайпеда (4,7 тис.), Каунас (1,9 тис.) Станом на 2023 рік у Литві проживають 78000 українців."
+    },
+    {
+      "country": "Молдова",
+      "number_of_ukrainians": "600-650",
+      "data_year": 2004,
+      "places_of_compact_settlement": "Кишинів (59,0 тис.), Бєльці (30,3 тис.), Бричанський (19,9 тис.), Окницький (17,4 тис.), Єдинецький (16,1 тис.) Ришканський (15,6 тис.) райони. Придністров'я (160 тис.): Тирасполь (52,5 тис.), Рибницький (37,6 тис., 45,4 %), Слободзейський (20,8 тис.) райони, м. Бендери (18,7 тис.), Кам'янський район (11,6 тис., 42,6 %) Станом на 2023 рік в Молдову в'їхало 111000 українців."
+    },
+    {
+      "country": "Нідерланди",
+      "number_of_ukrainians": "10",
+      "data_year": 2012,
+      "places_of_compact_settlement": "Амстердам, Роттердам, Гаага, Утрехт, Лейден, Гронінген та Ейндговен."
+    },
+    {
+      "country": "Німеччина",
+      "number_of_ukrainians": "960",
+      "data_year": 2024,
+      "places_of_compact_settlement": "Баварія, Баден-Вюртемберг, Гессен, Північний Рейн-Вестфалія, Нижня Саксонія. Станом на 2023 рік в Німеччину виїхало 1500000 українців."
+    },
+    {
+      "country": "Норвегія",
+      "number_of_ukrainians": "7,7",
+      "data_year": "",
+      "places_of_compact_settlement": "Місцями компактного проживання українців можна вважати регіони навколо найбільших міст Норвегії — Осло, Бергена, Ставангера, Трондхейма"
+    },
+    {
+      "country": "Польща",
+      "number_of_ukrainians": "759,4",
+      "data_year": 2024,
+      "places_of_compact_settlement": "Воєводства Вармінсько-Мазурське (13,4 тис.), Мазовецьке (6,6 тис.), Західнопоморське (5,0 тис.), Поморське (4,2 тис.), Підкарпатське (4,1 тис.), Нижньосілезьке (3,7 тис.) Станом на 2023 рік в Польщі перебуває 990000 українців."
+    },
+    {
+      "country": "Португалія",
+      "number_of_ukrainians": "56",
+      "data_year": 2024,
+      "places_of_compact_settlement": "Округи Лісабон (13,0 тис.), Фару (9,2 тис.), Лейрія (5,0 тис.) — насправді в Португалії значно більше! [ джерело? ]"
+    },
+    {
+      "country": "Росія",
+      "number_of_ukrainians": "1928",
+      "data_year": 2010,
+      "places_of_compact_settlement": "Москва (154 тис.), Московська область (120 тис.), Ханти-Мансійський АО (91 тис.), Краснодарський край (84 тис.), Ростовська область (78 тис.), Башкортостан (40 тис.), Приморський край (50 тис.) Станом на 2023 рік в Росії живе 1,3 млн українців."
+    },
+    {
+      "country": "Румунія",
+      "number_of_ukrainians": "78",
+      "data_year": 2024,
+      "places_of_compact_settlement": "Повіти Марамуреш (31,2 тис.), Тіміш (6,0 тис.), Сучава (5,7 тис.), Караш-Северін (2,6 тис.) — 2011 р. Комуни Руська Поляна 9,7 тис. (97 %), Кривий 4,7 тис. (98 %), Рускова 4,6 тис. (94 %), Вишня Рівня 3,7 тис. (96 %), Балківці 2,4 тис. (70 %), Ремета 2,2 тис. (89 %) — 2002 р. Станом на 2023 рік в Румунію виєхало 136000 українців."
+    },
+    {
+      "country": "Сербія",
+      "number_of_ukrainians": "5— 19",
+      "data_year": 2011,
+      "places_of_compact_settlement": "Воєводина (4 — 18 тис.)"
+    },
+    {
+      "country": "Словаччина",
+      "number_of_ukrainians": "7— 41",
+      "data_year": 2011,
+      "places_of_compact_settlement": "Краї Пряшівський (6,8 — 27,9 тис.), Кошицький (2,0 — 4,0 тис.) (2001)"
+    },
+    {
+      "country": "Угорщина",
+      "number_of_ukrainians": "~ 3",
+      "data_year": "",
+      "places_of_compact_settlement": "Будапешт"
+    },
+    {
+      "country": "Франція",
+      "number_of_ukrainians": "110",
+      "data_year": 2024,
+      "places_of_compact_settlement": "Іль-де-Франс Станом на 2023 рік в Францію виєхало 70000 українців."
+    },
+    {
+      "country": "Фінляндія",
+      "number_of_ukrainians": "~ 3— 4",
+      "data_year": 2015,
+      "places_of_compact_settlement": "Турку, Сейняйокі, Тампере, Гельсінкі."
+    },
+    {
+      "country": "Хорватія",
+      "number_of_ukrainians": "2— 4",
+      "data_year": 2001,
+      "places_of_compact_settlement": "Вуковарсько-Сремська (0,5 — 1,8 тис.), Сисацько-Мославинська (0,3 тис.) жупанії."
+    },
+    {
+      "country": "Чехія",
+      "number_of_ukrainians": "339",
+      "data_year": 2024,
+      "places_of_compact_settlement": "Прага, Плзень, Карлови Вари, Брно, Млада Болеслав Станом на 2023 рік в Чехії живуть 340000 українців."
+    },
+    {
+      "country": "Швейцарія",
+      "number_of_ukrainians": "6681",
+      "data_year": 2017,
+      "places_of_compact_settlement": "Цюріх, Базель, Берн, Санкт-Галлен, Женева, Лозанна. Станом на 2023 рік в Швейцарії живе 65000 українців."
+    },
+    {
+      "country": "Швеція",
+      "number_of_ukrainians": "5",
+      "data_year": 2020,
+      "places_of_compact_settlement": "Стокгольм, Гетеборг, Мальме."
+    },
+    {
+      "country": "Казахстан",
+      "number_of_ukrainians": "896 тис.-2.5 млн",
+      "data_year": 2010,
+      "places_of_compact_settlement": "Костанайська (84,8 тис.), Карагандинська (50,0 тис.), Павлодарська (40,1 тис.), Акмолинська (38,4 тис.), Північноказахстанська (29,8 тис.) області."
+    },
+    {
+      "country": "Ізраїль",
+      "number_of_ukrainians": "52 491",
+      "data_year": 2014,
+      "places_of_compact_settlement": ""
+    },
+    {
+      "country": "Азербайджан",
+      "number_of_ukrainians": "22 тис.",
+      "data_year": 2009,
+      "places_of_compact_settlement": "Баку (21,0 тис.)"
+    },
+    {
+      "country": "Киргизстан",
+      "number_of_ukrainians": "11 тис.",
+      "data_year": 2018,
+      "places_of_compact_settlement": "Чуйська область (5,2 тис.), Бішкек (4,8 тис.)"
+    },
+    {
+      "country": "Туркменістан",
+      "number_of_ukrainians": "~ 10 тис.",
+      "data_year": 2010,
+      "places_of_compact_settlement": "Ашгабат"
+    },
+    {
+      "country": "Австралія",
+      "number_of_ukrainians": "~ 14 — 34 тис.",
+      "data_year": "",
+      "places_of_compact_settlement": "Мельбурн, Сідней"
+    },
+    {
+      "country": "Канада",
+      "number_of_ukrainians": "1209 тис.",
+      "data_year": 2006,
+      "places_of_compact_settlement": "Провінції Онтаріо (336 тис.), Альберта (332 тис.), Британська Колумбія (198 тис.), Манітоба (167 тис.), Саскачеван (129 тис.), Квебек (32 тис.), Нова Шотландія (7,5 тис.)"
+    },
+    {
+      "country": "США",
+      "number_of_ukrainians": "930 тис.",
+      "data_year": 2016,
+      "places_of_compact_settlement": "Штати Пенсільванія (112 тис.), Нью-Йорк (131 тис.), Каліфорнія (98 тис.), Нью-Джерсі (70 тис.), Іллінойс (50 тис.), Огайо (49 тис.), Мічиган (42 тис.) Вашингтон(46 тис.)"
+    },
+    {
+      "country": "Бразилія",
+      "number_of_ukrainians": "~ 500 тис.",
+      "data_year": 2009,
+      "places_of_compact_settlement": "Штат Парана (400 тис., в тому числі Прудентополіс 38 тис. (75 %), Куритиба 33 тис., Уніао-да-Віторіа 26 тис.)"
+    },
+    {
+      "country": "Аргентина",
+      "number_of_ukrainians": "~ 300 тис.",
+      "data_year": "",
+      "places_of_compact_settlement": "Провінції: Буенос-Айрес (100 тис.), Місьйонес (55 тис.), Чако (30 тис.)"
+    },
+    {
+      "country": "Парагвай",
+      "number_of_ukrainians": "5-8 тис.",
+      "data_year": "",
+      "places_of_compact_settlement": "Енкарнасіон, Колонії Фрам, Сандова, Нова Волинь, Богданівка, Тарасівка."
+    },
+    {
+      "country": "Уругвай",
+      "number_of_ukrainians": "2 — 10 тис.",
+      "data_year": "",
+      "places_of_compact_settlement": "Департаменти Монтевідео, Сан-Хосе, Пайсанду."
+    },
+    {
+      "country": "Венесуела",
+      "number_of_ukrainians": "~ 3 тис.",
+      "data_year": "",
+      "places_of_compact_settlement": "Каракас, Валенсія, Маракан."
+    }
+  ],
+  "meta": {
+    "title": "Українська діаспора за країнами світу - Free Download",
+    "description": "Чисельність українців (українська діаспора) у країнах Європи, Азії, Австралії та Америки з роком даних і місцями компактного проживання, за даними Вікіпедії українською мовою. Contains 44 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Українська діаспора за країнами світу | ListBase",
+    "seo_description": "Download Українська діаспора за країнами світу — 44 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 44 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Українська_діаспора"
+    ]
+  }
+}
