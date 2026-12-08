@@ -1,0 +1,233 @@
+{
+  "id": "uk-mizhnarodnyi-turyzm-prybuttia-ta-vytraty-za-rokamy",
+  "name": "Міжнародний туризм в Україні: прибуття, виїзди, доходи і витрати (1995–2020)",
+  "title": "Міжнародний туризм в Україні: прибуття, виїзди, доходи і витрати (1995–2020)",
+  "description": "Кількість міжнародних туристичних прибуттів в Україну, виїздів громадян України за кордон, доходи від міжнародного туризму та витрати українців на туризм за кордоном (дол. США) за роками — за даними Світового банку (ООН-Туризм). Новіші дані після 2020 року у джерелі відсутні.",
+  "category": "tourism",
+  "source": "https://data.worldbank.org/indicator/ST.INT.ARVL?locations=UA",
+  "source_url": "https://data.worldbank.org/indicator/ST.INT.ARVL?locations=UA",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "international_arrivals",
+      "label": "International Arrivals",
+      "type": "number"
+    },
+    {
+      "key": "international_departures",
+      "label": "International Departures",
+      "type": "number"
+    },
+    {
+      "key": "tourism_receipts_usd",
+      "label": "Tourism Receipts Usd",
+      "type": "number"
+    },
+    {
+      "key": "tourism_expenditures_usd",
+      "label": "Tourism Expenditures Usd",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1995,
+      "international_arrivals": 6127000,
+      "international_departures": "",
+      "tourism_receipts_usd": "",
+      "tourism_expenditures_usd": ""
+    },
+    {
+      "year": 1996,
+      "international_arrivals": 6750000,
+      "international_departures": "",
+      "tourism_receipts_usd": 448000000,
+      "tourism_expenditures_usd": 405000000
+    },
+    {
+      "year": 1997,
+      "international_arrivals": 14743000,
+      "international_departures": "",
+      "tourism_receipts_usd": 477000000,
+      "tourism_expenditures_usd": 462000000
+    },
+    {
+      "year": 1998,
+      "international_arrivals": 12003000,
+      "international_departures": "",
+      "tourism_receipts_usd": 539000000,
+      "tourism_expenditures_usd": 487000000
+    },
+    {
+      "year": 1999,
+      "international_arrivals": 10990000,
+      "international_departures": "",
+      "tourism_receipts_usd": 503000000,
+      "tourism_expenditures_usd": 460000000
+    },
+    {
+      "year": 2000,
+      "international_arrivals": 11691000,
+      "international_departures": "",
+      "tourism_receipts_usd": 563000000,
+      "tourism_expenditures_usd": 561000000
+    },
+    {
+      "year": 2001,
+      "international_arrivals": 11877000,
+      "international_departures": "",
+      "tourism_receipts_usd": 759000000,
+      "tourism_expenditures_usd": 676000000
+    },
+    {
+      "year": 2002,
+      "international_arrivals": 12793000,
+      "international_departures": "",
+      "tourism_receipts_usd": 1001000000,
+      "tourism_expenditures_usd": 794000000
+    },
+    {
+      "year": 2003,
+      "international_arrivals": 15161000,
+      "international_departures": "",
+      "tourism_receipts_usd": 1204000000,
+      "tourism_expenditures_usd": 953000000
+    },
+    {
+      "year": 2004,
+      "international_arrivals": 18583000,
+      "international_departures": "",
+      "tourism_receipts_usd": 2931000000,
+      "tourism_expenditures_usd": 2660000000
+    },
+    {
+      "year": 2005,
+      "international_arrivals": 20489000,
+      "international_departures": "",
+      "tourism_receipts_usd": 3542000000,
+      "tourism_expenditures_usd": 3078000000
+    },
+    {
+      "year": 2006,
+      "international_arrivals": 21714000,
+      "international_departures": "",
+      "tourism_receipts_usd": 4018000000,
+      "tourism_expenditures_usd": 3202000000
+    },
+    {
+      "year": 2007,
+      "international_arrivals": 26162000,
+      "international_departures": 17866000,
+      "tourism_receipts_usd": 5320000000,
+      "tourism_expenditures_usd": 4022000000
+    },
+    {
+      "year": 2008,
+      "international_arrivals": 28827000,
+      "international_departures": 16100000,
+      "tourism_receipts_usd": 6722000000,
+      "tourism_expenditures_usd": 4585000000
+    },
+    {
+      "year": 2009,
+      "international_arrivals": 24033000,
+      "international_departures": 15961000,
+      "tourism_receipts_usd": 4349000000,
+      "tourism_expenditures_usd": 3751000000
+    },
+    {
+      "year": 2010,
+      "international_arrivals": 24114000,
+      "international_departures": 17741000,
+      "tourism_receipts_usd": 4696000000,
+      "tourism_expenditures_usd": 4134000000
+    },
+    {
+      "year": 2011,
+      "international_arrivals": 24535000,
+      "international_departures": 20335000,
+      "tourism_receipts_usd": 5406000000,
+      "tourism_expenditures_usd": 4829000000
+    },
+    {
+      "year": 2012,
+      "international_arrivals": 25061000,
+      "international_departures": 21755000,
+      "tourism_receipts_usd": 5988000000,
+      "tourism_expenditures_usd": 5536000000
+    },
+    {
+      "year": 2013,
+      "international_arrivals": 26025000,
+      "international_departures": 23988000,
+      "tourism_receipts_usd": 5931000000,
+      "tourism_expenditures_usd": 6300000000
+    },
+    {
+      "year": 2014,
+      "international_arrivals": 13227000,
+      "international_departures": 22637000,
+      "tourism_receipts_usd": 2264000000,
+      "tourism_expenditures_usd": 5470000000
+    },
+    {
+      "year": 2015,
+      "international_arrivals": 13025000,
+      "international_departures": 23336000,
+      "tourism_receipts_usd": 1662000000,
+      "tourism_expenditures_usd": 5408000000
+    },
+    {
+      "year": 2016,
+      "international_arrivals": 13734000,
+      "international_departures": 25226000,
+      "tourism_receipts_usd": 1723000000,
+      "tourism_expenditures_usd": 6306000000
+    },
+    {
+      "year": 2017,
+      "international_arrivals": 14579000,
+      "international_departures": 27067000,
+      "tourism_receipts_usd": 2019000000,
+      "tourism_expenditures_usd": 7536000000
+    },
+    {
+      "year": 2018,
+      "international_arrivals": 14342000,
+      "international_departures": 27977000,
+      "tourism_receipts_usd": 2269000000,
+      "tourism_expenditures_usd": 8287000000
+    },
+    {
+      "year": 2019,
+      "international_arrivals": 13710000,
+      "international_departures": 29346000,
+      "tourism_receipts_usd": 2595000000,
+      "tourism_expenditures_usd": 8907000000
+    },
+    {
+      "year": 2020,
+      "international_arrivals": 3382000,
+      "international_departures": 11251000,
+      "tourism_receipts_usd": 687000000,
+      "tourism_expenditures_usd": 4823000000
+    }
+  ],
+  "meta": {
+    "title": "Міжнародний туризм в Україні: прибуття, виїзди, доходи і витрати (1995–2020) - Free Download",
+    "description": "Кількість міжнародних туристичних прибуттів в Україну, виїздів громадян України за кордон, доходи від міжнародного туризму та витрати українців на туризм за кордоном (дол. США) за роками — за даними Світового банку (ООН-Туризм). Новіші дані після 2020 року у джерелі відсутні. Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Міжнародний туризм в Україні: прибуття, виїзди, доходи і витрати (1995–2020) | ListBase",
+    "seo_description": "Download Міжнародний туризм в Україні: прибуття, виїзди, доходи і витрати (1995–2020) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/indicator/ST.INT.ARVL?locations=UA"
+    ]
+  }
+}

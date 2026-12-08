@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-08T02:26:49.464Z",
-  "total_datasets": 554,
-  "total_records": 482371,
+  "generated": "2026-12-08T02:27:00.612Z",
+  "total_datasets": 555,
+  "total_records": 482397,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "transport",
@@ -14004,6 +14004,32 @@
         "xlsx": {
           "name": "uk-kolektyvni-zasoby-rozmishchennia-za-rehionamy_UK.xlsx",
           "size": 18401
+        }
+      }
+    },
+    {
+      "id": "uk-mizhnarodnyi-turyzm-prybuttia-ta-vytraty-za-rokamy",
+      "name": "Міжнародний туризм в Україні: прибуття, виїзди, доходи і витрати (1995–2020)",
+      "category": "tourism",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "international_arrivals",
+        "international_departures",
+        "tourism_receipts_usd",
+        "tourism_expenditures_usd"
+      ],
+      "source": "https://data.worldbank.org/indicator/ST.INT.ARVL?locations=UA",
+      "updated": "2026-12",
+      "size": 8313,
+      "files": {
+        "csv": {
+          "name": "uk-mizhnarodnyi-turyzm-prybuttia-ta-vytraty-za-rokamy_UK.csv",
+          "size": 1407
+        },
+        "xlsx": {
+          "name": "uk-mizhnarodnyi-turyzm-prybuttia-ta-vytraty-za-rokamy_UK.xlsx",
+          "size": 7594
         }
       }
     },
