@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-08T02:27:00.612Z",
-  "total_datasets": 555,
-  "total_records": 482397,
+  "generated": "2026-12-08T02:27:11.876Z",
+  "total_datasets": 556,
+  "total_records": 482425,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "society",
@@ -12601,6 +12601,32 @@
         "xlsx": {
           "name": "uk-kosmonavty-poviazani-z-ukrainoiu_UK.xlsx",
           "size": 11127
+        }
+      }
+    },
+    {
+      "id": "uk-naukovi-publikatsii-patenty-i-vytraty-na-ndr-za-rokamy",
+      "name": "Наукові публікації, патентні заявки та витрати на НДДКР в Україні за роками (1996–2023)",
+      "category": "science",
+      "record_count": 28,
+      "columns": [
+        "year",
+        "scientific_journal_articles",
+        "patent_applications_residents",
+        "patent_applications_nonresidents",
+        "rnd_expenditure_pct_gdp"
+      ],
+      "source": "https://data.worldbank.org/indicator/IP.JRN.ARTC.SC?locations=UA",
+      "updated": "2026-12",
+      "size": 8996,
+      "files": {
+        "csv": {
+          "name": "uk-naukovi-publikatsii-patenty-i-vytraty-na-ndr-za-rokamy_UK.csv",
+          "size": 1153
+        },
+        "xlsx": {
+          "name": "uk-naukovi-publikatsii-patenty-i-vytraty-na-ndr-za-rokamy_UK.xlsx",
+          "size": 7677
         }
       }
     },

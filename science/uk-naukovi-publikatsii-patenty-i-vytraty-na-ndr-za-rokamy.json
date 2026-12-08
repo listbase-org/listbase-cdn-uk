@@ -1,0 +1,247 @@
+{
+  "id": "uk-naukovi-publikatsii-patenty-i-vytraty-na-ndr-za-rokamy",
+  "name": "Наукові публікації, патентні заявки та витрати на НДДКР в Україні за роками (1996–2023)",
+  "title": "Наукові публікації, патентні заявки та витрати на НДДКР в Україні за роками (1996–2023)",
+  "description": "Кількість наукових і технічних статей, опублікованих дослідниками України (дробовий підрахунок, NSF/Scopus), кількість патентних заявок резидентів і нерезидентів та витрати на дослідження і розробки (% ВВП) за роками — за даними Світового банку (WIPO, NSF, ЮНЕСКО).",
+  "category": "science",
+  "source": "https://data.worldbank.org/indicator/IP.JRN.ARTC.SC?locations=UA",
+  "source_url": "https://data.worldbank.org/indicator/IP.JRN.ARTC.SC?locations=UA",
+  "updated": "2026-12",
+  "record_count": 28,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "scientific_journal_articles",
+      "label": "Scientific Journal Articles",
+      "type": "number"
+    },
+    {
+      "key": "patent_applications_residents",
+      "label": "Patent Applications Residents",
+      "type": "number"
+    },
+    {
+      "key": "patent_applications_nonresidents",
+      "label": "Patent Applications Nonresidents",
+      "type": "number"
+    },
+    {
+      "key": "rnd_expenditure_pct_gdp",
+      "label": "Rnd Expenditure Pct Gdp",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1996,
+      "scientific_journal_articles": 5646.6,
+      "patent_applications_residents": 3636,
+      "patent_applications_nonresidents": 1257,
+      "rnd_expenditure_pct_gdp": ""
+    },
+    {
+      "year": 1997,
+      "scientific_journal_articles": 6055.7,
+      "patent_applications_residents": 4688,
+      "patent_applications_nonresidents": 1568,
+      "rnd_expenditure_pct_gdp": 1.19
+    },
+    {
+      "year": 1998,
+      "scientific_journal_articles": 6339.1,
+      "patent_applications_residents": 5319,
+      "patent_applications_nonresidents": 1631,
+      "rnd_expenditure_pct_gdp": 1.07
+    },
+    {
+      "year": 1999,
+      "scientific_journal_articles": 5577,
+      "patent_applications_residents": 5401,
+      "patent_applications_nonresidents": 1621,
+      "rnd_expenditure_pct_gdp": 0.97
+    },
+    {
+      "year": 2000,
+      "scientific_journal_articles": 5527.4,
+      "patent_applications_residents": 5620,
+      "patent_applications_nonresidents": 1604,
+      "rnd_expenditure_pct_gdp": 0.93
+    },
+    {
+      "year": 2001,
+      "scientific_journal_articles": 6802.2,
+      "patent_applications_residents": 7208,
+      "patent_applications_nonresidents": 1610,
+      "rnd_expenditure_pct_gdp": 0.99
+    },
+    {
+      "year": 2002,
+      "scientific_journal_articles": 5993.5,
+      "patent_applications_residents": 1601,
+      "patent_applications_nonresidents": 1153,
+      "rnd_expenditure_pct_gdp": 0.96
+    },
+    {
+      "year": 2003,
+      "scientific_journal_articles": 5832.9,
+      "patent_applications_residents": 1635,
+      "patent_applications_nonresidents": 1438,
+      "rnd_expenditure_pct_gdp": 1.07
+    },
+    {
+      "year": 2004,
+      "scientific_journal_articles": 5885.7,
+      "patent_applications_residents": 4090,
+      "patent_applications_nonresidents": 1689,
+      "rnd_expenditure_pct_gdp": 1.04
+    },
+    {
+      "year": 2005,
+      "scientific_journal_articles": 6022.8,
+      "patent_applications_residents": 3538,
+      "patent_applications_nonresidents": 2054,
+      "rnd_expenditure_pct_gdp": 1
+    },
+    {
+      "year": 2006,
+      "scientific_journal_articles": 5348.6,
+      "patent_applications_residents": 3474,
+      "patent_applications_nonresidents": 2416,
+      "rnd_expenditure_pct_gdp": 0.91
+    },
+    {
+      "year": 2007,
+      "scientific_journal_articles": 5368.4,
+      "patent_applications_residents": 3440,
+      "patent_applications_nonresidents": 2723,
+      "rnd_expenditure_pct_gdp": 0.82
+    },
+    {
+      "year": 2008,
+      "scientific_journal_articles": 5796.9,
+      "patent_applications_residents": 2825,
+      "patent_applications_nonresidents": 2872,
+      "rnd_expenditure_pct_gdp": 0.81
+    },
+    {
+      "year": 2009,
+      "scientific_journal_articles": 5472,
+      "patent_applications_residents": 2434,
+      "patent_applications_nonresidents": 2380,
+      "rnd_expenditure_pct_gdp": 0.83
+    },
+    {
+      "year": 2010,
+      "scientific_journal_articles": 5895.7,
+      "patent_applications_residents": 2556,
+      "patent_applications_nonresidents": 2756,
+      "rnd_expenditure_pct_gdp": 0.8
+    },
+    {
+      "year": 2011,
+      "scientific_journal_articles": 6166,
+      "patent_applications_residents": 2649,
+      "patent_applications_nonresidents": 2604,
+      "rnd_expenditure_pct_gdp": 0.71
+    },
+    {
+      "year": 2012,
+      "scientific_journal_articles": 6471.6,
+      "patent_applications_residents": 2491,
+      "patent_applications_nonresidents": 2464,
+      "rnd_expenditure_pct_gdp": 0.72
+    },
+    {
+      "year": 2013,
+      "scientific_journal_articles": 7161.4,
+      "patent_applications_residents": 2856,
+      "patent_applications_nonresidents": 2556,
+      "rnd_expenditure_pct_gdp": 0.73
+    },
+    {
+      "year": 2014,
+      "scientific_journal_articles": 6992,
+      "patent_applications_residents": 2457,
+      "patent_applications_nonresidents": 2356,
+      "rnd_expenditure_pct_gdp": 0.65
+    },
+    {
+      "year": 2015,
+      "scientific_journal_articles": 7186.4,
+      "patent_applications_residents": 2271,
+      "patent_applications_nonresidents": 2226,
+      "rnd_expenditure_pct_gdp": 0.61
+    },
+    {
+      "year": 2016,
+      "scientific_journal_articles": 7441.4,
+      "patent_applications_residents": 2233,
+      "patent_applications_nonresidents": 1862,
+      "rnd_expenditure_pct_gdp": 0.48
+    },
+    {
+      "year": 2017,
+      "scientific_journal_articles": 8390.3,
+      "patent_applications_residents": 2283,
+      "patent_applications_nonresidents": 1764,
+      "rnd_expenditure_pct_gdp": 0.45
+    },
+    {
+      "year": 2018,
+      "scientific_journal_articles": 9591.8,
+      "patent_applications_residents": 2107,
+      "patent_applications_nonresidents": 1861,
+      "rnd_expenditure_pct_gdp": 0.47
+    },
+    {
+      "year": 2019,
+      "scientific_journal_articles": 13766.4,
+      "patent_applications_residents": 2097,
+      "patent_applications_nonresidents": 1755,
+      "rnd_expenditure_pct_gdp": 0.43
+    },
+    {
+      "year": 2020,
+      "scientific_journal_articles": 15063,
+      "patent_applications_residents": 1361,
+      "patent_applications_nonresidents": 1822,
+      "rnd_expenditure_pct_gdp": 0.4
+    },
+    {
+      "year": 2021,
+      "scientific_journal_articles": 15639.8,
+      "patent_applications_residents": 1302,
+      "patent_applications_nonresidents": 2091,
+      "rnd_expenditure_pct_gdp": 0.38
+    },
+    {
+      "year": 2022,
+      "scientific_journal_articles": 14645.9,
+      "patent_applications_residents": 794,
+      "patent_applications_nonresidents": 1966,
+      "rnd_expenditure_pct_gdp": 0.33
+    },
+    {
+      "year": 2023,
+      "scientific_journal_articles": 15498.4,
+      "patent_applications_residents": 1010,
+      "patent_applications_nonresidents": 1901,
+      "rnd_expenditure_pct_gdp": 0.32
+    }
+  ],
+  "meta": {
+    "title": "Наукові публікації, патентні заявки та витрати на НДДКР в Україні за роками (1996–2023) - Free Download",
+    "description": "Кількість наукових і технічних статей, опублікованих дослідниками України (дробовий підрахунок, NSF/Scopus), кількість патентних заявок резидентів і нерезидентів та витрати на дослідження і розробки (% ВВП) за роками — за даними Світового банку (WIPO, NSF, ЮНЕСКО). Contains 28 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Наукові публікації, патентні заявки та витрати на НДДКР в Україні за роками (1996–2023) | ListBase",
+    "seo_description": "Download Наукові публікації, патентні заявки та витрати на НДДКР в Україні за роками (1996–2023) — 28 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 28 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/indicator/IP.JRN.ARTC.SC?locations=UA"
+    ]
+  }
+}
