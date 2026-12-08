@@ -1,12 +1,12 @@
 {
   "lang": "uk",
-  "generated": "2026-12-08T02:27:11.876Z",
-  "total_datasets": 556,
-  "total_records": 482425,
+  "generated": "2026-12-08T02:27:22.267Z",
+  "total_datasets": 557,
+  "total_records": 482458,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -329,6 +329,34 @@
         "xlsx": {
           "name": "uk-vyrobnytstvo-osnovnykh-kultur-za-katehoriiamy-hospodarstv_UK.xlsx",
           "size": 10550
+        }
+      }
+    },
+    {
+      "id": "uk-vyrobnytstvo-zernovykh-i-ahrarni-pokaznyky-za-rokamy",
+      "name": "Виробництво зернових і аграрні показники України за роками (1992–2024)",
+      "category": "agriculture",
+      "record_count": 33,
+      "columns": [
+        "year",
+        "cereal_production_tonnes",
+        "cereal_yield_kg_per_ha",
+        "cereal_land_hectares",
+        "fertilizer_kg_per_ha_arable",
+        "arable_land_pct",
+        "agriculture_value_added_pct_gdp"
+      ],
+      "source": "https://data.worldbank.org/indicator/AG.PRD.CREL.MT?locations=UA",
+      "updated": "2026-12",
+      "size": 12395,
+      "files": {
+        "csv": {
+          "name": "uk-vyrobnytstvo-zernovykh-i-ahrarni-pokaznyky-za-rokamy_UK.csv",
+          "size": 2187
+        },
+        "xlsx": {
+          "name": "uk-vyrobnytstvo-zernovykh-i-ahrarni-pokaznyky-za-rokamy_UK.xlsx",
+          "size": 8471
         }
       }
     },
