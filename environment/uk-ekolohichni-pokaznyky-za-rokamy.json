@@ -1,0 +1,349 @@
+{
+  "id": "uk-ekolohichni-pokaznyky-za-rokamy",
+  "name": "Екологічні показники України за роками (1992–2023)",
+  "title": "Екологічні показники України за роками (1992–2023)",
+  "description": "Екологічні показники України за роками: викиди CO₂ та всіх парникових газів (млн т CO₂-екв., без урахування землекористування), лісистість (% площі суші), середньорічна концентрація PM2.5 (мкг/м³), забір прісної води (млрд м³) і частка відновлюваної енергії в кінцевому споживанні (%) — за даними Світового банку. Порожні значення — дані за рік відсутні.",
+  "category": "environment",
+  "source": "https://data.worldbank.org/country/ukraine",
+  "source_url": "https://data.worldbank.org/country/ukraine",
+  "updated": "2026-12",
+  "record_count": 32,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "co2_emissions_mt",
+      "label": "Co2 Emissions Mt",
+      "type": "number"
+    },
+    {
+      "key": "ghg_emissions_mt_co2e",
+      "label": "Ghg Emissions Mt Co2e",
+      "type": "number"
+    },
+    {
+      "key": "forest_area_pct",
+      "label": "Forest Area Pct",
+      "type": "number"
+    },
+    {
+      "key": "pm25_mean_ug_m3",
+      "label": "Pm25 Mean Ug M3",
+      "type": "number"
+    },
+    {
+      "key": "freshwater_withdrawal_bn_m3",
+      "label": "Freshwater Withdrawal Bn M3",
+      "type": "number"
+    },
+    {
+      "key": "renewable_energy_consumption_pct",
+      "label": "Renewable Energy Consumption Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1992,
+      "co2_emissions_mt": 650.41,
+      "ghg_emissions_mt_co2e": 818.62,
+      "forest_area_pct": 16.09,
+      "pm25_mean_ug_m3": 35.26,
+      "freshwater_withdrawal_bn_m3": 26,
+      "renewable_energy_consumption_pct": 0.6
+    },
+    {
+      "year": 1993,
+      "co2_emissions_mt": 567.88,
+      "ghg_emissions_mt_co2e": 725.07,
+      "forest_area_pct": 16.13,
+      "pm25_mean_ug_m3": 34.7,
+      "freshwater_withdrawal_bn_m3": 25.04,
+      "renewable_energy_consumption_pct": 0.9
+    },
+    {
+      "year": 1994,
+      "co2_emissions_mt": 470.16,
+      "ghg_emissions_mt_co2e": 613.5,
+      "forest_area_pct": 16.17,
+      "pm25_mean_ug_m3": 34.13,
+      "freshwater_withdrawal_bn_m3": 24.07,
+      "renewable_energy_consumption_pct": 1.1
+    },
+    {
+      "year": 1995,
+      "co2_emissions_mt": 464.19,
+      "ghg_emissions_mt_co2e": 597.37,
+      "forest_area_pct": 16.21,
+      "pm25_mean_ug_m3": 34.22,
+      "freshwater_withdrawal_bn_m3": 23.11,
+      "renewable_energy_consumption_pct": 1
+    },
+    {
+      "year": 1996,
+      "co2_emissions_mt": 397.63,
+      "ghg_emissions_mt_co2e": 518.08,
+      "forest_area_pct": 16.25,
+      "pm25_mean_ug_m3": 33.01,
+      "freshwater_withdrawal_bn_m3": 22.14,
+      "renewable_energy_consumption_pct": 0.9
+    },
+    {
+      "year": 1997,
+      "co2_emissions_mt": 382.24,
+      "ghg_emissions_mt_co2e": 496.08,
+      "forest_area_pct": 16.29,
+      "pm25_mean_ug_m3": 32.45,
+      "freshwater_withdrawal_bn_m3": 21.18,
+      "renewable_energy_consumption_pct": 1
+    },
+    {
+      "year": 1998,
+      "co2_emissions_mt": 364.61,
+      "ghg_emissions_mt_co2e": 469.77,
+      "forest_area_pct": 16.33,
+      "pm25_mean_ug_m3": 31.89,
+      "freshwater_withdrawal_bn_m3": 20.21,
+      "renewable_energy_consumption_pct": 1.6
+    },
+    {
+      "year": 1999,
+      "co2_emissions_mt": 364.36,
+      "ghg_emissions_mt_co2e": 468.33,
+      "forest_area_pct": 16.37,
+      "pm25_mean_ug_m3": 31.33,
+      "freshwater_withdrawal_bn_m3": 19.25,
+      "renewable_energy_consumption_pct": 1.4
+    },
+    {
+      "year": 2000,
+      "co2_emissions_mt": 361.03,
+      "ghg_emissions_mt_co2e": 462.11,
+      "forest_area_pct": 16.41,
+      "pm25_mean_ug_m3": 30.44,
+      "freshwater_withdrawal_bn_m3": 18.28,
+      "renewable_energy_consumption_pct": 1.2
+    },
+    {
+      "year": 2001,
+      "co2_emissions_mt": 360.17,
+      "ghg_emissions_mt_co2e": 460.27,
+      "forest_area_pct": 16.42,
+      "pm25_mean_ug_m3": 29.55,
+      "freshwater_withdrawal_bn_m3": 17.64,
+      "renewable_energy_consumption_pct": 1.2
+    },
+    {
+      "year": 2002,
+      "co2_emissions_mt": 360.56,
+      "ghg_emissions_mt_co2e": 463.16,
+      "forest_area_pct": 16.43,
+      "pm25_mean_ug_m3": 31.3,
+      "freshwater_withdrawal_bn_m3": 17,
+      "renewable_energy_consumption_pct": 1
+    },
+    {
+      "year": 2003,
+      "co2_emissions_mt": 392.98,
+      "ghg_emissions_mt_co2e": 495.66,
+      "forest_area_pct": 16.43,
+      "pm25_mean_ug_m3": 26.56,
+      "freshwater_withdrawal_bn_m3": 16.36,
+      "renewable_energy_consumption_pct": 1
+    },
+    {
+      "year": 2004,
+      "co2_emissions_mt": 368.82,
+      "ghg_emissions_mt_co2e": 468.96,
+      "forest_area_pct": 16.44,
+      "pm25_mean_ug_m3": 24.96,
+      "freshwater_withdrawal_bn_m3": 15.72,
+      "renewable_energy_consumption_pct": 1.2
+    },
+    {
+      "year": 2005,
+      "co2_emissions_mt": 357.09,
+      "ghg_emissions_mt_co2e": 456.24,
+      "forest_area_pct": 16.45,
+      "pm25_mean_ug_m3": 23.81,
+      "freshwater_withdrawal_bn_m3": 15.08,
+      "renewable_energy_consumption_pct": 1.3
+    },
+    {
+      "year": 2006,
+      "co2_emissions_mt": 356.38,
+      "ghg_emissions_mt_co2e": 455.73,
+      "forest_area_pct": 16.45,
+      "pm25_mean_ug_m3": 20.99,
+      "freshwater_withdrawal_bn_m3": 15.04,
+      "renewable_energy_consumption_pct": 1.8
+    },
+    {
+      "year": 2007,
+      "co2_emissions_mt": 367.7,
+      "ghg_emissions_mt_co2e": 471.22,
+      "forest_area_pct": 16.46,
+      "pm25_mean_ug_m3": 19.75,
+      "freshwater_withdrawal_bn_m3": 14.99,
+      "renewable_energy_consumption_pct": 2.4
+    },
+    {
+      "year": 2008,
+      "co2_emissions_mt": 352.23,
+      "ghg_emissions_mt_co2e": 455.99,
+      "forest_area_pct": 16.47,
+      "pm25_mean_ug_m3": 19.42,
+      "freshwater_withdrawal_bn_m3": 14.94,
+      "renewable_energy_consumption_pct": 2.7
+    },
+    {
+      "year": 2009,
+      "co2_emissions_mt": 292.23,
+      "ghg_emissions_mt_co2e": 389.79,
+      "forest_area_pct": 16.47,
+      "pm25_mean_ug_m3": 19.69,
+      "freshwater_withdrawal_bn_m3": 14.89,
+      "renewable_energy_consumption_pct": 3
+    },
+    {
+      "year": 2010,
+      "co2_emissions_mt": 315.91,
+      "ghg_emissions_mt_co2e": 414.2,
+      "forest_area_pct": 16.48,
+      "pm25_mean_ug_m3": 20.14,
+      "freshwater_withdrawal_bn_m3": 14.85,
+      "renewable_energy_consumption_pct": 2.9
+    },
+    {
+      "year": 2011,
+      "co2_emissions_mt": 333.31,
+      "ghg_emissions_mt_co2e": 441.13,
+      "forest_area_pct": 16.53,
+      "pm25_mean_ug_m3": 19.51,
+      "freshwater_withdrawal_bn_m3": 13.86,
+      "renewable_energy_consumption_pct": 2.7
+    },
+    {
+      "year": 2012,
+      "co2_emissions_mt": 324.92,
+      "ghg_emissions_mt_co2e": 431.65,
+      "forest_area_pct": 16.59,
+      "pm25_mean_ug_m3": 19.29,
+      "freshwater_withdrawal_bn_m3": 12.87,
+      "renewable_energy_consumption_pct": 2.9
+    },
+    {
+      "year": 2013,
+      "co2_emissions_mt": 315.27,
+      "ghg_emissions_mt_co2e": 423.15,
+      "forest_area_pct": 16.64,
+      "pm25_mean_ug_m3": 18.97,
+      "freshwater_withdrawal_bn_m3": 11.89,
+      "renewable_energy_consumption_pct": 3.5
+    },
+    {
+      "year": 2014,
+      "co2_emissions_mt": 269.33,
+      "ghg_emissions_mt_co2e": 372.06,
+      "forest_area_pct": 16.69,
+      "pm25_mean_ug_m3": 19.04,
+      "freshwater_withdrawal_bn_m3": 10.9,
+      "renewable_energy_consumption_pct": 3.5
+    },
+    {
+      "year": 2015,
+      "co2_emissions_mt": 226.11,
+      "ghg_emissions_mt_co2e": 316.86,
+      "forest_area_pct": 16.74,
+      "pm25_mean_ug_m3": 17.14,
+      "freshwater_withdrawal_bn_m3": 9.11,
+      "renewable_energy_consumption_pct": 4.2
+    },
+    {
+      "year": 2016,
+      "co2_emissions_mt": 227.25,
+      "ghg_emissions_mt_co2e": 322.88,
+      "forest_area_pct": 16.81,
+      "pm25_mean_ug_m3": 17.07,
+      "freshwater_withdrawal_bn_m3": 9.32,
+      "renewable_energy_consumption_pct": 5.5
+    },
+    {
+      "year": 2017,
+      "co2_emissions_mt": 205.58,
+      "ghg_emissions_mt_co2e": 297.82,
+      "forest_area_pct": 16.88,
+      "pm25_mean_ug_m3": 17.95,
+      "freshwater_withdrawal_bn_m3": 10.71,
+      "renewable_energy_consumption_pct": 6.5
+    },
+    {
+      "year": 2018,
+      "co2_emissions_mt": 218.3,
+      "ghg_emissions_mt_co2e": 311.19,
+      "forest_area_pct": 16.95,
+      "pm25_mean_ug_m3": 17.44,
+      "freshwater_withdrawal_bn_m3": 10.71,
+      "renewable_energy_consumption_pct": 6.9
+    },
+    {
+      "year": 2019,
+      "co2_emissions_mt": 207.91,
+      "ghg_emissions_mt_co2e": 301.64,
+      "forest_area_pct": 17.02,
+      "pm25_mean_ug_m3": 16.29,
+      "freshwater_withdrawal_bn_m3": 10.6,
+      "renewable_energy_consumption_pct": 7.4
+    },
+    {
+      "year": 2020,
+      "co2_emissions_mt": 198.9,
+      "ghg_emissions_mt_co2e": 292.73,
+      "forest_area_pct": 17.09,
+      "pm25_mean_ug_m3": 15.99,
+      "freshwater_withdrawal_bn_m3": 9.46,
+      "renewable_energy_consumption_pct": 8.7
+    },
+    {
+      "year": 2021,
+      "co2_emissions_mt": 194.14,
+      "ghg_emissions_mt_co2e": 285.04,
+      "forest_area_pct": 17.15,
+      "pm25_mean_ug_m3": 15.73,
+      "freshwater_withdrawal_bn_m3": 8.37,
+      "renewable_energy_consumption_pct": 8.9
+    },
+    {
+      "year": 2022,
+      "co2_emissions_mt": 119.34,
+      "ghg_emissions_mt_co2e": 199.77,
+      "forest_area_pct": 17.22,
+      "pm25_mean_ug_m3": 14.02,
+      "freshwater_withdrawal_bn_m3": 4.86,
+      "renewable_energy_consumption_pct": ""
+    },
+    {
+      "year": 2023,
+      "co2_emissions_mt": 121.7,
+      "ghg_emissions_mt_co2e": 201.61,
+      "forest_area_pct": 17.28,
+      "pm25_mean_ug_m3": 14.85,
+      "freshwater_withdrawal_bn_m3": "",
+      "renewable_energy_consumption_pct": ""
+    }
+  ],
+  "meta": {
+    "title": "Екологічні показники України за роками (1992–2023) - Free Download",
+    "description": "Екологічні показники України за роками: викиди CO₂ та всіх парникових газів (млн т CO₂-екв., без урахування землекористування), лісистість (% площі суші), середньорічна концентрація PM2.5 (мкг/м³), забір прісної води (млрд м³) і частка відновлюваної енергії в кінцевому споживанні (%) — за даними Світового банку. Порожні значення — дані за рік відсутні. Contains 32 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Екологічні показники України за роками (1992–2023) | ListBase",
+    "seo_description": "Download Екологічні показники України за роками (1992–2023) — 32 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 32 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/country/ukraine"
+    ]
+  }
+}
