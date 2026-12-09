@@ -1,0 +1,192 @@
+{
+  "id": "uk-masterchef-ukraina-sezony-ta-peremozhtsi",
+  "name": "«МастерШеф» (Україна) — сезони, переможці та судді (2011–2026)",
+  "title": "«МастерШеф» (Україна) — сезони, переможці та судді (2011–2026)",
+  "description": "Усі сезони кулінарного шоу «МастерШеф» на телеканалі СТБ: період трансляції, переможець, фіналісти, склад суддів і кількість учасників.",
+  "category": "entertainment",
+  "source": "https://uk.wikipedia.org/wiki/МастерШеф_(Україна)",
+  "source_url": "https://uk.wikipedia.org/wiki/МастерШеф_(Україна)",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "sezon",
+      "label": "Sezon",
+      "type": "number"
+    },
+    {
+      "key": "period_transliatsii",
+      "label": "Period Transliatsii",
+      "type": "string"
+    },
+    {
+      "key": "peremozhets",
+      "label": "Peremozhets",
+      "type": "string"
+    },
+    {
+      "key": "finalisty",
+      "label": "Finalisty",
+      "type": "string"
+    },
+    {
+      "key": "sudi",
+      "label": "Sudi",
+      "type": "string"
+    },
+    {
+      "key": "kilkist_uchasnykiv",
+      "label": "Kilkist Uchasnykiv",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "sezon": 1,
+      "period_transliatsii": "31 серпня — 28 грудня 2011",
+      "peremozhets": "Світлана Шептуха",
+      "finalisty": "Ганна Тарасенко",
+      "sudi": "Ектор Хіменес-Браво, Анфіса Чехова, Микола Тищенко",
+      "kilkist_uchasnykiv": 20
+    },
+    {
+      "sezon": 2,
+      "period_transliatsii": "29 серпня — 26 грудня 2012",
+      "peremozhets": "Єлизавета Глінська",
+      "finalisty": "Михайло Сосновских, Тетяна Немеровец",
+      "sudi": "Ектор Хіменес-Браво, Жанна Бадоєва, Микола Тищенко",
+      "kilkist_uchasnykiv": 20
+    },
+    {
+      "sezon": 3,
+      "period_transliatsii": "28 серпня — 25 грудня 2013",
+      "peremozhets": "Ольга Мартиновська",
+      "finalisty": "Олег Кошовий",
+      "sudi": "Ектор Хіменес-Браво, Тетяна Литвинова, Микола Тищенко",
+      "kilkist_uchasnykiv": 20
+    },
+    {
+      "sezon": 4,
+      "period_transliatsii": "27 серпня — 24 грудня 2014",
+      "peremozhets": "Євген Злобін",
+      "finalisty": "Самвел Адамян, Оксана Мансирова",
+      "sudi": "Ектор Хіменес-Браво, Тетяна Литвинова, Микола Тищенко",
+      "kilkist_uchasnykiv": 20
+    },
+    {
+      "sezon": 5,
+      "period_transliatsii": "26 серпня — 23 грудня 2015",
+      "peremozhets": "Євген Клопотенко",
+      "finalisty": "Катерина Велика, Наталія Левінзон",
+      "sudi": "Ектор Хіменес-Браво, Тетяна Литвинова, Микола Тищенко",
+      "kilkist_uchasnykiv": 20
+    },
+    {
+      "sezon": 6,
+      "period_transliatsii": "30 серпня — 21 грудня 2016",
+      "peremozhets": "Асмік Гаспарян",
+      "finalisty": "Катерина Пєскова",
+      "sudi": "Сергій Калінін, Ектор Хіменес-Браво, Тетяна Литвинова",
+      "kilkist_uchasnykiv": 20
+    },
+    {
+      "sezon": 7,
+      "period_transliatsii": "29 серпня — 27 грудня 2017",
+      "peremozhets": "Вадим Бжезинський",
+      "finalisty": "Володимир Троцький, Михайло Грушецький",
+      "sudi": "Дмитро Горовенко, Ектор Хіменес-Браво, Тетяна Литвинова",
+      "kilkist_uchasnykiv": 20
+    },
+    {
+      "sezon": 8,
+      "period_transliatsii": "28 серпня — 26 грудня 2018",
+      "peremozhets": "Іван Міланович",
+      "finalisty": "Анжела Липська",
+      "sudi": "Дмитро Горовенко, Ектор Хіменес-Браво, Тетяна Литвинова",
+      "kilkist_uchasnykiv": 20
+    },
+    {
+      "sezon": 9,
+      "period_transliatsii": "30 серпня — 27 грудня 2019",
+      "peremozhets": "Сергій Денисов",
+      "finalisty": "Руслан Лучков, Лілія Сорокіна",
+      "sudi": "Володимир Ярославський, Ектор Хіменес-Браво, Єлизавета Глінська",
+      "kilkist_uchasnykiv": 20
+    },
+    {
+      "sezon": 10,
+      "period_transliatsii": "29 серпня — 27 грудня 2020",
+      "peremozhets": "Яна Балог",
+      "finalisty": "Юлія Венедіктова",
+      "sudi": "Володимир Ярославський, Ектор Хіменес-Браво, Ольга Мартиновська",
+      "kilkist_uchasnykiv": 20
+    },
+    {
+      "sezon": 11,
+      "period_transliatsii": "28 серпня — 24 грудня 2021",
+      "peremozhets": "Богдан Шинкарьов",
+      "finalisty": "Владислав Кулєшов, Світлана Ткаченко",
+      "sudi": "Володимир Ярославський, Ектор Хіменес-Браво, Ольга Мартиновська",
+      "kilkist_uchasnykiv": 21
+    },
+    {
+      "sezon": 12,
+      "period_transliatsii": "26 серпня — 30 грудня 2023",
+      "peremozhets": "Валерія Матрохіна",
+      "finalisty": "Ольга Рябенко",
+      "sudi": "Володимир Ярославський, Ектор Хіменес-Браво, Ольга Мартиновська",
+      "kilkist_uchasnykiv": 20
+    },
+    {
+      "sezon": 13,
+      "period_transliatsii": "10 лютого — 8 червня 2024",
+      "peremozhets": "Аліна Бурик",
+      "finalisty": "Альона Московченко",
+      "sudi": "Володимир Ярославський, Ектор Хіменес-Браво, Ольга Мартиновська",
+      "kilkist_uchasnykiv": 20
+    },
+    {
+      "sezon": 14,
+      "period_transliatsii": "24 серпня 2024 — 28 грудня 2024",
+      "peremozhets": "Наталя Нікішина",
+      "finalisty": "Анастасія Завадська",
+      "sudi": "Володимир Ярославський, Ектор Хіменес-Браво, Ольга Мартиновська",
+      "kilkist_uchasnykiv": 21
+    },
+    {
+      "sezon": 15,
+      "period_transliatsii": "1 березня — 28 червня 2025",
+      "peremozhets": "Ненсі Топко",
+      "finalisty": "Денис Савенко, Катерина Павлинська",
+      "sudi": "Володимир Ярославський, Ектор Хіменес-Браво, Ольга Мартиновська",
+      "kilkist_uchasnykiv": 21
+    },
+    {
+      "sezon": 16,
+      "period_transliatsii": "23 серпня — 27 грудня 2025",
+      "peremozhets": "Олександр Зубко",
+      "finalisty": "Дар'я Фатєєва",
+      "sudi": "Володимир Ярославський, Ектор Хіменес-Браво, Ольга Мартиновська",
+      "kilkist_uchasnykiv": 20
+    },
+    {
+      "sezon": 17,
+      "period_transliatsii": "7 березня — 28 червня 2026",
+      "peremozhets": "Микита Сновида",
+      "finalisty": "Аліна Кузьменко",
+      "sudi": "Володимир Ярославський, Ектор Хіменес-Браво, Ольга Мартиновська",
+      "kilkist_uchasnykiv": 20
+    }
+  ],
+  "meta": {
+    "title": "«МастерШеф» (Україна) — сезони, переможці та судді (2011–2026) - Free Download",
+    "description": "Усі сезони кулінарного шоу «МастерШеф» на телеканалі СТБ: період трансляції, переможець, фіналісти, склад суддів і кількість учасників. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "«МастерШеф» (Україна) — сезони, переможці та судді (2011–2026) | ListBase",
+    "seo_description": "Download «МастерШеф» (Україна) — сезони, переможці та судді (2011–2026) — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/МастерШеф_(Україна)"
+    ]
+  }
+}

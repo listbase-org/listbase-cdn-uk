@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-09T02:40:08.465Z",
-  "total_datasets": 559,
-  "total_records": 482606,
+  "generated": "2026-12-09T02:40:19.553Z",
+  "total_datasets": 560,
+  "total_records": 482623,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "environment",
@@ -2353,6 +2353,33 @@
         "xlsx": {
           "name": "uk-kinoteatry_UK.xlsx",
           "size": 18150
+        }
+      }
+    },
+    {
+      "id": "uk-masterchef-ukraina-sezony-ta-peremozhtsi",
+      "name": "«МастерШеф» (Україна) — сезони, переможці та судді (2011–2026)",
+      "category": "entertainment",
+      "record_count": 17,
+      "columns": [
+        "sezon",
+        "period_transliatsii",
+        "peremozhets",
+        "finalisty",
+        "sudi",
+        "kilkist_uchasnykiv"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/МастерШеф_(Україна)",
+      "updated": "2026-12",
+      "size": 8947,
+      "files": {
+        "csv": {
+          "name": "uk-masterchef-ukraina-sezony-ta-peremozhtsi_UK.csv",
+          "size": 4193
+        },
+        "xlsx": {
+          "name": "uk-masterchef-ukraina-sezony-ta-peremozhtsi_UK.xlsx",
+          "size": 8243
         }
       }
     },
