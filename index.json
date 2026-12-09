@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-08T02:27:22.267Z",
-  "total_datasets": 557,
-  "total_records": 482458,
+  "generated": "2026-12-09T02:39:56.927Z",
+  "total_datasets": 558,
+  "total_records": 482504,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tourism",
@@ -13721,6 +13721,37 @@
         "xlsx": {
           "name": "uk-nazvy-emodzi_UK.xlsx",
           "size": 112903
+        }
+      }
+    },
+    {
+      "id": "uk-astronomichnyi-poluden-skhid-i-zakhid-sontsia-v-mistakh",
+      "name": "Астрономічний полудень, схід і захід сонця в містах України",
+      "category": "time",
+      "record_count": 46,
+      "columns": [
+        "misto",
+        "serednii_astronomichnyi_poluden",
+        "poluden_12_liutoho",
+        "poluden_14_travnia",
+        "poluden_24_lypnia",
+        "poluden_3_lystopada",
+        "skhid_sontsia_21_chervnia",
+        "zakhid_sontsia_21_chervnia",
+        "skhid_sontsia_21_hrudnia",
+        "zakhid_sontsia_21_hrudnia"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Час_в_Україні",
+      "updated": "2026-12",
+      "size": 22980,
+      "files": {
+        "csv": {
+          "name": "uk-astronomichnyi-poluden-skhid-i-zakhid-sontsia-v-mistakh_UK.csv",
+          "size": 4493
+        },
+        "xlsx": {
+          "name": "uk-astronomichnyi-poluden-skhid-i-zakhid-sontsia-v-mistakh_UK.xlsx",
+          "size": 10315
         }
       }
     },
