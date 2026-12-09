@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-09T02:39:56.927Z",
-  "total_datasets": 558,
-  "total_records": 482504,
+  "generated": "2026-12-09T02:40:08.465Z",
+  "total_datasets": 559,
+  "total_records": 482606,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tourism",
@@ -13835,6 +13835,32 @@
         "xlsx": {
           "name": "uk-istoriia-perevedennia-hodynnyka_UK.xlsx",
           "size": 9944
+        }
+      }
+    },
+    {
+      "id": "uk-istoriia-perevedennia-hodynnykiv-v-ukraini",
+      "name": "Історія переведення годинників в Україні (1924–2026)",
+      "category": "time",
+      "record_count": 102,
+      "columns": [
+        "data",
+        "chas_zminy",
+        "velychyna_zminy",
+        "prymitky",
+        "riznytsia_kyivskoho_chasu_z_utc"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Час_в_Україні",
+      "updated": "2026-12",
+      "size": 27370,
+      "files": {
+        "csv": {
+          "name": "uk-istoriia-perevedennia-hodynnykiv-v-ukraini_UK.csv",
+          "size": 11047
+        },
+        "xlsx": {
+          "name": "uk-istoriia-perevedennia-hodynnykiv-v-ukraini_UK.xlsx",
+          "size": 9964
         }
       }
     },
