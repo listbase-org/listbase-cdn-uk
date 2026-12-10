@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-10T02:33:11.249Z",
-  "total_datasets": 562,
-  "total_records": 482670,
+  "generated": "2026-12-10T02:40:43.404Z",
+  "total_datasets": 563,
+  "total_records": 482701,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -13156,6 +13156,37 @@
         "xlsx": {
           "name": "uk-ukrainska-diaspora-za-krainamy_UK.xlsx",
           "size": 10779
+        }
+      }
+    },
+    {
+      "id": "uk-zainiatist-i-bezrobittia-pokaznyky-rynku-pratsi-za-rokamy",
+      "name": "Зайнятість і безробіття в Україні: показники ринку праці (1991–2021)",
+      "category": "society",
+      "record_count": 31,
+      "columns": [
+        "year",
+        "labour_force_participation_pct",
+        "female_labour_participation_pct",
+        "unemployment_pct",
+        "youth_unemployment_pct",
+        "employment_agriculture_pct",
+        "employment_industry_pct",
+        "employment_services_pct",
+        "self_employed_pct",
+        "vulnerable_employment_pct"
+      ],
+      "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=UA",
+      "updated": "2026-12",
+      "size": 16560,
+      "files": {
+        "csv": {
+          "name": "uk-zainiatist-i-bezrobittia-pokaznyky-rynku-pratsi-za-rokamy_UK.csv",
+          "size": 2621
+        },
+        "xlsx": {
+          "name": "uk-zainiatist-i-bezrobittia-pokaznyky-rynku-pratsi-za-rokamy_UK.xlsx",
+          "size": 8755
         }
       }
     },

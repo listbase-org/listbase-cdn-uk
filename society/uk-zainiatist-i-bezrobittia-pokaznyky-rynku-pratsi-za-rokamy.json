@@ -1,0 +1,448 @@
+{
+  "id": "uk-zainiatist-i-bezrobittia-pokaznyky-rynku-pratsi-za-rokamy",
+  "name": "Зайнятість і безробіття в Україні: показники ринку праці (1991–2021)",
+  "title": "Зайнятість і безробіття в Україні: показники ринку праці (1991–2021)",
+  "description": "Показники ринку праці України за роками: рівень участі в робочій силі (загалом і жінок, віком 15+), рівень безробіття (загалом і молоді 15–24 років), частка зайнятих у сільському господарстві, промисловості та сфері послуг, частка самозайнятих і вразливої зайнятості (% усіх зайнятих). Ряд закінчується 2021 роком — після повномасштабного вторгнення 2022 р. модельні оцінки МОП для України не публікуються. Джерело: Світовий банк, World Development Indicators (модельні оцінки МОП).",
+  "category": "society",
+  "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=UA",
+  "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=UA",
+  "updated": "2026-12",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "labour_force_participation_pct",
+      "label": "Labour Force Participation Pct",
+      "type": "number"
+    },
+    {
+      "key": "female_labour_participation_pct",
+      "label": "Female Labour Participation Pct",
+      "type": "number"
+    },
+    {
+      "key": "unemployment_pct",
+      "label": "Unemployment Pct",
+      "type": "number"
+    },
+    {
+      "key": "youth_unemployment_pct",
+      "label": "Youth Unemployment Pct",
+      "type": "number"
+    },
+    {
+      "key": "employment_agriculture_pct",
+      "label": "Employment Agriculture Pct",
+      "type": "number"
+    },
+    {
+      "key": "employment_industry_pct",
+      "label": "Employment Industry Pct",
+      "type": "number"
+    },
+    {
+      "key": "employment_services_pct",
+      "label": "Employment Services Pct",
+      "type": "number"
+    },
+    {
+      "key": "self_employed_pct",
+      "label": "Self Employed Pct",
+      "type": "number"
+    },
+    {
+      "key": "vulnerable_employment_pct",
+      "label": "Vulnerable Employment Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1991,
+      "labour_force_participation_pct": 59.28,
+      "female_labour_participation_pct": 53.5,
+      "unemployment_pct": 1.9,
+      "youth_unemployment_pct": 3.58,
+      "employment_agriculture_pct": 15.43,
+      "employment_industry_pct": 32.43,
+      "employment_services_pct": 52.13,
+      "self_employed_pct": 20.61,
+      "vulnerable_employment_pct": 17.92
+    },
+    {
+      "year": 1992,
+      "labour_force_participation_pct": 59.05,
+      "female_labour_participation_pct": 53.42,
+      "unemployment_pct": 1.9,
+      "youth_unemployment_pct": 3.57,
+      "employment_agriculture_pct": 16.6,
+      "employment_industry_pct": 31.32,
+      "employment_services_pct": 52.08,
+      "self_employed_pct": 20.97,
+      "vulnerable_employment_pct": 18.29
+    },
+    {
+      "year": 1993,
+      "labour_force_participation_pct": 58.82,
+      "female_labour_participation_pct": 53.36,
+      "unemployment_pct": 2,
+      "youth_unemployment_pct": 3.75,
+      "employment_agriculture_pct": 15.79,
+      "employment_industry_pct": 31.44,
+      "employment_services_pct": 52.77,
+      "self_employed_pct": 21.43,
+      "vulnerable_employment_pct": 19.12
+    },
+    {
+      "year": 1994,
+      "labour_force_participation_pct": 58.59,
+      "female_labour_participation_pct": 53.29,
+      "unemployment_pct": 2,
+      "youth_unemployment_pct": 3.74,
+      "employment_agriculture_pct": 15.76,
+      "employment_industry_pct": 31.97,
+      "employment_services_pct": 52.28,
+      "self_employed_pct": 21.99,
+      "vulnerable_employment_pct": 19.4
+    },
+    {
+      "year": 1995,
+      "labour_force_participation_pct": 58.36,
+      "female_labour_participation_pct": 53.23,
+      "unemployment_pct": 5.62,
+      "youth_unemployment_pct": 10.5,
+      "employment_agriculture_pct": 17.42,
+      "employment_industry_pct": 29.5,
+      "employment_services_pct": 53.08,
+      "self_employed_pct": 22.37,
+      "vulnerable_employment_pct": 19.82
+    },
+    {
+      "year": 1996,
+      "labour_force_participation_pct": 58.13,
+      "female_labour_participation_pct": 53.17,
+      "unemployment_pct": 7.65,
+      "youth_unemployment_pct": 14.31,
+      "employment_agriculture_pct": 17.17,
+      "employment_industry_pct": 28.21,
+      "employment_services_pct": 54.62,
+      "self_employed_pct": 22.75,
+      "vulnerable_employment_pct": 20.21
+    },
+    {
+      "year": 1997,
+      "labour_force_participation_pct": 57.9,
+      "female_labour_participation_pct": 53.1,
+      "unemployment_pct": 8.93,
+      "youth_unemployment_pct": 16.73,
+      "employment_agriculture_pct": 17.58,
+      "employment_industry_pct": 26.83,
+      "employment_services_pct": 55.59,
+      "self_employed_pct": 23,
+      "vulnerable_employment_pct": 20.53
+    },
+    {
+      "year": 1998,
+      "labour_force_participation_pct": 57.67,
+      "female_labour_participation_pct": 53.04,
+      "unemployment_pct": 11.32,
+      "youth_unemployment_pct": 21.19,
+      "employment_agriculture_pct": 18.23,
+      "employment_industry_pct": 26.2,
+      "employment_services_pct": 55.57,
+      "self_employed_pct": 23.15,
+      "vulnerable_employment_pct": 20.66
+    },
+    {
+      "year": 1999,
+      "labour_force_participation_pct": 57.44,
+      "female_labour_participation_pct": 52.98,
+      "unemployment_pct": 11.86,
+      "youth_unemployment_pct": 22.2,
+      "employment_agriculture_pct": 18.35,
+      "employment_industry_pct": 26.09,
+      "employment_services_pct": 55.56,
+      "self_employed_pct": 23.14,
+      "vulnerable_employment_pct": 20.58
+    },
+    {
+      "year": 2000,
+      "labour_force_participation_pct": 57.21,
+      "female_labour_participation_pct": 52.92,
+      "unemployment_pct": 11.71,
+      "youth_unemployment_pct": 21.9,
+      "employment_agriculture_pct": 18.32,
+      "employment_industry_pct": 25.66,
+      "employment_services_pct": 56.02,
+      "self_employed_pct": 23.02,
+      "vulnerable_employment_pct": 20.56
+    },
+    {
+      "year": 2001,
+      "labour_force_participation_pct": 56.98,
+      "female_labour_participation_pct": 52.86,
+      "unemployment_pct": 11.06,
+      "youth_unemployment_pct": 20.68,
+      "employment_agriculture_pct": 17.87,
+      "employment_industry_pct": 25.88,
+      "employment_services_pct": 56.26,
+      "self_employed_pct": 22.83,
+      "vulnerable_employment_pct": 20.47
+    },
+    {
+      "year": 2002,
+      "labour_force_participation_pct": 56.74,
+      "female_labour_participation_pct": 52.81,
+      "unemployment_pct": 10.14,
+      "youth_unemployment_pct": 18.93,
+      "employment_agriculture_pct": 17.45,
+      "employment_industry_pct": 26.18,
+      "employment_services_pct": 56.37,
+      "self_employed_pct": 22.59,
+      "vulnerable_employment_pct": 20.25
+    },
+    {
+      "year": 2003,
+      "labour_force_participation_pct": 56.51,
+      "female_labour_participation_pct": 52.75,
+      "unemployment_pct": 9.06,
+      "youth_unemployment_pct": 16.88,
+      "employment_agriculture_pct": 16.8,
+      "employment_industry_pct": 26.59,
+      "employment_services_pct": 56.61,
+      "self_employed_pct": 22.27,
+      "vulnerable_employment_pct": 19.95
+    },
+    {
+      "year": 2004,
+      "labour_force_participation_pct": 56.28,
+      "female_labour_participation_pct": 52.7,
+      "unemployment_pct": 8.59,
+      "youth_unemployment_pct": 15.99,
+      "employment_agriculture_pct": 16.23,
+      "employment_industry_pct": 27.09,
+      "employment_services_pct": 56.69,
+      "self_employed_pct": 21.95,
+      "vulnerable_employment_pct": 19.7
+    },
+    {
+      "year": 2005,
+      "labour_force_participation_pct": 56.04,
+      "female_labour_participation_pct": 52.65,
+      "unemployment_pct": 7.18,
+      "youth_unemployment_pct": 15.21,
+      "employment_agriculture_pct": 15.79,
+      "employment_industry_pct": 27.35,
+      "employment_services_pct": 56.86,
+      "self_employed_pct": 21.61,
+      "vulnerable_employment_pct": 19.33
+    },
+    {
+      "year": 2006,
+      "labour_force_participation_pct": 55.81,
+      "female_labour_participation_pct": 52.59,
+      "unemployment_pct": 6.81,
+      "youth_unemployment_pct": 14.25,
+      "employment_agriculture_pct": 15.28,
+      "employment_industry_pct": 27.65,
+      "employment_services_pct": 57.07,
+      "self_employed_pct": 21.33,
+      "vulnerable_employment_pct": 19.04
+    },
+    {
+      "year": 2007,
+      "labour_force_participation_pct": 56.24,
+      "female_labour_participation_pct": 52.7,
+      "unemployment_pct": 6.35,
+      "youth_unemployment_pct": 13.21,
+      "employment_agriculture_pct": 14.84,
+      "employment_industry_pct": 27.9,
+      "employment_services_pct": 57.26,
+      "self_employed_pct": 21.08,
+      "vulnerable_employment_pct": 18.82
+    },
+    {
+      "year": 2008,
+      "labour_force_participation_pct": 56.25,
+      "female_labour_participation_pct": 52.4,
+      "unemployment_pct": 6.36,
+      "youth_unemployment_pct": 13.14,
+      "employment_agriculture_pct": 14.65,
+      "employment_industry_pct": 27.87,
+      "employment_services_pct": 57.48,
+      "self_employed_pct": 20.88,
+      "vulnerable_employment_pct": 18.7
+    },
+    {
+      "year": 2009,
+      "labour_force_participation_pct": 56.25,
+      "female_labour_participation_pct": 52.11,
+      "unemployment_pct": 8.84,
+      "youth_unemployment_pct": 18.23,
+      "employment_agriculture_pct": 14.3,
+      "employment_industry_pct": 27.86,
+      "employment_services_pct": 57.84,
+      "self_employed_pct": 20.81,
+      "vulnerable_employment_pct": 18.73
+    },
+    {
+      "year": 2010,
+      "labour_force_participation_pct": 56.26,
+      "female_labour_participation_pct": 51.82,
+      "unemployment_pct": 8.1,
+      "youth_unemployment_pct": 17.71,
+      "employment_agriculture_pct": 14.44,
+      "employment_industry_pct": 27.62,
+      "employment_services_pct": 57.94,
+      "self_employed_pct": 20.73,
+      "vulnerable_employment_pct": 18.62
+    },
+    {
+      "year": 2011,
+      "labour_force_participation_pct": 56.27,
+      "female_labour_participation_pct": 51.52,
+      "unemployment_pct": 7.85,
+      "youth_unemployment_pct": 17.81,
+      "employment_agriculture_pct": 14.46,
+      "employment_industry_pct": 27.6,
+      "employment_services_pct": 57.94,
+      "self_employed_pct": 20.63,
+      "vulnerable_employment_pct": 18.52
+    },
+    {
+      "year": 2012,
+      "labour_force_participation_pct": 56.27,
+      "female_labour_participation_pct": 51.23,
+      "unemployment_pct": 7.53,
+      "youth_unemployment_pct": 17.8,
+      "employment_agriculture_pct": 14.1,
+      "employment_industry_pct": 27.82,
+      "employment_services_pct": 58.09,
+      "self_employed_pct": 20.67,
+      "vulnerable_employment_pct": 18.59
+    },
+    {
+      "year": 2013,
+      "labour_force_participation_pct": 56.28,
+      "female_labour_participation_pct": 50.94,
+      "unemployment_pct": 7.17,
+      "youth_unemployment_pct": 17.64,
+      "employment_agriculture_pct": 14.2,
+      "employment_industry_pct": 26.69,
+      "employment_services_pct": 59.11,
+      "self_employed_pct": 20.69,
+      "vulnerable_employment_pct": 18.67
+    },
+    {
+      "year": 2014,
+      "labour_force_participation_pct": 56.29,
+      "female_labour_participation_pct": 50.65,
+      "unemployment_pct": 9.27,
+      "youth_unemployment_pct": 23.57,
+      "employment_agriculture_pct": 14.39,
+      "employment_industry_pct": 26.34,
+      "employment_services_pct": 59.28,
+      "self_employed_pct": 20.68,
+      "vulnerable_employment_pct": 18.65
+    },
+    {
+      "year": 2015,
+      "labour_force_participation_pct": 56.29,
+      "female_labour_participation_pct": 50.36,
+      "unemployment_pct": 9.14,
+      "youth_unemployment_pct": 22.61,
+      "employment_agriculture_pct": 14.85,
+      "employment_industry_pct": 24.92,
+      "employment_services_pct": 60.22,
+      "self_employed_pct": 20.7,
+      "vulnerable_employment_pct": 18.67
+    },
+    {
+      "year": 2016,
+      "labour_force_participation_pct": 56.3,
+      "female_labour_participation_pct": 50.07,
+      "unemployment_pct": 9.35,
+      "youth_unemployment_pct": 23.14,
+      "employment_agriculture_pct": 15.19,
+      "employment_industry_pct": 24.47,
+      "employment_services_pct": 60.34,
+      "self_employed_pct": 20.75,
+      "vulnerable_employment_pct": 18.67
+    },
+    {
+      "year": 2017,
+      "labour_force_participation_pct": 56.3,
+      "female_labour_participation_pct": 49.78,
+      "unemployment_pct": 9.5,
+      "youth_unemployment_pct": 18.96,
+      "employment_agriculture_pct": 15,
+      "employment_industry_pct": 24.52,
+      "employment_services_pct": 60.48,
+      "self_employed_pct": 20.81,
+      "vulnerable_employment_pct": 18.73
+    },
+    {
+      "year": 2018,
+      "labour_force_participation_pct": 56.31,
+      "female_labour_participation_pct": 49.5,
+      "unemployment_pct": 8.8,
+      "youth_unemployment_pct": 17.96,
+      "employment_agriculture_pct": 14.91,
+      "employment_industry_pct": 24.31,
+      "employment_services_pct": 60.78,
+      "self_employed_pct": 20.83,
+      "vulnerable_employment_pct": 18.74
+    },
+    {
+      "year": 2019,
+      "labour_force_participation_pct": 56.32,
+      "female_labour_participation_pct": 49.21,
+      "unemployment_pct": 8.19,
+      "youth_unemployment_pct": 15.48,
+      "employment_agriculture_pct": 13.91,
+      "employment_industry_pct": 24.98,
+      "employment_services_pct": 61.11,
+      "self_employed_pct": 21.46,
+      "vulnerable_employment_pct": 19.41
+    },
+    {
+      "year": 2020,
+      "labour_force_participation_pct": 55.09,
+      "female_labour_participation_pct": 48.1,
+      "unemployment_pct": 9.47,
+      "youth_unemployment_pct": 19.36,
+      "employment_agriculture_pct": 14.12,
+      "employment_industry_pct": 24.74,
+      "employment_services_pct": 61.14,
+      "self_employed_pct": 21.27,
+      "vulnerable_employment_pct": 19.34
+    },
+    {
+      "year": 2021,
+      "labour_force_participation_pct": 54.64,
+      "female_labour_participation_pct": 47.74,
+      "unemployment_pct": 9.83,
+      "youth_unemployment_pct": 19.14,
+      "employment_agriculture_pct": 14.12,
+      "employment_industry_pct": 25.22,
+      "employment_services_pct": 60.67,
+      "self_employed_pct": 21,
+      "vulnerable_employment_pct": 19.02
+    }
+  ],
+  "meta": {
+    "title": "Зайнятість і безробіття в Україні: показники ринку праці (1991–2021) - Free Download",
+    "description": "Показники ринку праці України за роками: рівень участі в робочій силі (загалом і жінок, віком 15+), рівень безробіття (загалом і молоді 15–24 років), частка зайнятих у сільському господарстві, промисловості та сфері послуг, частка самозайнятих і вразливої зайнятості (% усіх зайнятих). Ряд закінчується 2021 роком — після повномасштабного вторгнення 2022 р. модельні оцінки МОП для України не публікуються. Джерело: Світовий банк, World Development Indicators (модельні оцінки МОП). Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Зайнятість і безробіття в Україні: показники ринку праці (1991–2021) | ListBase",
+    "seo_description": "Download Зайнятість і безробіття в Україні: показники ринку праці (1991–2021) — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=UA"
+    ]
+  }
+}
