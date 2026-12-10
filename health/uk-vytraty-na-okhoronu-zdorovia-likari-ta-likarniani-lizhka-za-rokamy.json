@@ -1,0 +1,324 @@
+{
+  "id": "uk-vytraty-na-okhoronu-zdorovia-likari-ta-likarniani-lizhka-za-rokamy",
+  "name": "Витрати на охорону здоров’я, лікарі та лікарняні ліжка в Україні (2000–2022)",
+  "title": "Витрати на охорону здоров’я, лікарі та лікарняні ліжка в Україні (2000–2022)",
+  "description": "Показники системи охорони здоров’я України за роками: поточні витрати на охорону здоров’я (% ВВП і доларів США на особу), частка особистих платежів населення, частка видатків на охорону здоров’я у державних видатках, кількість лікарів і лікарняних ліжок на 1000 населення, захворюваність на туберкульоз на 100 тис. та охоплення щепленням проти кору (%). Порожні значення — дані відсутні. Джерело: Світовий банк, World Development Indicators (на основі даних ВООЗ).",
+  "category": "health",
+  "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=UA",
+  "source_url": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=UA",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "health_exp_pct_gdp",
+      "label": "Health Exp Pct Gdp",
+      "type": "number"
+    },
+    {
+      "key": "health_exp_per_capita_usd",
+      "label": "Health Exp Per Capita Usd",
+      "type": "number"
+    },
+    {
+      "key": "out_of_pocket_pct_health_exp",
+      "label": "Out Of Pocket Pct Health Exp",
+      "type": "number"
+    },
+    {
+      "key": "gov_health_exp_pct_gov_exp",
+      "label": "Gov Health Exp Pct Gov Exp",
+      "type": "number"
+    },
+    {
+      "key": "physicians_per_1000",
+      "label": "Physicians Per 1000",
+      "type": "number"
+    },
+    {
+      "key": "hospital_beds_per_1000",
+      "label": "Hospital Beds Per 1000",
+      "type": "number"
+    },
+    {
+      "key": "tb_incidence_per_100k",
+      "label": "Tb Incidence Per 100k",
+      "type": "number"
+    },
+    {
+      "key": "measles_immunization_pct",
+      "label": "Measles Immunization Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "health_exp_pct_gdp": 5.31,
+      "health_exp_per_capita_usd": 34.62,
+      "out_of_pocket_pct_health_exp": 48.39,
+      "gov_health_exp_pct_gov_exp": 7.08,
+      "physicians_per_1000": 2.99,
+      "hospital_beds_per_1000": 8.76,
+      "tb_incidence_per_100k": 193,
+      "measles_immunization_pct": 99
+    },
+    {
+      "year": 2001,
+      "health_exp_pct_gdp": 5.73,
+      "health_exp_per_capita_usd": 44.14,
+      "out_of_pocket_pct_health_exp": 47.17,
+      "gov_health_exp_pct_gov_exp": 7.63,
+      "physicians_per_1000": 2.98,
+      "hospital_beds_per_1000": 8.74,
+      "tb_incidence_per_100k": 205,
+      "measles_immunization_pct": 99
+    },
+    {
+      "year": 2002,
+      "health_exp_pct_gdp": 5.99,
+      "health_exp_per_capita_usd": 52.12,
+      "out_of_pocket_pct_health_exp": 45.12,
+      "gov_health_exp_pct_gov_exp": 8.11,
+      "physicians_per_1000": 2.98,
+      "hospital_beds_per_1000": 8.77,
+      "tb_incidence_per_100k": 210,
+      "measles_immunization_pct": 99
+    },
+    {
+      "year": 2003,
+      "health_exp_pct_gdp": 6.55,
+      "health_exp_per_capita_usd": 67.87,
+      "out_of_pocket_pct_health_exp": 41.03,
+      "gov_health_exp_pct_gov_exp": 9.39,
+      "physicians_per_1000": 2.96,
+      "hospital_beds_per_1000": 8.69,
+      "tb_incidence_per_100k": 213,
+      "measles_immunization_pct": 99
+    },
+    {
+      "year": 2004,
+      "health_exp_pct_gdp": 6.17,
+      "health_exp_per_capita_usd": 83.24,
+      "out_of_pocket_pct_health_exp": 41.41,
+      "gov_health_exp_pct_gov_exp": 8.18,
+      "physicians_per_1000": 2.97,
+      "hospital_beds_per_1000": 8.6,
+      "tb_incidence_per_100k": 211,
+      "measles_immunization_pct": 99
+    },
+    {
+      "year": 2005,
+      "health_exp_pct_gdp": 6.35,
+      "health_exp_per_capita_usd": 114.63,
+      "out_of_pocket_pct_health_exp": 37.96,
+      "gov_health_exp_pct_gov_exp": 8.43,
+      "physicians_per_1000": 2.97,
+      "hospital_beds_per_1000": 8.56,
+      "tb_incidence_per_100k": 205,
+      "measles_immunization_pct": 96
+    },
+    {
+      "year": 2006,
+      "health_exp_pct_gdp": 6.42,
+      "health_exp_per_capita_usd": 146.27,
+      "out_of_pocket_pct_health_exp": 36.13,
+      "gov_health_exp_pct_gov_exp": 8.7,
+      "physicians_per_1000": 3.04,
+      "hospital_beds_per_1000": 8.61,
+      "tb_incidence_per_100k": 197,
+      "measles_immunization_pct": 98
+    },
+    {
+      "year": 2007,
+      "health_exp_pct_gdp": 6.02,
+      "health_exp_per_capita_usd": 183.18,
+      "out_of_pocket_pct_health_exp": 36.46,
+      "gov_health_exp_pct_gov_exp": 8.16,
+      "physicians_per_1000": 3.04,
+      "hospital_beds_per_1000": 8.59,
+      "tb_incidence_per_100k": 183,
+      "measles_immunization_pct": 97
+    },
+    {
+      "year": 2008,
+      "health_exp_pct_gdp": 5.5,
+      "health_exp_per_capita_usd": 212.75,
+      "out_of_pocket_pct_health_exp": 37.79,
+      "gov_health_exp_pct_gov_exp": 6.78,
+      "physicians_per_1000": 3.07,
+      "hospital_beds_per_1000": 8.61,
+      "tb_incidence_per_100k": 162,
+      "measles_immunization_pct": 94
+    },
+    {
+      "year": 2009,
+      "health_exp_pct_gdp": 6.61,
+      "health_exp_per_capita_usd": 165.99,
+      "out_of_pocket_pct_health_exp": 37.4,
+      "gov_health_exp_pct_gov_exp": 7.92,
+      "physicians_per_1000": 3.44,
+      "hospital_beds_per_1000": 9.25,
+      "tb_incidence_per_100k": 144,
+      "measles_immunization_pct": 75
+    },
+    {
+      "year": 2010,
+      "health_exp_pct_gdp": 6.81,
+      "health_exp_per_capita_usd": 199.5,
+      "out_of_pocket_pct_health_exp": 41.84,
+      "gov_health_exp_pct_gov_exp": 7.5,
+      "physicians_per_1000": 3.43,
+      "hospital_beds_per_1000": 9.23,
+      "tb_incidence_per_100k": 136,
+      "measles_immunization_pct": 56
+    },
+    {
+      "year": 2011,
+      "health_exp_pct_gdp": 6.82,
+      "health_exp_per_capita_usd": 240.18,
+      "out_of_pocket_pct_health_exp": 46.31,
+      "gov_health_exp_pct_gov_exp": 7.49,
+      "physicians_per_1000": 3.43,
+      "hospital_beds_per_1000": 8.9,
+      "tb_incidence_per_100k": 132,
+      "measles_immunization_pct": 67
+    },
+    {
+      "year": 2012,
+      "health_exp_pct_gdp": 7.12,
+      "health_exp_per_capita_usd": 270.76,
+      "out_of_pocket_pct_health_exp": 43.93,
+      "gov_health_exp_pct_gov_exp": 7.64,
+      "physicians_per_1000": 3.43,
+      "hospital_beds_per_1000": 8.75,
+      "tb_incidence_per_100k": 127,
+      "measles_immunization_pct": 79
+    },
+    {
+      "year": 2013,
+      "health_exp_pct_gdp": 6.94,
+      "health_exp_per_capita_usd": 275.94,
+      "out_of_pocket_pct_health_exp": 48.15,
+      "gov_health_exp_pct_gov_exp": 6.94,
+      "physicians_per_1000": 3.43,
+      "hospital_beds_per_1000": 8.63,
+      "tb_incidence_per_100k": 120,
+      "measles_immunization_pct": 79
+    },
+    {
+      "year": 2014,
+      "health_exp_pct_gdp": 7.2,
+      "health_exp_per_capita_usd": 208.94,
+      "out_of_pocket_pct_health_exp": 48.13,
+      "gov_health_exp_pct_gov_exp": 7.72,
+      "physicians_per_1000": 2.94,
+      "hospital_beds_per_1000": 7.31,
+      "tb_incidence_per_100k": 115,
+      "measles_immunization_pct": 56
+    },
+    {
+      "year": 2015,
+      "health_exp_pct_gdp": 7.78,
+      "health_exp_per_capita_usd": 154.75,
+      "out_of_pocket_pct_health_exp": 48.24,
+      "gov_health_exp_pct_gov_exp": 8.57,
+      "physicians_per_1000": "",
+      "hospital_beds_per_1000": 7.27,
+      "tb_incidence_per_100k": 108,
+      "measles_immunization_pct": 56
+    },
+    {
+      "year": 2016,
+      "health_exp_pct_gdp": 7.55,
+      "health_exp_per_capita_usd": 154.55,
+      "out_of_pocket_pct_health_exp": 48.36,
+      "gov_health_exp_pct_gov_exp": 8.94,
+      "physicians_per_1000": "",
+      "hospital_beds_per_1000": 6.91,
+      "tb_incidence_per_100k": 99,
+      "measles_immunization_pct": 42
+    },
+    {
+      "year": 2017,
+      "health_exp_pct_gdp": 7.45,
+      "health_exp_per_capita_usd": 183.7,
+      "out_of_pocket_pct_health_exp": 49.18,
+      "gov_health_exp_pct_gov_exp": 8.45,
+      "physicians_per_1000": "",
+      "hospital_beds_per_1000": 6.8,
+      "tb_incidence_per_100k": 90,
+      "measles_immunization_pct": 86
+    },
+    {
+      "year": 2018,
+      "health_exp_pct_gdp": 7.52,
+      "health_exp_per_capita_usd": 217.74,
+      "out_of_pocket_pct_health_exp": 50.66,
+      "gov_health_exp_pct_gov_exp": 8.35,
+      "physicians_per_1000": "",
+      "hospital_beds_per_1000": 6.68,
+      "tb_incidence_per_100k": 82,
+      "measles_immunization_pct": 91
+    },
+    {
+      "year": 2019,
+      "health_exp_pct_gdp": 7.09,
+      "health_exp_per_capita_usd": 242.81,
+      "out_of_pocket_pct_health_exp": 51.12,
+      "gov_health_exp_pct_gov_exp": 7.66,
+      "physicians_per_1000": "",
+      "hospital_beds_per_1000": 6.56,
+      "tb_incidence_per_100k": 76,
+      "measles_immunization_pct": 93
+    },
+    {
+      "year": 2020,
+      "health_exp_pct_gdp": 7.56,
+      "health_exp_per_capita_usd": 265.08,
+      "out_of_pocket_pct_health_exp": 47.86,
+      "gov_health_exp_pct_gov_exp": 8.17,
+      "physicians_per_1000": "",
+      "hospital_beds_per_1000": 6.15,
+      "tb_incidence_per_100k": 75,
+      "measles_immunization_pct": 85
+    },
+    {
+      "year": 2021,
+      "health_exp_pct_gdp": 8.2,
+      "health_exp_per_capita_usd": 369.9,
+      "out_of_pocket_pct_health_exp": 45.29,
+      "gov_health_exp_pct_gov_exp": 10.56,
+      "physicians_per_1000": "",
+      "hospital_beds_per_1000": 5.53,
+      "tb_incidence_per_100k": 81,
+      "measles_immunization_pct": 89
+    },
+    {
+      "year": 2022,
+      "health_exp_pct_gdp": "",
+      "health_exp_per_capita_usd": "",
+      "out_of_pocket_pct_health_exp": "",
+      "gov_health_exp_pct_gov_exp": "",
+      "physicians_per_1000": "",
+      "hospital_beds_per_1000": 6.14,
+      "tb_incidence_per_100k": 87,
+      "measles_immunization_pct": 74
+    }
+  ],
+  "meta": {
+    "title": "Витрати на охорону здоров’я, лікарі та лікарняні ліжка в Україні (2000–2022) - Free Download",
+    "description": "Показники системи охорони здоров’я України за роками: поточні витрати на охорону здоров’я (% ВВП і доларів США на особу), частка особистих платежів населення, частка видатків на охорону здоров’я у державних видатках, кількість лікарів і лікарняних ліжок на 1000 населення, захворюваність на туберкульоз на 100 тис. та охоплення щепленням проти кору (%). Порожні значення — дані відсутні. Джерело: Світовий банк, World Development Indicators (на основі даних ВООЗ). Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Витрати на охорону здоров’я, лікарі та лікарняні ліжка в Україні (2000–2022) | ListBase",
+    "seo_description": "Download Витрати на охорону здоров’я, лікарі та лікарняні ліжка в Україні (2000–2022) — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=UA"
+    ]
+  }
+}
