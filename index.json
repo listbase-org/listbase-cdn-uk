@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-09T02:40:19.553Z",
-  "total_datasets": 560,
-  "total_records": 482623,
+  "generated": "2026-12-10T02:33:00.471Z",
+  "total_datasets": 561,
+  "total_records": 482647,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -3826,6 +3826,34 @@
         "xlsx": {
           "name": "uk-vynorobni-ukrainy_UK.xlsx",
           "size": 9503
+        }
+      }
+    },
+    {
+      "id": "uk-vyrobnytstvo-i-torhivlia-prodovolstvom-indeksy-za-rokamy",
+      "name": "Виробництво продовольства, недоїдання та частка продовольства в зовнішній торгівлі України (2001–2024)",
+      "category": "food",
+      "record_count": 24,
+      "columns": [
+        "year",
+        "food_production_index",
+        "crop_production_index",
+        "livestock_production_index",
+        "food_imports_pct_merch_imports",
+        "food_exports_pct_merch_exports",
+        "undernourishment_pct"
+      ],
+      "source": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=UA",
+      "updated": "2026-12",
+      "size": 10413,
+      "files": {
+        "csv": {
+          "name": "uk-vyrobnytstvo-i-torhivlia-prodovolstvom-indeksy-za-rokamy_UK.csv",
+          "size": 1444
+        },
+        "xlsx": {
+          "name": "uk-vyrobnytstvo-i-torhivlia-prodovolstvom-indeksy-za-rokamy_UK.xlsx",
+          "size": 7847
         }
       }
     },
