@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-14T02:51:43.571Z",
-  "total_datasets": 564,
-  "total_records": 484260,
+  "generated": "2026-12-14T02:51:55.705Z",
+  "total_datasets": 565,
+  "total_records": 484287,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -5722,6 +5722,31 @@
         "xlsx": {
           "name": "uk-kozatski-vatazhky-do-1648_UK.xlsx",
           "size": 9443
+        }
+      }
+    },
+    {
+      "id": "uk-mizhderzhavni-dohovory-hetmanshchyny",
+      "name": "Міждержавні договори Гетьманщини",
+      "category": "history",
+      "record_count": 27,
+      "columns": [
+        "date",
+        "treaty",
+        "parties_signatories",
+        "main_terms"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Список_міждержавних_договорів_Гетьманщини",
+      "updated": "2026-12",
+      "size": 52265,
+      "files": {
+        "csv": {
+          "name": "uk-mizhderzhavni-dohovory-hetmanshchyny_UK.csv",
+          "size": 47063
+        },
+        "xlsx": {
+          "name": "uk-mizhderzhavni-dohovory-hetmanshchyny_UK.xlsx",
+          "size": 19481
         }
       }
     },
