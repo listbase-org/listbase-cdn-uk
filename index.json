@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-10T02:40:43.404Z",
-  "total_datasets": 563,
-  "total_records": 482701,
+  "generated": "2026-12-14T02:51:43.571Z",
+  "total_datasets": 564,
+  "total_records": 484260,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -5803,6 +5803,29 @@
         "xlsx": {
           "name": "uk-viiny-za-uchastiu-ukrainy_UK.xlsx",
           "size": 16827
+        }
+      }
+    },
+    {
+      "id": "uk-akronimy-ukrainskoi-movy",
+      "name": "Акроніми та абревіатури української мови",
+      "category": "language",
+      "record_count": 1559,
+      "columns": [
+        "acronym",
+        "expansion"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Список_акронімів_української_мови_(А)",
+      "updated": "2026-12",
+      "size": 202230,
+      "files": {
+        "csv": {
+          "name": "uk-akronimy-ukrainskoi-movy_UK.csv",
+          "size": 121974
+        },
+        "xlsx": {
+          "name": "uk-akronimy-ukrainskoi-movy_UK.xlsx",
+          "size": 56633
         }
       }
     },
