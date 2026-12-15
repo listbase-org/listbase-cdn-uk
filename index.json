@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-14T02:52:06.941Z",
-  "total_datasets": 566,
-  "total_records": 484439,
+  "generated": "2026-12-15T02:19:33.969Z",
+  "total_datasets": 567,
+  "total_records": 484700,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -5558,6 +5558,30 @@
         "xlsx": {
           "name": "uk-vytraty-na-okhoronu-zdorovia-likari-ta-likarniani-lizhka-za-rokamy_UK.xlsx",
           "size": 8073
+        }
+      }
+    },
+    {
+      "id": "uk-bytvy-na-terytorii-ukrainy",
+      "name": "Битви та військові операції на території сучасної України",
+      "category": "history",
+      "record_count": 261,
+      "columns": [
+        "year",
+        "name",
+        "wikidata"
+      ],
+      "source": "https://query.wikidata.org/ (P31=Q178561, P17=Q212)",
+      "updated": "2026-12",
+      "size": 32981,
+      "files": {
+        "csv": {
+          "name": "uk-bytvy-na-terytorii-ukrainy_UK.csv",
+          "size": 15404
+        },
+        "xlsx": {
+          "name": "uk-bytvy-na-terytorii-ukrainy_UK.xlsx",
+          "size": 15616
         }
       }
     },
