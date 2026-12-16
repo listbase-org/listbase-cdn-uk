@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-15T02:19:33.969Z",
-  "total_datasets": 567,
-  "total_records": 484700,
+  "generated": "2026-12-16T02:26:43.046Z",
+  "total_datasets": 568,
+  "total_records": 484736,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "reference",
@@ -6681,6 +6681,34 @@
         "xlsx": {
           "name": "uk-holovy-verkhovnoi-rady_UK.xlsx",
           "size": 7949
+        }
+      }
+    },
+    {
+      "id": "uk-indeksy-demokratii-v-dem-za-rokamy",
+      "name": "Індекси демократії V-Dem для України за роками (1990–2025)",
+      "category": "politics",
+      "record_count": 36,
+      "columns": [
+        "year",
+        "electoral_democracy",
+        "liberal_democracy",
+        "participatory_democracy",
+        "freedom_of_expression",
+        "rule_of_law",
+        "political_corruption"
+      ],
+      "source": "https://ourworldindata.org/grapher/electoral-democracy-index",
+      "updated": "2026-12",
+      "size": 11523,
+      "files": {
+        "csv": {
+          "name": "uk-indeksy-demokratii-v-dem-za-rokamy_UK.csv",
+          "size": 2092
+        },
+        "xlsx": {
+          "name": "uk-indeksy-demokratii-v-dem-za-rokamy_UK.xlsx",
+          "size": 8207
         }
       }
     },
