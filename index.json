@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-16T02:26:43.046Z",
-  "total_datasets": 568,
-  "total_records": 484736,
+  "generated": "2026-12-17T02:18:32.218Z",
+  "total_datasets": 569,
+  "total_records": 484769,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "finance",
@@ -2805,6 +2805,39 @@
         "xlsx": {
           "name": "uk-tvaryny-chervonoi-knyhy-ukrainy_UK.xlsx",
           "size": 25589
+        }
+      }
+    },
+    {
+      "id": "uk-vyrobnytstvo-elektroenerhii-za-dzherelamy-za-rokamy",
+      "name": "Виробництво електроенергії в Україні за джерелами за роками (1990–2022)",
+      "category": "environment",
+      "record_count": 33,
+      "columns": [
+        "year",
+        "total_generation_twh",
+        "coal_twh",
+        "gas_twh",
+        "oil_twh",
+        "nuclear_twh",
+        "hydro_twh",
+        "wind_twh",
+        "solar_twh",
+        "biofuel_twh",
+        "renewables_share_pct",
+        "per_capita_kwh"
+      ],
+      "source": "https://github.com/owid/energy-data",
+      "updated": "2026-12",
+      "size": 14535,
+      "files": {
+        "csv": {
+          "name": "uk-vyrobnytstvo-elektroenerhii-za-dzherelamy-za-rokamy_UK.csv",
+          "size": 3060
+        },
+        "xlsx": {
+          "name": "uk-vyrobnytstvo-elektroenerhii-za-dzherelamy-za-rokamy_UK.xlsx",
+          "size": 9206
         }
       }
     },
