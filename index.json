@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-17T02:20:31.560Z",
-  "total_datasets": 570,
-  "total_records": 484803,
+  "generated": "2026-12-18T02:17:50.747Z",
+  "total_datasets": 571,
+  "total_records": 484822,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "transport",
@@ -14500,6 +14500,32 @@
         "xlsx": {
           "name": "uk-natsionalni-pryrodni-parky_UK.xlsx",
           "size": 12735
+        }
+      }
+    },
+    {
+      "id": "uk-pryrodni-zapovidnyky",
+      "name": "Природні заповідники України",
+      "category": "tourism",
+      "record_count": 19,
+      "columns": [
+        "number",
+        "name",
+        "location",
+        "area_ha",
+        "established"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 6686,
+      "files": {
+        "csv": {
+          "name": "uk-pryrodni-zapovidnyky_UK.csv",
+          "size": 3180
+        },
+        "xlsx": {
+          "name": "uk-pryrodni-zapovidnyky_UK.xlsx",
+          "size": 8018
         }
       }
     },
