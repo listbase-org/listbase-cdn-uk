@@ -1,0 +1,70 @@
+{
+  "id": "uk-upovnovazheni-z-prav-liudyny",
+  "name": "Уповноважені Верховної Ради України з прав людини",
+  "title": "Уповноважені Верховної Ради України з прав людини",
+  "description": "Список Уповноважених Верховної Ради України з прав людини (омбудсменів) за весь період незалежності України.",
+  "category": "law",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 4,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "term",
+      "label": "Term",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": 1,
+      "name": "Карпачова Ніна Іванівна",
+      "term": "14 квітня 1998 — 14 квітня 2003",
+      "notes": "перший, повний строк"
+    },
+    {
+      "number": 2,
+      "name": "Лутковська Валерія Володимирівна",
+      "term": "27 квітня 2012 — 15 березня 2018",
+      "notes": ""
+    },
+    {
+      "number": 3,
+      "name": "Денісова Людмила Леонтіївна",
+      "term": "15 березня 2018 — 31 травня 2022",
+      "notes": ""
+    },
+    {
+      "number": 4,
+      "name": "Лубінець Дмитро Валерійович",
+      "term": "з 01 липня 2022 — дотепер",
+      "notes": ""
+    }
+  ],
+  "meta": {
+    "title": "Уповноважені Верховної Ради України з прав людини - Free Download",
+    "description": "Список Уповноважених Верховної Ради України з прав людини (омбудсменів) за весь період незалежності України. Contains 4 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Уповноважені Верховної Ради України з прав людини | ListBase",
+    "seo_description": "Download Уповноважені Верховної Ради України з прав людини — 4 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 4 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
