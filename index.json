@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-18T02:17:50.747Z",
-  "total_datasets": 571,
-  "total_records": 484822,
+  "generated": "2026-12-18T02:17:59.032Z",
+  "total_datasets": 572,
+  "total_records": 484882,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -791,6 +791,32 @@
         "xlsx": {
           "name": "uk-200-naibilshykh-kompanii-2012_UK.xlsx",
           "size": 20289
+        }
+      }
+    },
+    {
+      "id": "uk-banky-ukrainy-nbu",
+      "name": "Діючі банки України (довідник НБУ)",
+      "category": "economy",
+      "record_count": 60,
+      "columns": [
+        "number",
+        "bank_name",
+        "nbu_registry_name",
+        "website",
+        "headquarters"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 19915,
+      "files": {
+        "csv": {
+          "name": "uk-banky-ukrainy-nbu_UK.csv",
+          "size": 11188
+        },
+        "xlsx": {
+          "name": "uk-banky-ukrainy-nbu_UK.xlsx",
+          "size": 10775
         }
       }
     },

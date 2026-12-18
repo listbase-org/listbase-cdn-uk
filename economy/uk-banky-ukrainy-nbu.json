@@ -1,0 +1,471 @@
+{
+  "id": "uk-banky-ukrainy-nbu",
+  "name": "Діючі банки України (довідник НБУ)",
+  "title": "Діючі банки України (довідник НБУ)",
+  "description": "Перелік діючих банків України з офіційною назвою згідно з довідником НБУ, вебсайтом та адресою головного офісу.",
+  "category": "economy",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 60,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "bank_name",
+      "label": "Bank Name",
+      "type": "string"
+    },
+    {
+      "key": "nbu_registry_name",
+      "label": "Nbu Registry Name",
+      "type": "string"
+    },
+    {
+      "key": "website",
+      "label": "Website",
+      "type": "string"
+    },
+    {
+      "key": "headquarters",
+      "label": "Headquarters",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": 1,
+      "bank_name": "А-Банк",
+      "nbu_registry_name": "Акціонерне товариство «Акцент-Банк»",
+      "website": "a-bank.com.ua",
+      "headquarters": "Дніпро, вул. Батумська, 11"
+    },
+    {
+      "number": 2,
+      "bank_name": "Агропросперіс Банк",
+      "nbu_registry_name": "Акціонерне товариство «Агропросперіс банк»",
+      "website": "ap-bank.com",
+      "headquarters": "Київ, вул. Дегтярівська, 27Т (літ. А)"
+    },
+    {
+      "number": 3,
+      "bank_name": "Акордбанк",
+      "nbu_registry_name": "Публічне акціонерне товариство \"Комерційний банк «Акордбанк»",
+      "website": "accordbank.com.ua",
+      "headquarters": "Київ, вул. Стеценка, 6"
+    },
+    {
+      "number": 4,
+      "bank_name": "Альтбанк",
+      "nbu_registry_name": "Акціонерне товариство «Альтбанк»",
+      "website": "altbank.ua",
+      "headquarters": "Київ, вул. Вузівська, 5"
+    },
+    {
+      "number": 5,
+      "bank_name": "Альянс",
+      "nbu_registry_name": "Акціонерне товариство «Банк Альянс»",
+      "website": "bankalliance.ua",
+      "headquarters": "Київ, вул. Січових Стрільців, 50"
+    },
+    {
+      "number": 6,
+      "bank_name": "Асвіо Банк",
+      "nbu_registry_name": "Акціонерне товариство «Асвіо Банк»",
+      "website": "asviobank.ua",
+      "headquarters": "Чернігів, вул. Преображенська, 2"
+    },
+    {
+      "number": 7,
+      "bank_name": "Банк Авангард",
+      "nbu_registry_name": "Акціонерне товариство «Банк Авангард»",
+      "website": "avgd.ua",
+      "headquarters": "Київ, вул. Шолуденка, 3"
+    },
+    {
+      "number": 8,
+      "bank_name": "Банк Восток",
+      "nbu_registry_name": "Публічне акціонерне товариство «Банк Восток»",
+      "website": "bankvostok.com.ua",
+      "headquarters": "Дніпро, вул. Курсантська, 24"
+    },
+    {
+      "number": 9,
+      "bank_name": "Банк Грант",
+      "nbu_registry_name": "Акціонерне товариство \"Східно-український банк «Грант»",
+      "website": "grant.ua",
+      "headquarters": "Харків, вул. Данилевського, 19"
+    },
+    {
+      "number": 10,
+      "bank_name": "Банк Інвестицій та Заощаджень",
+      "nbu_registry_name": "Публічне акціонерне товариство «Банк інвестицій та заощаджень»",
+      "website": "bisbank.com.ua",
+      "headquarters": "Київ, вул. Мельникова, 83Д"
+    },
+    {
+      "number": 11,
+      "bank_name": "Банк Траст-Капітал",
+      "nbu_registry_name": "Акціонерне товариство «Банк Траст-Капітал»",
+      "website": "tc-bank.com",
+      "headquarters": "Київ, вул. Підвисоцького, 7"
+    },
+    {
+      "number": 12,
+      "bank_name": "Банк 3/4",
+      "nbu_registry_name": "Акціонерне товариство «Банк 3/4»",
+      "website": "bank34.ua",
+      "headquarters": "Київ, вул. Кирилівська, 25"
+    },
+    {
+      "number": 13,
+      "bank_name": "Банк Український Капітал",
+      "nbu_registry_name": "Публічне акціонерне товариство \"Банк «Український капітал»",
+      "website": "ukrcapital.com.ua",
+      "headquarters": "Київ, пр. Перемоги, 67"
+    },
+    {
+      "number": 14,
+      "bank_name": "Банк Фамільний",
+      "nbu_registry_name": "Приватне акціонерне товариство «Банк Фамільний»",
+      "website": "fbank.com.ua",
+      "headquarters": "Київ, Голосіївський пр-т, 26А"
+    },
+    {
+      "number": 15,
+      "bank_name": "БТА Банк",
+      "nbu_registry_name": "Акціонерне товариство «БТА Банк»",
+      "website": "btabank.ua",
+      "headquarters": "Київ, вул. Д. Щербаківського, 35"
+    },
+    {
+      "number": 16,
+      "bank_name": "Глобус",
+      "nbu_registry_name": "Публічне акціонерне товариство \"Комерційний Банк «Глобус»",
+      "website": "globusbank.com.ua",
+      "headquarters": "Київ, пров. Куренівський, 19/5"
+    },
+    {
+      "number": 17,
+      "bank_name": "Deutsche Bank",
+      "nbu_registry_name": "Акціонерне товариство «Дойче Банк ДБУ»",
+      "website": "db.com",
+      "headquarters": "Київ, вул. Лаврська, 20"
+    },
+    {
+      "number": 18,
+      "bank_name": "Європромбанк",
+      "nbu_registry_name": "Акціонерне товариство «Європейський промисловий банк»",
+      "website": "europrombank.kiev.ua",
+      "headquarters": "Київ, бул. Тараса Шевченка, 11"
+    },
+    {
+      "number": 19,
+      "bank_name": "Ідея Банк",
+      "nbu_registry_name": "Акціонерне товариство «Ідея Банк»",
+      "website": "ideabank.ua",
+      "headquarters": "Львів, вул. Валова, 11"
+    },
+    {
+      "number": 20,
+      "bank_name": "ING",
+      "nbu_registry_name": "Акціонерне товариство «ІНГ Банк Україна»",
+      "website": "ingbankukraine.com",
+      "headquarters": "Київ, вул. Спаська, 30А"
+    },
+    {
+      "number": 21,
+      "bank_name": "Індустріалбанк",
+      "nbu_registry_name": "Публічне акціонерне товариство \"Акціонерний комерційний банк «Індустріалбанк»",
+      "website": "industrialbank.ua",
+      "headquarters": "Київ, вул. Генерала Алмазова, 18/7"
+    },
+    {
+      "number": 22,
+      "bank_name": "Кліринговий Дім",
+      "nbu_registry_name": "Публічне акціонерне товариство \"Банк «Кліринговий дім»",
+      "website": "clhs.kiev.ua",
+      "headquarters": "Київ, вул. Борисоглібська 5А"
+    },
+    {
+      "number": 23,
+      "bank_name": "Кредит Дніпро",
+      "nbu_registry_name": "Акціонерне товариство «Банк Кредит Дніпро»",
+      "website": "creditdnepr.com.ua",
+      "headquarters": "Київ, вул. Жилянська, 32"
+    },
+    {
+      "number": 24,
+      "bank_name": "Комінбанк",
+      "nbu_registry_name": "Акціонерне товариство «Комерційний Індустріальний Банк»",
+      "website": "cib.com.ua",
+      "headquarters": "Київ, вул. Бульварно-Кудрявська, 6"
+    },
+    {
+      "number": 25,
+      "bank_name": "Кредит Європа Банк",
+      "nbu_registry_name": "Акціонерне товариство «Кредит Європа Банк»",
+      "website": "crediteurope.com.ua",
+      "headquarters": "Київ, вул. Мечнікова, 2"
+    },
+    {
+      "number": 26,
+      "bank_name": "Кредитвест",
+      "nbu_registry_name": "Акціонерне товариство «Вест Файненс Енд Кредит Банк»",
+      "website": "creditwest.ua",
+      "headquarters": "Київ, вул. Леонтовича, 4А-А1"
+    },
+    {
+      "number": 27,
+      "bank_name": "Креді Агріколь Банк",
+      "nbu_registry_name": "Публічне акціонерне товариство «Креді Агріколь Банк»",
+      "website": "credit-agricole.ua",
+      "headquarters": "Київ, вул. Пушкінська, 42/4"
+    },
+    {
+      "number": 28,
+      "bank_name": "Кредобанк",
+      "nbu_registry_name": "Публічне акціонерне товариство «Кредобанк»",
+      "website": "kredobank.com.ua",
+      "headquarters": "Львів, вул. Сахарова, 78"
+    },
+    {
+      "number": 29,
+      "bank_name": "Кристалбанк",
+      "nbu_registry_name": "Акціонерне товариство «Кристалбанк»",
+      "website": "crystalbank.com.ua",
+      "headquarters": "Київ, вул. Кудрявський узвіз, 2"
+    },
+    {
+      "number": 30,
+      "bank_name": "Львів",
+      "nbu_registry_name": "Публічне акціонерне товариство \"Акціонерно-комерційний банк «Львів»",
+      "website": "banklviv.com",
+      "headquarters": "Львів, вул. Сербська, 1"
+    },
+    {
+      "number": 31,
+      "bank_name": "МетаБанк",
+      "nbu_registry_name": "Акціонерне товариство «МетаБанк»",
+      "website": "mbank.com.ua",
+      "headquarters": "Запоріжжя, пр-т Металургів, 30"
+    },
+    {
+      "number": 32,
+      "bank_name": "Міжнародний інвестиційний банк",
+      "nbu_registry_name": "Акціонерне товариство «Міжнародний Інвестиційний Банк»",
+      "website": "ii-bank.com.ua",
+      "headquarters": "Київ, вул. Лаврська, 16"
+    },
+    {
+      "number": 33,
+      "bank_name": "Мотор Банк",
+      "nbu_registry_name": "Акціонерне товариство «Мотор-банк»",
+      "website": "motor-bank.ua",
+      "headquarters": "Запоріжжя, пр-т Моторобудівників, 54Б"
+    },
+    {
+      "number": 34,
+      "bank_name": "МТБ Банк",
+      "nbu_registry_name": "Публічне акціонерне товариство «МТБ БАНК»",
+      "website": "mtb.ua",
+      "headquarters": "Одеса, Польський узвіз, 11"
+    },
+    {
+      "number": 35,
+      "bank_name": "Оксі Банк",
+      "nbu_registry_name": "Публічне акціонерне товариство «Оксі Банк»",
+      "website": "okcibank.com.ua",
+      "headquarters": "Львів, вул. Газова, 17"
+    },
+    {
+      "number": 36,
+      "bank_name": "ОТП Банк",
+      "nbu_registry_name": "Акціонерне товариство «ОТП Банк»",
+      "website": "otpbank.com.ua",
+      "headquarters": "Київ, вул. Жилянська, 43"
+    },
+    {
+      "number": 37,
+      "bank_name": "Ощадбанк",
+      "nbu_registry_name": "Публічне акціонерне товариство «Державний ощадний банк України»",
+      "website": "oschadbank.ua",
+      "headquarters": "Київ, вул. Госпітальна, 12Г"
+    },
+    {
+      "number": 38,
+      "bank_name": "Перший Інвестиційний Банк",
+      "nbu_registry_name": "Акціонерне товариство «Перший Інвестиційний Банк»",
+      "website": "pinbank.ua",
+      "headquarters": "Київ, пл. Перемоги, 1"
+    },
+    {
+      "number": 39,
+      "bank_name": "Південний",
+      "nbu_registry_name": "Публічне акціонерне товариство \"Акціонерний банк «Південний»",
+      "website": "bank.com.ua",
+      "headquarters": "Одеса, вул. Краснова, 6/1"
+    },
+    {
+      "number": 40,
+      "bank_name": "Піреус Банк",
+      "nbu_registry_name": "Акціонерне товариство «Піреус Банк МКБ»",
+      "website": "piraeusbank.ua",
+      "headquarters": "Київ, вул. Іллінська, 8"
+    },
+    {
+      "number": 41,
+      "bank_name": "Полікомбанк",
+      "nbu_registry_name": "Акціонерне товариство «Полікомбанк»",
+      "website": "poli.com.ua",
+      "headquarters": "Чернігів, вул. О. Молодчого, 46"
+    },
+    {
+      "number": 42,
+      "bank_name": "Полтава-банк",
+      "nbu_registry_name": "Акціонерне товариство «Полтава-банк»",
+      "website": "poltavabank.com",
+      "headquarters": "Полтава, вул. Пилипа Орлика, 40А"
+    },
+    {
+      "number": 43,
+      "bank_name": "Правекс Банк",
+      "nbu_registry_name": "Акціонерне товариство «Правекс Банк»",
+      "website": "pravex.com.ua",
+      "headquarters": "Київ, Кловський узвіз, 9/2"
+    },
+    {
+      "number": 44,
+      "bank_name": "ПриватБанк",
+      "nbu_registry_name": "Акціонерне товариство \"Комерційний банк «Приватбанк»",
+      "website": "privatbank.ua",
+      "headquarters": "Дніпро, вул. Набережна Перемоги, 50"
+    },
+    {
+      "number": 45,
+      "bank_name": "ПроКредит",
+      "nbu_registry_name": "Акціонерне товариство «Прокредит Банк»",
+      "website": "procreditbank.com.ua",
+      "headquarters": "Київ, пр-т Перемоги, 107А"
+    },
+    {
+      "number": 46,
+      "bank_name": "ПУМБ",
+      "nbu_registry_name": "Акціонерне товариство «Перший Український Міжнародний Банк»",
+      "website": "pumb.ua",
+      "headquarters": "Київ, вул. Андріївська, 4"
+    },
+    {
+      "number": 47,
+      "bank_name": "Радабанк",
+      "nbu_registry_name": "Акціонерне товариство \"Акціонерний банк «Радабанк»",
+      "website": "radabank.com.ua",
+      "headquarters": "Дніпро, вул. Володимира Мономаха, 5"
+    },
+    {
+      "number": 48,
+      "bank_name": "Райффайзен Банк",
+      "nbu_registry_name": "Акціонерне товариство «Райффайзен Банк»",
+      "website": "aval.ua",
+      "headquarters": "Київ, вул. Лєскова, 9"
+    },
+    {
+      "number": 49,
+      "bank_name": "RWS bank",
+      "nbu_registry_name": "Акціонерне товариство «РВС банк»",
+      "website": "rwsbank.com.ua",
+      "headquarters": "Київ, вул. Введенська, 29/58"
+    },
+    {
+      "number": 50,
+      "bank_name": "SEB",
+      "nbu_registry_name": "Акціонерне товариство «СЕБ Корпоративний Банк»",
+      "website": "sebgroup.com",
+      "headquarters": "Київ, вул. Михайлівська, 7"
+    },
+    {
+      "number": 51,
+      "bank_name": "Сенс Банк (Sense Bank)",
+      "nbu_registry_name": "Акціонерне товариство «Сенс Банк»",
+      "website": "https://sensebank.com.ua/",
+      "headquarters": "Київ, вул. Велика Васильківська, 100"
+    },
+    {
+      "number": 52,
+      "bank_name": "Сітібанк",
+      "nbu_registry_name": "Акціонерне товариство «Сітібанк»",
+      "website": "citigroup.com",
+      "headquarters": "Київ, вул. Ділова, 16Г"
+    },
+    {
+      "number": 53,
+      "bank_name": "Sky Bank",
+      "nbu_registry_name": "Акціонерне товариство «Скай банк»",
+      "website": "sky.bank",
+      "headquarters": "Київ вул. Гончара Олеся, 76/2"
+    },
+    {
+      "number": 54,
+      "bank_name": "Таскомбанк",
+      "nbu_registry_name": "Акціонерне товариство «Таскомбанк»",
+      "website": "tascombank.com.ua",
+      "headquarters": "Київ, вул. Симона Петлюри, 30"
+    },
+    {
+      "number": 55,
+      "bank_name": "Український банк реконструкції та розвитку",
+      "nbu_registry_name": "Акціонерне товариство «Український банк реконструкції та розвитку»",
+      "website": "ubrr.com.ua",
+      "headquarters": "Київ, вул. Олексія Терьохіна, 4"
+    },
+    {
+      "number": 56,
+      "bank_name": "Укргазбанк",
+      "nbu_registry_name": "Публічне акціонерне товариство \"Акціонерний банк «Укргазбанк»",
+      "website": "ukrgasbank.com",
+      "headquarters": "Київ, вул. Єреванська, 1"
+    },
+    {
+      "number": 57,
+      "bank_name": "Укрексімбанк",
+      "nbu_registry_name": "Публічне акціонерне товариство «Державний експортно-імпортний банк України»",
+      "website": "eximb.com",
+      "headquarters": "Київ, вул. Антоновича, 127"
+    },
+    {
+      "number": 58,
+      "bank_name": "Укрсиббанк",
+      "nbu_registry_name": "Акціонерне товариство «Укрсиббанк»",
+      "website": "ukrsibbank.com",
+      "headquarters": "Київ, вул. Андріївська, 2/12"
+    },
+    {
+      "number": 59,
+      "bank_name": "Універсал Банк",
+      "nbu_registry_name": "Публічне акціонерне товариство «Універсал Банк»",
+      "website": "universalbank.com.ua",
+      "headquarters": "Київ, вул. Автозаводська, 54/19"
+    },
+    {
+      "number": 60,
+      "bank_name": "Юнекс Банк",
+      "nbu_registry_name": "Акціонерне товариство «Юнекс Банк»",
+      "website": "unexbank.ua",
+      "headquarters": "Київ, вул. Почайнинська, 38"
+    }
+  ],
+  "meta": {
+    "title": "Діючі банки України (довідник НБУ) - Free Download",
+    "description": "Перелік діючих банків України з офіційною назвою згідно з довідником НБУ, вебсайтом та адресою головного офісу. Contains 60 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Діючі банки України (довідник НБУ) | ListBase",
+    "seo_description": "Download Діючі банки України (довідник НБУ) — 60 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 60 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
