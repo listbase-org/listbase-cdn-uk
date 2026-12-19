@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-18T02:18:07.462Z",
-  "total_datasets": 573,
-  "total_records": 484886,
+  "generated": "2026-12-19T02:14:57.814Z",
+  "total_datasets": 574,
+  "total_records": 485020,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "environment",
@@ -2379,6 +2379,31 @@
         "xlsx": {
           "name": "uk-kinoteatry_UK.xlsx",
           "size": 18150
+        }
+      }
+    },
+    {
+      "id": "uk-literaturni-premii-ukrainy",
+      "name": "Список літературних премій України",
+      "category": "entertainment",
+      "record_count": 134,
+      "columns": [
+        "name",
+        "years",
+        "awarded_for",
+        "level"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Список_літературних_премій_України",
+      "updated": "2026-12",
+      "size": 54337,
+      "files": {
+        "csv": {
+          "name": "uk-literaturni-premii-ukrainy_UK.csv",
+          "size": 41381
+        },
+        "xlsx": {
+          "name": "uk-literaturni-premii-ukrainy_UK.xlsx",
+          "size": 18447
         }
       }
     },
