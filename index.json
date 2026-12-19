@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-19T02:15:09.414Z",
-  "total_datasets": 575,
-  "total_records": 485031,
+  "generated": "2026-12-19T02:15:20.240Z",
+  "total_datasets": 576,
+  "total_records": 485062,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -6459,6 +6459,30 @@
         "xlsx": {
           "name": "uk-ministry-yustytsii_UK.xlsx",
           "size": 9136
+        }
+      }
+    },
+    {
+      "id": "uk-pidrozdily-patrulnoi-politsii",
+      "name": "Підрозділи патрульної поліції України",
+      "category": "law",
+      "record_count": 31,
+      "columns": [
+        "city_or_region",
+        "unit",
+        "established"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Патрульна_поліція_України",
+      "updated": "2026-12",
+      "size": 8538,
+      "files": {
+        "csv": {
+          "name": "uk-pidrozdily-patrulnoi-politsii_UK.csv",
+          "size": 4419
+        },
+        "xlsx": {
+          "name": "uk-pidrozdily-patrulnoi-politsii_UK.xlsx",
+          "size": 8078
         }
       }
     },
