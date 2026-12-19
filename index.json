@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-19T02:14:57.814Z",
-  "total_datasets": 574,
-  "total_records": 485020,
+  "generated": "2026-12-19T02:15:09.414Z",
+  "total_datasets": 575,
+  "total_records": 485031,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -6038,6 +6038,34 @@
         "xlsx": {
           "name": "uk-krymskotatarska-abetka-vidpovidnist-alfavitiv_UK.xlsx",
           "size": 8558
+        }
+      }
+    },
+    {
+      "id": "uk-movy-menshyn-u-zakladakh-osvity",
+      "name": "Мови національних меншин у закладах освіти України",
+      "category": "language",
+      "record_count": 11,
+      "columns": [
+        "language",
+        "schools_teaching_in_language",
+        "students_taught_in_language",
+        "students_studying_as_subject",
+        "students_optional_or_clubs",
+        "share_of_all_students",
+        "share_of_ethnic_group_census_2001"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Мови_в_Україні",
+      "updated": "2026-12",
+      "size": 6336,
+      "files": {
+        "csv": {
+          "name": "uk-movy-menshyn-u-zakladakh-osvity_UK.csv",
+          "size": 917
+        },
+        "xlsx": {
+          "name": "uk-movy-menshyn-u-zakladakh-osvity_UK.xlsx",
+          "size": 7593
         }
       }
     },

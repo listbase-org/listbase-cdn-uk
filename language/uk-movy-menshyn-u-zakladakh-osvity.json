@@ -1,0 +1,160 @@
+{
+  "id": "uk-movy-menshyn-u-zakladakh-osvity",
+  "name": "Мови національних меншин у закладах освіти України",
+  "title": "Мови національних меншин у закладах освіти України",
+  "description": "Мови національних меншин України в системі освіти: кількість закладів і учнів з навчанням цією мовою, учнів, які вивчають мову як предмет або факультативно, та частки.",
+  "category": "language",
+  "source": "https://uk.wikipedia.org/wiki/Мови_в_Україні",
+  "source_url": "https://uk.wikipedia.org/wiki/Мови_в_Україні",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "language",
+      "label": "Language",
+      "type": "string"
+    },
+    {
+      "key": "schools_teaching_in_language",
+      "label": "Schools Teaching In Language",
+      "type": "number"
+    },
+    {
+      "key": "students_taught_in_language",
+      "label": "Students Taught In Language",
+      "type": "number"
+    },
+    {
+      "key": "students_studying_as_subject",
+      "label": "Students Studying As Subject",
+      "type": "number"
+    },
+    {
+      "key": "students_optional_or_clubs",
+      "label": "Students Optional Or Clubs",
+      "type": "number"
+    },
+    {
+      "key": "share_of_all_students",
+      "label": "Share Of All Students",
+      "type": "string"
+    },
+    {
+      "key": "share_of_ethnic_group_census_2001",
+      "label": "Share Of Ethnic Group Census 2001",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "language": "Болгарська",
+      "schools_teaching_in_language": "",
+      "students_taught_in_language": "80",
+      "students_studying_as_subject": "9592",
+      "students_optional_or_clubs": "1275",
+      "share_of_all_students": "0,25 %",
+      "share_of_ethnic_group_census_2001": "0,42 %"
+    },
+    {
+      "language": "Гагаузька",
+      "schools_teaching_in_language": "",
+      "students_taught_in_language": "",
+      "students_studying_as_subject": "1400",
+      "students_optional_or_clubs": "",
+      "share_of_all_students": "0,03 %",
+      "share_of_ethnic_group_census_2001": "0,07 %"
+    },
+    {
+      "language": "Гебрейська та їдиш",
+      "schools_teaching_in_language": "",
+      "students_taught_in_language": "",
+      "students_studying_as_subject": "1292",
+      "students_optional_or_clubs": "114",
+      "share_of_all_students": "0,03 %",
+      "share_of_ethnic_group_census_2001": "0,21 %"
+    },
+    {
+      "language": "Кримськотатарська",
+      "schools_teaching_in_language": "15",
+      "students_taught_in_language": "484",
+      "students_studying_as_subject": "17725",
+      "students_optional_or_clubs": "5153",
+      "share_of_all_students": "0,53 %",
+      "share_of_ethnic_group_census_2001": "0,51 %"
+    },
+    {
+      "language": "Молдовська",
+      "schools_teaching_in_language": "6",
+      "students_taught_in_language": "4756",
+      "students_studying_as_subject": "1590",
+      "students_optional_or_clubs": "434",
+      "share_of_all_students": "0,15 %",
+      "share_of_ethnic_group_census_2001": "0,53 %"
+    },
+    {
+      "language": "Російська",
+      "schools_teaching_in_language": "1199",
+      "students_taught_in_language": "779423",
+      "students_studying_as_subject": "1292518",
+      "students_optional_or_clubs": "165544",
+      "share_of_all_students": "50,41 %",
+      "share_of_ethnic_group_census_2001": "17,20 %"
+    },
+    {
+      "language": "Новогрецька",
+      "schools_teaching_in_language": "",
+      "students_taught_in_language": "",
+      "students_studying_as_subject": "3073",
+      "students_optional_or_clubs": "248",
+      "share_of_all_students": "0,07 %",
+      "share_of_ethnic_group_census_2001": "0,19 %"
+    },
+    {
+      "language": "Польська",
+      "schools_teaching_in_language": "5",
+      "students_taught_in_language": "1389",
+      "students_studying_as_subject": "6889",
+      "students_optional_or_clubs": "4443",
+      "share_of_all_students": "0,29 %",
+      "share_of_ethnic_group_census_2001": "0,30 %"
+    },
+    {
+      "language": "Румунська",
+      "schools_teaching_in_language": "89",
+      "students_taught_in_language": "21671",
+      "students_studying_as_subject": "683",
+      "students_optional_or_clubs": "",
+      "share_of_all_students": "0,51 %",
+      "share_of_ethnic_group_census_2001": "0,31 %"
+    },
+    {
+      "language": "Словацька",
+      "schools_teaching_in_language": "",
+      "students_taught_in_language": "79",
+      "students_studying_as_subject": "224",
+      "students_optional_or_clubs": "202",
+      "share_of_all_students": "0,011 %",
+      "share_of_ethnic_group_census_2001": "0,013 %"
+    },
+    {
+      "language": "Угорська",
+      "schools_teaching_in_language": "66",
+      "students_taught_in_language": "16407",
+      "students_studying_as_subject": "1337",
+      "students_optional_or_clubs": "278",
+      "share_of_all_students": "0,41 %",
+      "share_of_ethnic_group_census_2001": "0,32 %"
+    }
+  ],
+  "meta": {
+    "title": "Мови національних меншин у закладах освіти України - Free Download",
+    "description": "Мови національних меншин України в системі освіти: кількість закладів і учнів з навчанням цією мовою, учнів, які вивчають мову як предмет або факультативно, та частки. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Мови національних меншин у закладах освіти України | ListBase",
+    "seo_description": "Download Мови національних меншин у закладах освіти України — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Мови_в_Україні"
+    ]
+  }
+}
