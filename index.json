@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-20T02:13:54.860Z",
-  "total_datasets": 578,
-  "total_records": 485120,
+  "generated": "2026-12-20T02:14:04.407Z",
+  "total_datasets": 579,
+  "total_records": 485221,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -13522,6 +13522,34 @@
         "xlsx": {
           "name": "uk-zainiatist-i-bezrobittia-pokaznyky-rynku-pratsi-za-rokamy_UK.xlsx",
           "size": 8755
+        }
+      }
+    },
+    {
+      "id": "uk-chempionaty-ukrainy-z-shakhiv-choloviky",
+      "name": "Чемпіонати України з шахів серед чоловіків: переможці",
+      "category": "sports",
+      "record_count": 101,
+      "columns": [
+        "number",
+        "dates",
+        "venue",
+        "system",
+        "winner",
+        "represented",
+        "score"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Чемпіонат_України_із_шахів",
+      "updated": "2026-12",
+      "size": 29159,
+      "files": {
+        "csv": {
+          "name": "uk-chempionaty-ukrainy-z-shakhiv-choloviky_UK.csv",
+          "size": 13530
+        },
+        "xlsx": {
+          "name": "uk-chempionaty-ukrainy-z-shakhiv-choloviky_UK.xlsx",
+          "size": 12479
         }
       }
     },
