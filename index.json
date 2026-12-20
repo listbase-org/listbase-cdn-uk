@@ -1,12 +1,12 @@
 {
   "lang": "uk",
-  "generated": "2026-12-19T02:15:20.240Z",
-  "total_datasets": 576,
-  "total_records": 485062,
+  "generated": "2026-12-20T02:13:45.031Z",
+  "total_datasets": 577,
+  "total_records": 485091,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -221,6 +221,29 @@
         "xlsx": {
           "name": "uk-pogolivia-svynei_UK.xlsx",
           "size": 7700
+        }
+      }
+    },
+    {
+      "id": "uk-porody-sviiskykh-tvaryn-vyvedeni-v-ukraini",
+      "name": "Породи свійських тварин, виведені в Україні",
+      "category": "agriculture",
+      "record_count": 29,
+      "columns": [
+        "breed",
+        "animal"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Категорія:Породи_великої_рогатої_худоби_виведені_в_Україні",
+      "updated": "2026-12",
+      "size": 5394,
+      "files": {
+        "csv": {
+          "name": "uk-porody-sviiskykh-tvaryn-vyvedeni-v-ukraini_UK.csv",
+          "size": 1958
+        },
+        "xlsx": {
+          "name": "uk-porody-sviiskykh-tvaryn-vyvedeni-v-ukraini_UK.xlsx",
+          "size": 7518
         }
       }
     },
