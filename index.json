@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-20T02:13:45.031Z",
-  "total_datasets": 577,
-  "total_records": 485091,
+  "generated": "2026-12-20T02:13:54.860Z",
+  "total_datasets": 578,
+  "total_records": 485120,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -3885,6 +3885,28 @@
         "xlsx": {
           "name": "uk-tradytsiinyi-ukrainskyi-khlib_UK.xlsx",
           "size": 8606
+        }
+      }
+    },
+    {
+      "id": "uk-ukrainski-napoi",
+      "name": "Українські напої",
+      "category": "food",
+      "record_count": 29,
+      "columns": [
+        "drink"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Категорія:Українські_напої",
+      "updated": "2026-12",
+      "size": 3104,
+      "files": {
+        "csv": {
+          "name": "uk-ukrainski-napoi_UK.csv",
+          "size": 776
+        },
+        "xlsx": {
+          "name": "uk-ukrainski-napoi_UK.xlsx",
+          "size": 7248
         }
       }
     },

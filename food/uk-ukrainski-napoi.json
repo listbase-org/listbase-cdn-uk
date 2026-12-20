@@ -1,0 +1,118 @@
+{
+  "id": "uk-ukrainski-napoi",
+  "name": "Українські напої",
+  "title": "Українські напої",
+  "description": "Перелік традиційних і сучасних напоїв української кухні: кваси, узвар, ряжанка, настоянки, мінеральні води тощо.",
+  "category": "food",
+  "source": "https://uk.wikipedia.org/wiki/Категорія:Українські_напої",
+  "source_url": "https://uk.wikipedia.org/wiki/Категорія:Українські_напої",
+  "updated": "2026-12",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "drink",
+      "label": "Drink",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "drink": "Бузиновий квас"
+    },
+    {
+      "drink": "Буряковий квас"
+    },
+    {
+      "drink": "Варенець"
+    },
+    {
+      "drink": "Вишнівка (напій)"
+    },
+    {
+      "drink": "Водний кефір"
+    },
+    {
+      "drink": "Гуслянка"
+    },
+    {
+      "drink": "Живчик (напій)"
+    },
+    {
+      "drink": "Збитень"
+    },
+    {
+      "drink": "Квас"
+    },
+    {
+      "drink": "Кефір"
+    },
+    {
+      "drink": "Кисляк (молоко)"
+    },
+    {
+      "drink": "Компот"
+    },
+    {
+      "drink": "Молозиво"
+    },
+    {
+      "drink": "Нафтуся"
+    },
+    {
+      "drink": "Остреч (мінеральна вода)"
+    },
+    {
+      "drink": "Пряжене молоко"
+    },
+    {
+      "drink": "Ряжанка"
+    },
+    {
+      "drink": "Сита (напій)"
+    },
+    {
+      "drink": "Сколотини"
+    },
+    {
+      "drink": "Сойминська (мінеральна вода)"
+    },
+    {
+      "drink": "Солуки (мінеральна вода)"
+    },
+    {
+      "drink": "Токарівська (мінеральна вода)"
+    },
+    {
+      "drink": "Трускавецька"
+    },
+    {
+      "drink": "Узвар"
+    },
+    {
+      "drink": "Царичанська вода"
+    },
+    {
+      "drink": "Ціберей"
+    },
+    {
+      "drink": "Шаянська (мінеральна вода)"
+    },
+    {
+      "drink": "Юзя"
+    },
+    {
+      "drink": "Rutabalm"
+    }
+  ],
+  "meta": {
+    "title": "Українські напої - Free Download",
+    "description": "Перелік традиційних і сучасних напоїв української кухні: кваси, узвар, ряжанка, настоянки, мінеральні води тощо. Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Українські напої | ListBase",
+    "seo_description": "Download Українські напої — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 1 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Категорія:Українські_напої"
+    ]
+  }
+}
