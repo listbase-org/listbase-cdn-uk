@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-21T02:20:58.535Z",
-  "total_datasets": 581,
-  "total_records": 485365,
+  "generated": "2026-12-21T02:21:07.685Z",
+  "total_datasets": 582,
+  "total_records": 485450,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -6652,6 +6652,29 @@
         "xlsx": {
           "name": "uk-koliadky-i-shchedrivky_UK.xlsx",
           "size": 22684
+        }
+      }
+    },
+    {
+      "id": "uk-muzychni-festyvali",
+      "name": "Музичні фестивалі в Україні за жанрами",
+      "category": "music",
+      "record_count": 85,
+      "columns": [
+        "name",
+        "genre"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Список_музичних_фестивалів_в_Україні",
+      "updated": "2026-12",
+      "size": 11603,
+      "files": {
+        "csv": {
+          "name": "uk-muzychni-festyvali_UK.csv",
+          "size": 6041
+        },
+        "xlsx": {
+          "name": "uk-muzychni-festyvali_UK.xlsx",
+          "size": 9410
         }
       }
     },
