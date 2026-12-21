@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-21T02:20:49.784Z",
-  "total_datasets": 580,
-  "total_records": 485245,
+  "generated": "2026-12-21T02:20:58.535Z",
+  "total_datasets": 581,
+  "total_records": 485365,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -13072,6 +13072,31 @@
         "xlsx": {
           "name": "uk-kosmonavty-poviazani-z-ukrainoiu_UK.xlsx",
           "size": 11127
+        }
+      }
+    },
+    {
+      "id": "uk-naukovi-obiekty-natsionalne-nadbannia",
+      "name": "Наукові об'єкти, що становлять національне надбання України",
+      "category": "science",
+      "record_count": 120,
+      "columns": [
+        "object",
+        "location",
+        "subordination",
+        "year_included"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Перелік_наукових_об'єктів,_що_становлять_національне_надбання",
+      "updated": "2026-12",
+      "size": 47769,
+      "files": {
+        "csv": {
+          "name": "uk-naukovi-obiekty-natsionalne-nadbannia_UK.csv",
+          "size": 33969
+        },
+        "xlsx": {
+          "name": "uk-naukovi-obiekty-natsionalne-nadbannia_UK.xlsx",
+          "size": 15867
         }
       }
     },
