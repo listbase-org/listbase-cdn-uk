@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-20T02:14:04.407Z",
-  "total_datasets": 579,
-  "total_records": 485221,
+  "generated": "2026-12-21T02:20:49.784Z",
+  "total_datasets": 580,
+  "total_records": 485245,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -7103,6 +7103,29 @@
         "xlsx": {
           "name": "uk-prezydenty-ukrainy_UK.xlsx",
           "size": 7698
+        }
+      }
+    },
+    {
+      "id": "uk-zaboroneni-politychni-partii",
+      "name": "Заборонені політичні партії України",
+      "category": "politics",
+      "record_count": 24,
+      "columns": [
+        "party",
+        "ban_date"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Список_заборонених_політичних_партій_України",
+      "updated": "2026-12",
+      "size": 4695,
+      "files": {
+        "csv": {
+          "name": "uk-zaboroneni-politychni-partii_UK.csv",
+          "size": 1751
+        },
+        "xlsx": {
+          "name": "uk-zaboroneni-politychni-partii_UK.xlsx",
+          "size": 7576
         }
       }
     },
