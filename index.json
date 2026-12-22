@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-22T02:11:13.939Z",
-  "total_datasets": 583,
-  "total_records": 485461,
+  "generated": "2026-12-22T02:11:17.443Z",
+  "total_datasets": 584,
+  "total_records": 485473,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tourism",
@@ -14515,6 +14515,31 @@
         "xlsx": {
           "name": "uk-profesiini-sviata_UK.xlsx",
           "size": 9748
+        }
+      }
+    },
+    {
+      "id": "uk-reforma-tserkovnoho-kalendaria",
+      "name": "Реформа церковного календаря в Україні: перехід релігійних організацій",
+      "category": "time",
+      "record_count": 12,
+      "columns": [
+        "organization",
+        "decision_date",
+        "implementation_date",
+        "calendar"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Реформа_церковного_календаря_в_Україні",
+      "updated": "2026-12",
+      "size": 6003,
+      "files": {
+        "csv": {
+          "name": "uk-reforma-tserkovnoho-kalendaria_UK.csv",
+          "size": 2299
+        },
+        "xlsx": {
+          "name": "uk-reforma-tserkovnoho-kalendaria_UK.xlsx",
+          "size": 7614
         }
       }
     },

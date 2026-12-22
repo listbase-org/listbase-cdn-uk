@@ -1,0 +1,118 @@
+{
+  "id": "uk-reforma-tserkovnoho-kalendaria",
+  "name": "Реформа церковного календаря в Україні: перехід релігійних організацій",
+  "title": "Реформа церковного календаря в Україні: перехід релігійних організацій",
+  "description": "Релігійні організації, дати ухвалення та імплементації переходу на новий церковний календар в Україні та прийнятий календар.",
+  "category": "time",
+  "source": "https://uk.wikipedia.org/wiki/Реформа_церковного_календаря_в_Україні",
+  "source_url": "https://uk.wikipedia.org/wiki/Реформа_церковного_календаря_в_Україні",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "organization",
+      "label": "Organization",
+      "type": "string"
+    },
+    {
+      "key": "decision_date",
+      "label": "Decision Date",
+      "type": "string"
+    },
+    {
+      "key": "implementation_date",
+      "label": "Implementation Date",
+      "type": "string"
+    },
+    {
+      "key": "calendar",
+      "label": "Calendar",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "organization": "Апостольська адміністратура для католиків візантійського обряду в Казахстані та Центральній Азії",
+      "decision_date": "7 лютого 2023",
+      "implementation_date": "1 вересня 2023",
+      "calendar": "Григоріанський , окрім Пасхалії"
+    },
+    {
+      "organization": "Апостольський екзархат у Німеччині та Скандинавії",
+      "decision_date": "22 квітня 2023",
+      "implementation_date": "1 вересня 2023",
+      "calendar": "Григоріанський"
+    },
+    {
+      "organization": "Всеукраїнський союз церков євангельських християн-баптистів",
+      "decision_date": "23 червня 2022",
+      "implementation_date": "23 червня 2022",
+      "calendar": "Григоріанський"
+    },
+    {
+      "organization": "Мельбурнська єпархія святих апостолів Петра й Павла Української греко-католицької церкви",
+      "decision_date": "22 березня 2022",
+      "implementation_date": "1 вересня 2023",
+      "calendar": "Григоріанський"
+    },
+    {
+      "organization": "Мукачівська греко-католицька єпархія",
+      "decision_date": "10 лютого 2023",
+      "implementation_date": "1 вересня 2023",
+      "calendar": "Григоріанський"
+    },
+    {
+      "organization": "Перемишльсько-Варшавська митрополія Української греко-католицької церкви",
+      "decision_date": "6 лютого 2023",
+      "implementation_date": "1 вересня 2023",
+      "calendar": "Григоріанський"
+    },
+    {
+      "organization": "Православна церква України",
+      "decision_date": "24 травня 2023",
+      "implementation_date": "1 вересня 2023",
+      "calendar": "Новоюліанський"
+    },
+    {
+      "organization": "Українська греко-католицька церква в Україні",
+      "decision_date": "1-2 лютого 2023",
+      "implementation_date": "1 вересня 2023",
+      "calendar": "Григоріанський , окрім Пасхалії"
+    },
+    {
+      "organization": "Українська католицька єпархія Пресвятої родини в Лондоні",
+      "decision_date": "9 червня",
+      "implementation_date": "1 вересня 2023",
+      "calendar": "Григоріанський"
+    },
+    {
+      "organization": "Українська лютеранська церква",
+      "decision_date": "16 грудня 2017",
+      "implementation_date": "1 вересня 2018",
+      "calendar": "Новоюліанський"
+    },
+    {
+      "organization": "Українська православна церква Канади",
+      "decision_date": "1 грудня 2023",
+      "implementation_date": "20 грудня 2023",
+      "calendar": "Новоюліанський"
+    },
+    {
+      "organization": "Українська Церква Християн Віри Євангельської",
+      "decision_date": "23 червня 2022",
+      "implementation_date": "Грудень 2022",
+      "calendar": "Григоріанський"
+    }
+  ],
+  "meta": {
+    "title": "Реформа церковного календаря в Україні: перехід релігійних організацій - Free Download",
+    "description": "Релігійні організації, дати ухвалення та імплементації переходу на новий церковний календар в Україні та прийнятий календар. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Реформа церковного календаря в Україні: перехід релігійних організацій | ListBase",
+    "seo_description": "Download Реформа церковного календаря в Україні: перехід релігійних організацій — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Реформа_церковного_календаря_в_Україні"
+    ]
+  }
+}
