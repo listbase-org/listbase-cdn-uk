@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-21T02:21:07.685Z",
-  "total_datasets": 582,
-  "total_records": 485450,
+  "generated": "2026-12-22T02:11:13.939Z",
+  "total_datasets": 583,
+  "total_records": 485461,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -5463,6 +5463,29 @@
         "xlsx": {
           "name": "uk-akademiky-namn-ukrainy_UK.xlsx",
           "size": 10088
+        }
+      }
+    },
+    {
+      "id": "uk-kalendar-profilaktychnykh-shcheplen",
+      "name": "Календар профілактичних щеплень в Україні",
+      "category": "health",
+      "record_count": 11,
+      "columns": [
+        "age",
+        "diseases"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Календар_щеплень",
+      "updated": "2026-12",
+      "size": 3296,
+      "files": {
+        "csv": {
+          "name": "uk-kalendar-profilaktychnykh-shcheplen_UK.csv",
+          "size": 972
+        },
+        "xlsx": {
+          "name": "uk-kalendar-profilaktychnykh-shcheplen_UK.xlsx",
+          "size": 7069
         }
       }
     },

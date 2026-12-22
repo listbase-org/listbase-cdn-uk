@@ -1,0 +1,80 @@
+{
+  "id": "uk-kalendar-profilaktychnykh-shcheplen",
+  "name": "Календар профілактичних щеплень в Україні",
+  "title": "Календар профілактичних щеплень в Україні",
+  "description": "Вік проведення профілактичних щеплень та захворювання, проти яких вони спрямовані, згідно з календарем щеплень в Україні.",
+  "category": "health",
+  "source": "https://uk.wikipedia.org/wiki/Календар_щеплень",
+  "source_url": "https://uk.wikipedia.org/wiki/Календар_щеплень",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "age",
+      "label": "Age",
+      "type": "string"
+    },
+    {
+      "key": "diseases",
+      "label": "Diseases",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "age": "1 день",
+      "diseases": "гепатит В"
+    },
+    {
+      "age": "3-5 днів",
+      "diseases": "туберкульоз"
+    },
+    {
+      "age": "2 місяці",
+      "diseases": "гепатит В, дифтерія, кашлюк, правець, поліомієліт, гемофільна інфекція"
+    },
+    {
+      "age": "4 місяці",
+      "diseases": "дифтерія, кашлюк, правець, поліомієліт, гемофільна інфекція"
+    },
+    {
+      "age": "6 місяців",
+      "diseases": "гепатит В, дифтерія, кашлюк, правець, поліомієліт"
+    },
+    {
+      "age": "12 місяців",
+      "diseases": "гемофільна інфекція, кір, краснуха, паротит"
+    },
+    {
+      "age": "18 місяців",
+      "diseases": "дифтерія, кашлюк, правець, поліомієліт"
+    },
+    {
+      "age": "6 років",
+      "diseases": "дифтерія, правець, поліомієліт, кір, краснуха, паротит"
+    },
+    {
+      "age": "14 років",
+      "diseases": "поліомієліт"
+    },
+    {
+      "age": "16 років",
+      "diseases": "дифтерія, правець"
+    },
+    {
+      "age": "26 років (надалі — що 10 років)",
+      "diseases": "дифтерія, правець"
+    }
+  ],
+  "meta": {
+    "title": "Календар профілактичних щеплень в Україні - Free Download",
+    "description": "Вік проведення профілактичних щеплень та захворювання, проти яких вони спрямовані, згідно з календарем щеплень в Україні. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Календар профілактичних щеплень в Україні | ListBase",
+    "seo_description": "Download Календар профілактичних щеплень в Україні — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Календар_щеплень"
+    ]
+  }
+}
