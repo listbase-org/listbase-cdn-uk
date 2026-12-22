@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-22T02:11:17.443Z",
-  "total_datasets": 584,
-  "total_records": 485473,
+  "generated": "2026-12-22T02:11:20.868Z",
+  "total_datasets": 585,
+  "total_records": 485670,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -14894,6 +14894,29 @@
         "xlsx": {
           "name": "uk-sim-pryrodnykh-chudes-ukrainy_UK.xlsx",
           "size": 7682
+        }
+      }
+    },
+    {
+      "id": "uk-zamky-ta-fortetsi",
+      "name": "Замки та фортеці України",
+      "category": "tourism",
+      "record_count": 197,
+      "columns": [
+        "letter",
+        "castle"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Список_замків_України",
+      "updated": "2026-12",
+      "size": 19726,
+      "files": {
+        "csv": {
+          "name": "uk-zamky-ta-fortetsi_UK.csv",
+          "size": 9079
+        },
+        "xlsx": {
+          "name": "uk-zamky-ta-fortetsi_UK.xlsx",
+          "size": 10997
         }
       }
     },
