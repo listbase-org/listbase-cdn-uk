@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-23T02:19:39.281Z",
-  "total_datasets": 586,
-  "total_records": 486101,
+  "generated": "2026-12-23T02:19:49.331Z",
+  "total_datasets": 587,
+  "total_records": 486224,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -13883,6 +13883,32 @@
         "xlsx": {
           "name": "uk-olimpiiski-chempiony-ukrainy_UK.xlsx",
           "size": 9891
+        }
+      }
+    },
+    {
+      "id": "uk-paralimpiiski-chempiony-ukrainy",
+      "name": "Паралімпійські чемпіони України",
+      "category": "sports",
+      "record_count": 123,
+      "columns": [
+        "Медаль",
+        "Спортсмен",
+        "Вид спорту",
+        "Дисципліна",
+        "Рік"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 34887,
+      "files": {
+        "csv": {
+          "name": "uk-paralimpiiski-chempiony-ukrainy_UK.csv",
+          "size": 15689
+        },
+        "xlsx": {
+          "name": "uk-paralimpiiski-chempiony-ukrainy_UK.xlsx",
+          "size": 11668
         }
       }
     },
