@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-23T02:19:49.331Z",
-  "total_datasets": 587,
-  "total_records": 486224,
+  "generated": "2026-12-23T02:19:58.589Z",
+  "total_datasets": 588,
+  "total_records": 486594,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "reference",
@@ -7095,6 +7095,33 @@
         "xlsx": {
           "name": "uk-parlamentski-vybory-2019-rezultaty_UK.xlsx",
           "size": 7952
+        }
+      }
+    },
+    {
+      "id": "uk-politychni-partii-ukrainy",
+      "name": "Політичні партії України",
+      "category": "politics",
+      "record_count": 370,
+      "columns": [
+        "Дата реєстрації",
+        "Повне найменування",
+        "Попередні назви",
+        "Керівник",
+        "Юридична адреса",
+        "Код ЄДРПОУ"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 164608,
+      "files": {
+        "csv": {
+          "name": "uk-politychni-partii-ukrainy_UK.csv",
+          "size": 75765
+        },
+        "xlsx": {
+          "name": "uk-politychni-partii-ukrainy_UK.xlsx",
+          "size": 36815
         }
       }
     },
