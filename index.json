@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-24T02:28:10.367Z",
-  "total_datasets": 590,
-  "total_records": 486851,
+  "generated": "2026-12-24T02:28:19.413Z",
+  "total_datasets": 591,
+  "total_records": 488458,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -6032,6 +6032,32 @@
         "xlsx": {
           "name": "uk-naseleni-punkty-z-mahdeburzkym-pravom_UK.xlsx",
           "size": 31004
+        }
+      }
+    },
+    {
+      "id": "uk-pereimenovani-naseleni-punkty",
+      "name": "Перейменовані населені пункти України",
+      "category": "history",
+      "record_count": 1607,
+      "columns": [
+        "new_name",
+        "old_name",
+        "district",
+        "region",
+        "decision_date"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Алфавітний_покажчик_населених_пунктів_України,_які_були_перейменовані",
+      "updated": "2026-12",
+      "size": 411824,
+      "files": {
+        "csv": {
+          "name": "uk-pereimenovani-naseleni-punkty_UK.csv",
+          "size": 232695
+        },
+        "xlsx": {
+          "name": "uk-pereimenovani-naseleni-punkty_UK.xlsx",
+          "size": 64825
         }
       }
     },
