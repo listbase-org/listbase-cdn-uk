@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-24T02:27:59.654Z",
-  "total_datasets": 589,
-  "total_records": 486603,
+  "generated": "2026-12-24T02:28:10.367Z",
+  "total_datasets": 590,
+  "total_records": 486851,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -6234,6 +6234,31 @@
         "xlsx": {
           "name": "uk-pereklad-imen-ua-ru_UK.xlsx",
           "size": 378632
+        }
+      }
+    },
+    {
+      "id": "uk-perekladachi-z-ukrainskoi-movy",
+      "name": "Перекладачі з української мови за мовами перекладу",
+      "category": "language",
+      "record_count": 248,
+      "columns": [
+        "name",
+        "years",
+        "translated_authors",
+        "target_language"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Список_перекладачів_з_української_мови",
+      "updated": "2026-12",
+      "size": 68458,
+      "files": {
+        "csv": {
+          "name": "uk-perekladachi-z-ukrainskoi-movy_UK.csv",
+          "size": 41928
+        },
+        "xlsx": {
+          "name": "uk-perekladachi-z-ukrainskoi-movy_UK.xlsx",
+          "size": 21445
         }
       }
     },
