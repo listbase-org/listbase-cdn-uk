@@ -1,0 +1,128 @@
+{
+  "id": "uk-poholivia-khudoby-1916-1977",
+  "name": "Поголів'я худоби в Україні (1916–1977)",
+  "title": "Поголів'я худоби в Україні (1916–1977)",
+  "description": "Динаміка поголів'я великої рогатої худоби, корів, свиней, коней, овець і кіз в Україні за 1916–1977 роки за таблицею статті «Тваринництво України».",
+  "category": "agriculture",
+  "source": "https://uk.wikipedia.org/wiki/Тваринництво_України",
+  "source_url": "https://uk.wikipedia.org/wiki/Тваринництво_України",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "cattle_total",
+      "label": "Cattle Total",
+      "type": "string"
+    },
+    {
+      "key": "cows",
+      "label": "Cows",
+      "type": "string"
+    },
+    {
+      "key": "pigs",
+      "label": "Pigs",
+      "type": "string"
+    },
+    {
+      "key": "horses",
+      "label": "Horses",
+      "type": "string"
+    },
+    {
+      "key": "sheep_and_goats",
+      "label": "Sheep And Goats",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1916,
+      "cattle_total": "9,1",
+      "cows": "4,1",
+      "pigs": "6,5",
+      "horses": "6,5",
+      "sheep_and_goats": "6,9"
+    },
+    {
+      "year": 1928,
+      "cattle_total": "9,9",
+      "cows": "4,9",
+      "pigs": "8,6",
+      "horses": "6,4",
+      "sheep_and_goats": "8,3"
+    },
+    {
+      "year": 1935,
+      "cattle_total": "5,1",
+      "cows": "2,5",
+      "pigs": "3,9",
+      "horses": "3,7",
+      "sheep_and_goats": "2,2"
+    },
+    {
+      "year": 1941,
+      "cattle_total": "11,0",
+      "cows": "6,0",
+      "pigs": "9,2",
+      "horses": "4,7",
+      "sheep_and_goats": "7,3"
+    },
+    {
+      "year": 1946,
+      "cattle_total": "8,3",
+      "cows": "4,3",
+      "pigs": "2,9",
+      "horses": "2,0",
+      "sheep_and_goats": "3,4"
+    },
+    {
+      "year": 1950,
+      "cattle_total": "11,0",
+      "cows": "5,8",
+      "pigs": "7,0",
+      "horses": "4,5",
+      "sheep_and_goats": "5,8"
+    },
+    {
+      "year": 1960,
+      "cattle_total": "17,0",
+      "cows": "7,7",
+      "pigs": "16,5",
+      "horses": "2,0",
+      "sheep_and_goats": "11,6"
+    },
+    {
+      "year": 1970,
+      "cattle_total": "20,3",
+      "cows": "8,5",
+      "pigs": "17,2",
+      "horses": "1,4",
+      "sheep_and_goats": "8,7"
+    },
+    {
+      "year": 1977,
+      "cattle_total": "24,2",
+      "cows": "9,0",
+      "pigs": "18,2",
+      "horses": "1,0",
+      "sheep_and_goats": "8,9"
+    }
+  ],
+  "meta": {
+    "title": "Поголів'я худоби в Україні (1916–1977) - Free Download",
+    "description": "Динаміка поголів'я великої рогатої худоби, корів, свиней, коней, овець і кіз в Україні за 1916–1977 роки за таблицею статті «Тваринництво України». Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Поголів'я худоби в Україні (1916–1977) | ListBase",
+    "seo_description": "Download Поголів'я худоби в Україні (1916–1977) — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Тваринництво_України"
+    ]
+  }
+}

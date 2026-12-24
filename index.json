@@ -1,12 +1,12 @@
 {
   "lang": "uk",
-  "generated": "2026-12-23T02:19:58.589Z",
-  "total_datasets": 588,
-  "total_records": 486594,
+  "generated": "2026-12-24T02:27:59.654Z",
+  "total_datasets": 589,
+  "total_records": 486603,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -221,6 +221,33 @@
         "xlsx": {
           "name": "uk-pogolivia-svynei_UK.xlsx",
           "size": 7700
+        }
+      }
+    },
+    {
+      "id": "uk-poholivia-khudoby-1916-1977",
+      "name": "Поголів'я худоби в Україні (1916–1977)",
+      "category": "agriculture",
+      "record_count": 9,
+      "columns": [
+        "year",
+        "cattle_total",
+        "cows",
+        "pigs",
+        "horses",
+        "sheep_and_goats"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Тваринництво_України",
+      "updated": "2026-12",
+      "size": 3646,
+      "files": {
+        "csv": {
+          "name": "uk-poholivia-khudoby-1916-1977_UK.csv",
+          "size": 407
+        },
+        "xlsx": {
+          "name": "uk-poholivia-khudoby-1916-1977_UK.xlsx",
+          "size": 7145
         }
       }
     },
