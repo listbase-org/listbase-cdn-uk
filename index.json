@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-25T02:11:18.607Z",
-  "total_datasets": 593,
-  "total_records": 489023,
+  "generated": "2026-12-25T02:11:27.867Z",
+  "total_datasets": 594,
+  "total_records": 489159,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -5731,6 +5731,31 @@
         "xlsx": {
           "name": "uk-tuberkuloz-vil-materynska-smertnist-za-rokamy_UK.xlsx",
           "size": 7230
+        }
+      }
+    },
+    {
+      "id": "uk-typy-zakladiv-okhorony-zdorovia",
+      "name": "Перелік типів закладів охорони здоров'я України",
+      "category": "health",
+      "record_count": 136,
+      "columns": [
+        "facility_type",
+        "group",
+        "subgroup",
+        "profile"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 44846,
+      "files": {
+        "csv": {
+          "name": "uk-typy-zakladiv-okhorony-zdorovia_UK.csv",
+          "size": 30769
+        },
+        "xlsx": {
+          "name": "uk-typy-zakladiv-okhorony-zdorovia_UK.xlsx",
+          "size": 11779
         }
       }
     },
