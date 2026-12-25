@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-25T02:11:09.511Z",
-  "total_datasets": 592,
-  "total_records": 488989,
+  "generated": "2026-12-25T02:11:18.607Z",
+  "total_datasets": 593,
+  "total_records": 489023,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -6802,6 +6802,34 @@
         "xlsx": {
           "name": "uk-muzychni-festyvali_UK.xlsx",
           "size": 9410
+        }
+      }
+    },
+    {
+      "id": "uk-muzychni-uchylyshcha",
+      "name": "Музичні училища України",
+      "category": "music",
+      "record_count": 34,
+      "columns": [
+        "school",
+        "founded_year",
+        "current_name",
+        "year_named_after",
+        "merged_with_culture_school",
+        "renamed_year",
+        "website"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 14947,
+      "files": {
+        "csv": {
+          "name": "uk-muzychni-uchylyshcha_UK.csv",
+          "size": 7009
+        },
+        "xlsx": {
+          "name": "uk-muzychni-uchylyshcha_UK.xlsx",
+          "size": 9660
         }
       }
     },

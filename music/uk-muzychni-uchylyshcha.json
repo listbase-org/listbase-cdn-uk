@@ -1,0 +1,367 @@
+{
+  "id": "uk-muzychni-uchylyshcha",
+  "name": "Музичні училища України",
+  "title": "Музичні училища України",
+  "description": "Список музичних училищ України з роком заснування, сучасною назвою закладу та роками перейменування.",
+  "category": "music",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "school",
+      "label": "School",
+      "type": "string"
+    },
+    {
+      "key": "founded_year",
+      "label": "Founded Year",
+      "type": "number"
+    },
+    {
+      "key": "current_name",
+      "label": "Current Name",
+      "type": "string"
+    },
+    {
+      "key": "year_named_after",
+      "label": "Year Named After",
+      "type": "number"
+    },
+    {
+      "key": "merged_with_culture_school",
+      "label": "Merged With Culture School",
+      "type": "string"
+    },
+    {
+      "key": "renamed_year",
+      "label": "Renamed Year",
+      "type": "number"
+    },
+    {
+      "key": "website",
+      "label": "Website",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "school": "Артемівське музичне училище",
+      "founded_year": "1926",
+      "current_name": "Бахмутський коледж мистецтв імені Івана Карабиця",
+      "year_named_after": "2004",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2016",
+      "website": "https://amuzatua.wixsite.com/amuz"
+    },
+    {
+      "school": "Вінницьке музичне училище",
+      "founded_year": "1958",
+      "current_name": "Вінницький коледж культури і мистецтв імені М. Д. Леонтовича",
+      "year_named_after": "1968",
+      "merged_with_culture_school": "1997",
+      "renamed_year": "2018",
+      "website": "http://vukm.com.ua/"
+    },
+    {
+      "school": "Луцьке музичне училище",
+      "founded_year": "1959",
+      "current_name": "Волинський коледж культури і мистецтв імені І. Ф. Стравінського",
+      "year_named_after": "2009",
+      "merged_with_culture_school": "1997",
+      "renamed_year": "2017",
+      "website": "http://www.vkkm.lutsk.ua/"
+    },
+    {
+      "school": "Дніпропетровське музичне училище імені М. Глінки",
+      "founded_year": "1898",
+      "current_name": "",
+      "year_named_after": "",
+      "merged_with_culture_school": "-",
+      "renamed_year": "",
+      "website": ""
+    },
+    {
+      "school": "Донецьке музичне училище",
+      "founded_year": "1935",
+      "current_name": "",
+      "year_named_after": "",
+      "merged_with_culture_school": "-",
+      "renamed_year": "(2015)",
+      "website": ""
+    },
+    {
+      "school": "Дніпродзержинське обласне музичне училище",
+      "founded_year": "1967",
+      "current_name": "Кам'янський музичний коледж ім. М. Скорика",
+      "year_named_after": "2021",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2015",
+      "website": "http://dndzmusic.in.ua/"
+    },
+    {
+      "school": "Дрогобицьке музичне училище",
+      "founded_year": "1945",
+      "current_name": "Дрогобицький музичний коледж імені Василя Барвінського",
+      "year_named_after": "1995",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2016",
+      "website": "http://new.ddmu.org.ua/"
+    },
+    {
+      "school": "Житомирське музичне училище імені Віктора Косенка",
+      "founded_year": "1911",
+      "current_name": "Житомирський музичний фаховий коледж ім. В.С. Косенка",
+      "year_named_after": "1938",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2020",
+      "website": "https://kosenko.com.ua/"
+    },
+    {
+      "school": "Запорізьке музичне училище ім. П. Майбороди",
+      "founded_year": "1930",
+      "current_name": "",
+      "year_named_after": "1990",
+      "merged_with_culture_school": "-",
+      "renamed_year": "-",
+      "website": "http://maiboroda.zzz.com.ua/"
+    },
+    {
+      "school": "Івано-Франківське музичне училище ім. Д. Січинського",
+      "founded_year": "1940",
+      "current_name": "",
+      "year_named_after": "1965",
+      "merged_with_culture_school": "-",
+      "renamed_year": "",
+      "website": "http://ifmuds.if.ua/"
+    },
+    {
+      "school": "Київське музичне училище",
+      "founded_year": "1868",
+      "current_name": "Київська муніципальна академія музики імені Рейнгольда Глієра",
+      "year_named_after": "1956",
+      "merged_with_culture_school": "",
+      "renamed_year": "2008 — «Інститут» 2018 — «Академія»",
+      "website": "https://glieracademy.org/"
+    },
+    {
+      "school": "Кіровоградське музичне училище",
+      "founded_year": "1959",
+      "current_name": "Кіровоградський музичний коледж",
+      "year_named_after": "-",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2017",
+      "website": "http://www.kmy.org.ua/"
+    },
+    {
+      "school": "Криворізьке міське музичне училище",
+      "founded_year": "1961",
+      "current_name": "Криворізький обласний музичний коледж",
+      "year_named_after": "-",
+      "merged_with_culture_school": "-",
+      "renamed_year": "?",
+      "website": "http://komu.dp.ua/"
+    },
+    {
+      "school": "Луганське музичне училище",
+      "founded_year": "1927 / 1945",
+      "current_name": "Коледж Луганської державної академії культури і мистецтв",
+      "year_named_after": "",
+      "merged_with_culture_school": "1997",
+      "renamed_year": "2010",
+      "website": "https://kldakm.wixsite.com/klgaki"
+    },
+    {
+      "school": "Львівське державне музичне училище ім. С.Людкевича",
+      "founded_year": "1939",
+      "current_name": "Львівський музичний коледж імені С. П. Людкевича",
+      "year_named_after": "1989",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2016",
+      "website": "http://ldmu-lyudkevych.com.ua/"
+    },
+    {
+      "school": "† Львівське музично-педагогічне училище імені Ф. Колесси",
+      "founded_year": "1947",
+      "current_name": "",
+      "year_named_after": "",
+      "merged_with_culture_school": "",
+      "renamed_year": "2009",
+      "website": ""
+    },
+    {
+      "school": "Миколаївське музичне училище",
+      "founded_year": "1900",
+      "current_name": "Миколаївський коледж музичного мистецтва",
+      "year_named_after": "",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2018",
+      "website": ""
+    },
+    {
+      "school": "Маріупольське музичне училище",
+      "founded_year": "1960",
+      "current_name": "Маріупольський коледж мистецтв",
+      "year_named_after": "",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2017",
+      "website": "http://muzmar.com.ua/"
+    },
+    {
+      "school": "Одеське музичне училище",
+      "founded_year": "1897",
+      "current_name": "Одеський коледж мистецтв імені К.Ф. Данькевича",
+      "year_named_after": "1984",
+      "merged_with_culture_school": "1997",
+      "renamed_year": "2018",
+      "website": "https://oumk.od.ua/"
+    },
+    {
+      "school": "Полтавське державне музичне училище імені М. Лисенка",
+      "founded_year": "1903",
+      "current_name": "Полтавський коледж мистецтв імені М.В. Лисенка",
+      "year_named_after": "1930",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2019",
+      "website": "http://www.pmu.pl.ua/"
+    },
+    {
+      "school": "Рівненське музичне училище",
+      "founded_year": "1955",
+      "current_name": "",
+      "year_named_after": "",
+      "merged_with_culture_school": "1997 1998",
+      "renamed_year": "",
+      "website": "http://www.muz.rv.ua/"
+    },
+    {
+      "school": "Сімферопольське музичне училище імені П. Чайковського",
+      "founded_year": "1910",
+      "current_name": "",
+      "year_named_after": "1940",
+      "merged_with_culture_school": "-",
+      "renamed_year": "( 2014 )",
+      "website": ""
+    },
+    {
+      "school": "Сумське музичне училище",
+      "founded_year": "1960",
+      "current_name": "Сумське вище училище мистецтв і культури ім. Д. Бортнянського",
+      "year_named_after": "1985",
+      "merged_with_culture_school": "1997",
+      "renamed_year": "",
+      "website": "https://svumik.sumy.ua/"
+    },
+    {
+      "school": "Сєверодонецьке музичне училище ім. С. Прокоф'єва",
+      "founded_year": "1966",
+      "current_name": "Сєвєродонецький коледж культури і мистецтв імені Сергія Прокоф'єва",
+      "year_named_after": "1976",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2017",
+      "website": "http://www.sevmuz.lg.ua/"
+    },
+    {
+      "school": "Тернопільське обласне державне музичне училище імені Соломії Крушельницької",
+      "founded_year": "1958",
+      "current_name": "Тернопільський музичний коледж ім. Соломії Крушельницької",
+      "year_named_after": "1963",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2018",
+      "website": "http://tmc.te.ua/"
+    },
+    {
+      "school": "Дзержинське музичне училище",
+      "founded_year": "1965",
+      "current_name": "Торецький музичний коледж",
+      "year_named_after": "",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2016",
+      "website": "http://dzmu.org.ua/"
+    },
+    {
+      "school": "Ужгородське музичне училище ім. Д. Задора",
+      "founded_year": "1946",
+      "current_name": "Ужгородський музичний коледж імені Д.Є. Задора",
+      "year_named_after": "1991",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2017",
+      "website": "http://muzdepartament.uz.ua/"
+    },
+    {
+      "school": "Уманське обласне музичне училище ім. П. Демуцького",
+      "founded_year": "1963",
+      "current_name": "Уманський обласний музичний коледж ім. П.Д. Демуцького",
+      "year_named_after": "1988",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2020",
+      "website": "http://www.umuz.16mb.com/"
+    },
+    {
+      "school": "Харківське музичне училище імені Б. Лятошинського",
+      "founded_year": "1883",
+      "current_name": "Харківський музичний фаховий коледж ім. Б.М. Лятошинського",
+      "year_named_after": "1968",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2020",
+      "website": "http://hmu.net.ua/"
+    },
+    {
+      "school": "Хмельницьке музичне училище імені Владислава Заремби",
+      "founded_year": "1959",
+      "current_name": "Хмельницький фаховий музичний коледж імені В.І. Заремби",
+      "year_named_after": "2000",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2021",
+      "website": "http://muz.km.ua/"
+    },
+    {
+      "school": "Херсонське музичне училище",
+      "founded_year": "1908",
+      "current_name": "Херсонський фаховий коледж музичного мистецтва",
+      "year_named_after": "",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2020",
+      "website": "https://collegeart.ks.ua/"
+    },
+    {
+      "school": "Черкаське музичне училище ім. С. Гулака-Артемовського",
+      "founded_year": "1961",
+      "current_name": "Черкаський музичний коледж ім. С.С. Гулака-Артемовського",
+      "year_named_after": "1986",
+      "merged_with_culture_school": "-",
+      "renamed_year": "2020",
+      "website": "https://cherkasy-music-art.org.ua"
+    },
+    {
+      "school": "Чернівецьке музичне училище імені С. Воробкевича",
+      "founded_year": "1940",
+      "current_name": "Чернівецький обласний коледж мистецтв ім.С.Воробкевича",
+      "year_named_after": "1986",
+      "merged_with_culture_school": "1997",
+      "renamed_year": "2017",
+      "website": "https://sydirvorobkevych.wixsite.com/choumimsv"
+    },
+    {
+      "school": "Чернігівське музичне училище імені Л. Ревуцького",
+      "founded_year": "1961",
+      "current_name": "Чернігівський музичний коледж ім.Л.Ревуцького",
+      "year_named_after": "1977",
+      "merged_with_culture_school": "",
+      "renamed_year": "2017",
+      "website": "http://www.rewuch.org.ua/"
+    }
+  ],
+  "meta": {
+    "title": "Музичні училища України - Free Download",
+    "description": "Список музичних училищ України з роком заснування, сучасною назвою закладу та роками перейменування. Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Музичні училища України | ListBase",
+    "seo_description": "Download Музичні училища України — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
