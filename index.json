@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-24T02:28:19.413Z",
-  "total_datasets": 591,
-  "total_records": 488458,
+  "generated": "2026-12-25T02:11:09.511Z",
+  "total_datasets": 592,
+  "total_records": 488989,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -13326,6 +13326,31 @@
         "xlsx": {
           "name": "uk-nobelivski-laureaty-i-nominanty-z-ukrainy_UK.xlsx",
           "size": 14408
+        }
+      }
+    },
+    {
+      "id": "uk-perelik-naukovykh-spetsialnostei",
+      "name": "Перелік наукових спеціальностей в Україні",
+      "category": "science",
+      "record_count": 531,
+      "columns": [
+        "code",
+        "specialty",
+        "branch_code",
+        "branch"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 106485,
+      "files": {
+        "csv": {
+          "name": "uk-perelik-naukovykh-spetsialnostei_UK.csv",
+          "size": 58931
+        },
+        "xlsx": {
+          "name": "uk-perelik-naukovykh-spetsialnostei_UK.xlsx",
+          "size": 25933
         }
       }
     },
