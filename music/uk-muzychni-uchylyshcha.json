@@ -4,8 +4,8 @@
   "title": "Музичні училища України",
   "description": "Список музичних училищ України з роком заснування, сучасною назвою закладу та роками перейменування.",
   "category": "music",
-  "source": "",
-  "source_url": "",
+  "source": "https://uk.wikipedia.org/wiki/Список_музичних_училищ_України",
+  "source_url": "https://uk.wikipedia.org/wiki/Список_музичних_училищ_України",
   "updated": "2026-12",
   "record_count": 34,
   "columns": [
