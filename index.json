@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-26T02:32:03.155Z",
-  "total_datasets": 595,
-  "total_records": 489208,
+  "generated": "2026-12-26T02:32:12.952Z",
+  "total_datasets": 596,
+  "total_records": 489291,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -6528,6 +6528,35 @@
         "xlsx": {
           "name": "uk-chynni-kodeksy-ukrainy_UK.xlsx",
           "size": 8038
+        }
+      }
+    },
+    {
+      "id": "uk-dekrety-kabinetu-ministriv",
+      "name": "Декрети Кабінету Міністрів України",
+      "category": "law",
+      "record_count": 83,
+      "columns": [
+        "no",
+        "title",
+        "adoption_date",
+        "decree_number",
+        "effective_date",
+        "expiry_date",
+        "validity_period",
+        "replaced_by"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 42836,
+      "files": {
+        "csv": {
+          "name": "uk-dekrety-kabinetu-ministriv_UK.csv",
+          "size": 25397
+        },
+        "xlsx": {
+          "name": "uk-dekrety-kabinetu-ministriv_UK.xlsx",
+          "size": 14994
         }
       }
     },
