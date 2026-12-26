@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-25T02:11:27.867Z",
-  "total_datasets": 594,
-  "total_records": 489159,
+  "generated": "2026-12-26T02:32:03.155Z",
+  "total_datasets": 595,
+  "total_records": 489208,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -3915,6 +3915,31 @@
         "xlsx": {
           "name": "uk-spozhyvannia-produktiv-kharchuvannia-na-osobu_UK.xlsx",
           "size": 19967
+        }
+      }
+    },
+    {
+      "id": "uk-surohatni-stravy-holodomoru",
+      "name": "Сурогатні страви часів Голодомору",
+      "category": "food",
+      "record_count": 49,
+      "columns": [
+        "product_or_substitute",
+        "dish",
+        "acquisition_method",
+        "preparation_method"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 19846,
+      "files": {
+        "csv": {
+          "name": "uk-surohatni-stravy-holodomoru_UK.csv",
+          "size": 12357
+        },
+        "xlsx": {
+          "name": "uk-surohatni-stravy-holodomoru_UK.xlsx",
+          "size": 11655
         }
       }
     },
