@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-26T02:32:12.952Z",
-  "total_datasets": 596,
-  "total_records": 489291,
+  "generated": "2026-12-26T02:32:22.453Z",
+  "total_datasets": 597,
+  "total_records": 489319,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -1065,6 +1065,50 @@
         "xlsx": {
           "name": "uk-serednia-zarobitna-plata-za-rokamy_UK.xlsx",
           "size": 8140
+        }
+      }
+    },
+    {
+      "id": "uk-serednia-zarplata-za-oblastiamy-2002-2012",
+      "name": "Середня заробітна плата за регіонами України (2002–2012)",
+      "category": "economy",
+      "record_count": 28,
+      "columns": [
+        "region",
+        "salary_2002_uah",
+        "rank_2002",
+        "salary_2003_uah",
+        "rank_2003",
+        "salary_2004_uah",
+        "rank_2004",
+        "salary_2005_uah",
+        "rank_2005",
+        "salary_2006_uah",
+        "rank_2006",
+        "salary_2007_uah",
+        "rank_2007",
+        "salary_2008_uah",
+        "rank_2008",
+        "salary_2009_uah",
+        "rank_2009",
+        "salary_2010_uah",
+        "rank_2010",
+        "salary_2011_uah",
+        "rank_2011",
+        "salary_2012_uah",
+        "rank_2012"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 23337,
+      "files": {
+        "csv": {
+          "name": "uk-serednia-zarplata-za-oblastiamy-2002-2012_UK.csv",
+          "size": 4853
+        },
+        "xlsx": {
+          "name": "uk-serednia-zarplata-za-oblastiamy-2002-2012_UK.xlsx",
+          "size": 10855
         }
       }
     },
