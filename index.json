@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-27T02:18:30.242Z",
-  "total_datasets": 598,
-  "total_records": 489338,
+  "generated": "2026-12-27T02:18:38.692Z",
+  "total_datasets": 599,
+  "total_records": 489376,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -15177,6 +15177,32 @@
         "xlsx": {
           "name": "uk-natsionalni-pryrodni-parky_UK.xlsx",
           "size": 12735
+        }
+      }
+    },
+    {
+      "id": "uk-perevaly-ukrainskykh-karpat",
+      "name": "Перевали Українських Карпат",
+      "category": "tourism",
+      "record_count": 38,
+      "columns": [
+        "nazva",
+        "vysota_m",
+        "oblast",
+        "opys_marshrutu",
+        "koordynaty"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 10879,
+      "files": {
+        "csv": {
+          "name": "uk-perevaly-ukrainskykh-karpat_UK.csv",
+          "size": 5118
+        },
+        "xlsx": {
+          "name": "uk-perevaly-ukrainskykh-karpat_UK.xlsx",
+          "size": 9172
         }
       }
     },
