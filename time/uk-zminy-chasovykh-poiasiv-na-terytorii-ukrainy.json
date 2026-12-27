@@ -1,0 +1,136 @@
+{
+  "id": "uk-zminy-chasovykh-poiasiv-na-terytorii-ukrainy",
+  "name": "Зміни часових поясів на території України (1893–2014)",
+  "title": "Зміни часових поясів на території України (1893–2014)",
+  "description": "Хронологія змін часових поясів (нового часу) на різних територіях України з 1893 до 2014 року.",
+  "category": "time",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "data",
+      "label": "Data",
+      "type": "string"
+    },
+    {
+      "key": "terytorii",
+      "label": "Terytorii",
+      "type": "string"
+    },
+    {
+      "key": "novyi_chas",
+      "label": "Novyi Chas",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "data": "1 квітня 1893",
+      "terytorii": "Галичина, Закарпаття, Буковина",
+      "novyi_chas": "UTC+1:00"
+    },
+    {
+      "data": "1 березня 1918",
+      "terytorii": "УНР",
+      "novyi_chas": "UTC+1:00"
+    },
+    {
+      "data": "16 вересня 1918",
+      "terytorii": "Волинь, Галичина",
+      "novyi_chas": "UTC+2:00"
+    },
+    {
+      "data": "14 жовтня 1918",
+      "terytorii": "Українська Держава",
+      "novyi_chas": "UTC+2:00"
+    },
+    {
+      "data": "29 листопада 1918",
+      "terytorii": "Буковина",
+      "novyi_chas": "UTC+1:45"
+    },
+    {
+      "data": "1 червня 1922",
+      "terytorii": "Волинь, Галичина",
+      "novyi_chas": "UTC+1:00"
+    },
+    {
+      "data": "2 травня 1924",
+      "terytorii": "УСРР",
+      "novyi_chas": "UTC+2:00"
+    },
+    {
+      "data": "21 червня 1930",
+      "terytorii": "УСРР",
+      "novyi_chas": "UTC+3:00"
+    },
+    {
+      "data": "24 липня 1931",
+      "terytorii": "Буковина",
+      "novyi_chas": "UTC+2:00"
+    },
+    {
+      "data": "вересень 1939",
+      "terytorii": "Волинь, Галичина",
+      "novyi_chas": "UTC+3:00"
+    },
+    {
+      "data": "28 червня 1940",
+      "terytorii": "Буковина",
+      "novyi_chas": "UTC+3:00"
+    },
+    {
+      "data": "червень 1941 — серпень 1942",
+      "terytorii": "УРСР",
+      "novyi_chas": "UTC+1:00"
+    },
+    {
+      "data": "грудень 1942 — жовтень 1944",
+      "terytorii": "УРСР",
+      "novyi_chas": "UTC+3:00"
+    },
+    {
+      "data": "30 червня 1945",
+      "terytorii": "Закарпаття",
+      "novyi_chas": "UTC+3:00"
+    },
+    {
+      "data": "1 липня 1990",
+      "terytorii": "Уся територія",
+      "novyi_chas": "UTC+2:00"
+    },
+    {
+      "data": "1 травня 1994",
+      "terytorii": "АР Крим, Севастополь",
+      "novyi_chas": "UTC+3:00"
+    },
+    {
+      "data": "30 березня 1997",
+      "terytorii": "АР Крим, Севастополь",
+      "novyi_chas": "UTC+2:00"
+    },
+    {
+      "data": "30 березня 2014",
+      "terytorii": "АР Крим, Севастополь",
+      "novyi_chas": "UTC+4:00"
+    },
+    {
+      "data": "26 жовтня 2014",
+      "terytorii": "АР Крим, Севастополь, частини Донецької та Луганської областей",
+      "novyi_chas": "UTC+3:00"
+    }
+  ],
+  "meta": {
+    "title": "Зміни часових поясів на території України (1893–2014) - Free Download",
+    "description": "Хронологія змін часових поясів (нового часу) на різних територіях України з 1893 до 2014 року. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Зміни часових поясів на території України (1893–2014) | ListBase",
+    "seo_description": "Download Зміни часових поясів на території України (1893–2014) — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
