@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-27T02:18:38.692Z",
-  "total_datasets": 599,
-  "total_records": 489376,
+  "generated": "2026-12-27T02:18:46.729Z",
+  "total_datasets": 600,
+  "total_records": 489560,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -13751,6 +13751,32 @@
         "xlsx": {
           "name": "uk-natsionalnyi-sklad-perepysy-1897-1989_UK.xlsx",
           "size": 8118
+        }
+      }
+    },
+    {
+      "id": "uk-penitentsiarni-ustanovy-ukrainy",
+      "name": "Пенітенціарні установи України",
+      "category": "society",
+      "record_count": 184,
+      "columns": [
+        "rehion",
+        "nazva_ustanovy",
+        "typ_ta_rezhym",
+        "mistse_roztashuvannia",
+        "prymitky"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 134629,
+      "files": {
+        "csv": {
+          "name": "uk-penitentsiarni-ustanovy-ukrainy_UK.csv",
+          "size": 109079
+        },
+        "xlsx": {
+          "name": "uk-penitentsiarni-ustanovy-ukrainy_UK.xlsx",
+          "size": 25070
         }
       }
     },
