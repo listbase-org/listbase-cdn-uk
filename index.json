@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-28T02:13:00.110Z",
-  "total_datasets": 602,
-  "total_records": 489630,
+  "generated": "2026-12-28T02:13:08.407Z",
+  "total_datasets": 603,
+  "total_records": 489654,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "music",
@@ -6681,6 +6681,31 @@
         "xlsx": {
           "name": "uk-holovy-konstytutsiinoho-sudu_UK.xlsx",
           "size": 8158
+        }
+      }
+    },
+    {
+      "id": "uk-holovy-mytnoho-orhanu",
+      "name": "Голови центрального митного органу України",
+      "category": "law",
+      "record_count": 24,
+      "columns": [
+        "orhan",
+        "nomer",
+        "chas_povnovazhen",
+        "imia"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 8157,
+      "files": {
+        "csv": {
+          "name": "uk-holovy-mytnoho-orhanu_UK.csv",
+          "size": 4394
+        },
+        "xlsx": {
+          "name": "uk-holovy-mytnoho-orhanu_UK.xlsx",
+          "size": 8162
         }
       }
     },
