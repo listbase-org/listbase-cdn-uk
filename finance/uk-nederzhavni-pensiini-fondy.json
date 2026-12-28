@@ -1,0 +1,628 @@
+{
+  "id": "uk-nederzhavni-pensiini-fondy",
+  "name": "Недержавні пенсійні фонди України",
+  "title": "Недержавні пенсійні фонди України",
+  "description": "Перелік недержавних пенсійних фондів України: код ЄДРПОУ, місто та рік реєстрації, тип, чиста вартість активів.",
+  "category": "finance",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 63,
+  "columns": [
+    {
+      "key": "nazva_fondu",
+      "label": "Nazva Fondu",
+      "type": "string"
+    },
+    {
+      "key": "kod_edrpou",
+      "label": "Kod Edrpou",
+      "type": "number"
+    },
+    {
+      "key": "misto_reiestratsii",
+      "label": "Misto Reiestratsii",
+      "type": "string"
+    },
+    {
+      "key": "rik_reiestratsii",
+      "label": "Rik Reiestratsii",
+      "type": "number"
+    },
+    {
+      "key": "typ",
+      "label": "Typ",
+      "type": "string"
+    },
+    {
+      "key": "chysta_vartist_aktyviv_hrn",
+      "label": "Chysta Vartist Aktyviv Hrn",
+      "type": "string"
+    },
+    {
+      "key": "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn",
+      "label": "Chysta Vartist Odynytsi Pensiinykh Aktyviv Hrn",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nazva_fondu": "Європа",
+      "kod_edrpou": "26581709",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2004",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "41 539 882",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "2,68"
+    },
+    {
+      "nazva_fondu": "Соціальний стандарт",
+      "kod_edrpou": "33058272",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2004",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "62 161 140",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "4,97"
+    },
+    {
+      "nazva_fondu": "Пенсійний капітал",
+      "kod_edrpou": "33060150",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2004",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "2 994 850",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "2,31"
+    },
+    {
+      "nazva_fondu": "Довіра-Україна",
+      "kod_edrpou": "33060428",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2004",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "377 669",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "1,56"
+    },
+    {
+      "nazva_fondu": "Дністер",
+      "kod_edrpou": "33074085",
+      "misto_reiestratsii": "Львів",
+      "rik_reiestratsii": "2004",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "-",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "-"
+    },
+    {
+      "nazva_fondu": "Національний",
+      "kod_edrpou": "33100470",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2004",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "-",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "-"
+    },
+    {
+      "nazva_fondu": "Україна",
+      "kod_edrpou": "33105154",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2004",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "61 409 876",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "2,47"
+    },
+    {
+      "nazva_fondu": "ВСІ",
+      "kod_edrpou": "33105725",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2004",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "71 012 172",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "3,54"
+    },
+    {
+      "nazva_fondu": "Професійний пенсійний фонд незалежної галузевої професійної спілки енергетиків України",
+      "kod_edrpou": "33107539",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2004",
+      "typ": "П",
+      "chysta_vartist_aktyviv_hrn": "96 337 939",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "2,22"
+    },
+    {
+      "nazva_fondu": "Приватфонд",
+      "kod_edrpou": "33114991",
+      "misto_reiestratsii": "Дніпро",
+      "rik_reiestratsii": "2004",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "425 175 126",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "12,07"
+    },
+    {
+      "nazva_fondu": "Взаємодопомога",
+      "kod_edrpou": "33146316",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2004",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "7 723 967",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "1,09"
+    },
+    {
+      "nazva_fondu": "Прикарпаття",
+      "kod_edrpou": "33163504",
+      "misto_reiestratsii": "Івано-Франківськ",
+      "rik_reiestratsii": "2005",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "3 452 792",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "2,56"
+    },
+    {
+      "nazva_fondu": "Фармацевтичний",
+      "kod_edrpou": "33262460",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2005",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "219 257 952",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "4,49"
+    },
+    {
+      "nazva_fondu": "Український пенсійний капітал",
+      "kod_edrpou": "33308613",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2004",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "17 127 928",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "2,14"
+    },
+    {
+      "nazva_fondu": "Причетність",
+      "kod_edrpou": "33320710",
+      "misto_reiestratsii": "Краматорськ",
+      "rik_reiestratsii": "2004",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "22 762 100",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "1,74"
+    },
+    {
+      "nazva_fondu": "Надія",
+      "kod_edrpou": "33343518",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2005",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "3 859 941",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "1,97"
+    },
+    {
+      "nazva_fondu": "Золотий вік",
+      "kod_edrpou": "33391048",
+      "misto_reiestratsii": "Херсон",
+      "rik_reiestratsii": "2005",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "147 799",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "0,79"
+    },
+    {
+      "nazva_fondu": "Кремінь",
+      "kod_edrpou": "33403482",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2005",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "241 850",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "1,51"
+    },
+    {
+      "nazva_fondu": "Український пенсійний контракт",
+      "kod_edrpou": "33411524",
+      "misto_reiestratsii": "Харків",
+      "rik_reiestratsii": "2005",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "347 750",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "1,98"
+    },
+    {
+      "nazva_fondu": "Перший профспілковий",
+      "kod_edrpou": "33602063",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2005",
+      "typ": "П",
+      "chysta_vartist_aktyviv_hrn": "623 257",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "1,95"
+    },
+    {
+      "nazva_fondu": "Гірничо-металургійний професійний пенсійний фонд",
+      "kod_edrpou": "33612532",
+      "misto_reiestratsii": "Дніпро",
+      "rik_reiestratsii": "2005",
+      "typ": "П",
+      "chysta_vartist_aktyviv_hrn": "775 200",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "2,13"
+    },
+    {
+      "nazva_fondu": "Соціальні гарантії",
+      "kod_edrpou": "33617734",
+      "misto_reiestratsii": "Львів",
+      "rik_reiestratsii": "2005",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "-",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "-"
+    },
+    {
+      "nazva_fondu": "Недержавний корпоративний пенсійний фонд ВАТ «Укрексімбанк»",
+      "kod_edrpou": "33629394",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2005",
+      "typ": "К",
+      "chysta_vartist_aktyviv_hrn": "392 666 251",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "7,76"
+    },
+    {
+      "nazva_fondu": "Українська пенсійна фундація",
+      "kod_edrpou": "34001274",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2006",
+      "typ": "К",
+      "chysta_vartist_aktyviv_hrn": "133 130",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "2,58"
+    },
+    {
+      "nazva_fondu": "Фонд пенсійних заощаджень",
+      "kod_edrpou": "34004029",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2006",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "768 040",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "2,48"
+    },
+    {
+      "nazva_fondu": "Соціальна перспектива",
+      "kod_edrpou": "34077584",
+      "misto_reiestratsii": "Івано-Франківськ",
+      "rik_reiestratsii": "2006",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "50 052 120",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "4,31"
+    },
+    {
+      "nazva_fondu": "Династія",
+      "kod_edrpou": "34167520",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2006",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "205 789 360",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "6,72"
+    },
+    {
+      "nazva_fondu": "Українська пенсійна спілка",
+      "kod_edrpou": "34333343",
+      "misto_reiestratsii": "Харків",
+      "rik_reiestratsii": "2006",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "1 996 030",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "1,72"
+    },
+    {
+      "nazva_fondu": "Резерв Рівненщини",
+      "kod_edrpou": "34355367",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2006",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "7 055 367",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "3,99"
+    },
+    {
+      "nazva_fondu": "Ніка",
+      "kod_edrpou": "34414060",
+      "misto_reiestratsii": "Полтава",
+      "rik_reiestratsii": "2006",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "10 704 826",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "0,39"
+    },
+    {
+      "nazva_fondu": "Пенсійна опіка",
+      "kod_edrpou": "34456619",
+      "misto_reiestratsii": "Полтава",
+      "rik_reiestratsii": "2006",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "2 178 270",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "0,64"
+    },
+    {
+      "nazva_fondu": "Корпоративний недержавний пенсійний фонд ТПП України",
+      "kod_edrpou": "34619298",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2006",
+      "typ": "К",
+      "chysta_vartist_aktyviv_hrn": "3 726 400",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "0,22"
+    },
+    {
+      "nazva_fondu": "Емерит-Україна",
+      "kod_edrpou": "34729800",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2006",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "276 379 400",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "8,78"
+    },
+    {
+      "nazva_fondu": "Магістраль",
+      "kod_edrpou": "34832684",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2006",
+      "typ": "П",
+      "chysta_vartist_aktyviv_hrn": "68 480 000",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "4,16"
+    },
+    {
+      "nazva_fondu": "Корпоративний недержавний пенсійний фонд НБУ",
+      "kod_edrpou": "34880663",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2007",
+      "typ": "К",
+      "chysta_vartist_aktyviv_hrn": "2,079896589 × 10 9",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "6,68"
+    },
+    {
+      "nazva_fondu": "Столичний резерв",
+      "kod_edrpou": "34892607",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2007",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "5 981 578",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "3,58"
+    },
+    {
+      "nazva_fondu": "Фріфлайт",
+      "kod_edrpou": "34985916",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2007",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "35 027 326",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "0,90"
+    },
+    {
+      "nazva_fondu": "Шахтар",
+      "kod_edrpou": "35033265",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2007",
+      "typ": "П",
+      "chysta_vartist_aktyviv_hrn": "3 151 170",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "3,74"
+    },
+    {
+      "nazva_fondu": "Європейський вибір",
+      "kod_edrpou": "35141037",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2007",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "-",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "-"
+    },
+    {
+      "nazva_fondu": "Лаурус",
+      "kod_edrpou": "35234147",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2007",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "20 584 344",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "5,33"
+    },
+    {
+      "nazva_fondu": "Гарант-пенсія",
+      "kod_edrpou": "35274991",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2007",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "2 291 571",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "2,34"
+    },
+    {
+      "nazva_fondu": "Ініціатива",
+      "kod_edrpou": "35464353",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2007",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "144 790",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "1,27"
+    },
+    {
+      "nazva_fondu": "Український пенсійний фонд",
+      "kod_edrpou": "35532454",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2007",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "26 785 000",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "1,14"
+    },
+    {
+      "nazva_fondu": "Покрова",
+      "kod_edrpou": "35822572",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2008",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "6 991 540",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "3,30"
+    },
+    {
+      "nazva_fondu": "Турбота",
+      "kod_edrpou": "36124190",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2008",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "1 306 280",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "2,42"
+    },
+    {
+      "nazva_fondu": "Надійна перспектива",
+      "kod_edrpou": "36125875",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2008",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "7 921 670",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "3,22"
+    },
+    {
+      "nazva_fondu": "ОТП Пенсія",
+      "kod_edrpou": "36274196",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2008",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "486 530 000",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "7,19"
+    },
+    {
+      "nazva_fondu": "Джерело",
+      "kod_edrpou": "37900416",
+      "misto_reiestratsii": "Дніпро",
+      "rik_reiestratsii": "2011",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "-",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "-"
+    },
+    {
+      "nazva_fondu": "Всеукраїнський пенсійний фонд",
+      "kod_edrpou": "38356406",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2012",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "-",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "-"
+    },
+    {
+      "nazva_fondu": "Резерв",
+      "kod_edrpou": "41866193",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2018",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "-",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "-"
+    },
+    {
+      "nazva_fondu": "Гідне життя",
+      "kod_edrpou": "42992797",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2019",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "-",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "-"
+    },
+    {
+      "nazva_fondu": "Константа",
+      "kod_edrpou": "43193865",
+      "misto_reiestratsii": "Івано-Франківськ",
+      "rik_reiestratsii": "2019",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "-",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "-"
+    },
+    {
+      "nazva_fondu": "Перший накопичувальний",
+      "kod_edrpou": "41810177",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2017",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "-",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "-"
+    },
+    {
+      "nazva_fondu": "Золота осінь",
+      "kod_edrpou": "42802984",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2019",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "56 841 340",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "1,36"
+    },
+    {
+      "nazva_fondu": "Конкорд",
+      "kod_edrpou": "35573532",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2007",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "-",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "-"
+    },
+    {
+      "nazva_fondu": "Пенсійний фонд робітників морського транспорту",
+      "kod_edrpou": "34738490",
+      "misto_reiestratsii": "Одеса",
+      "rik_reiestratsii": "2006",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "-",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "-"
+    },
+    {
+      "nazva_fondu": "Арта",
+      "kod_edrpou": "33598424",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2005",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "32 231 650",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "4,53"
+    },
+    {
+      "nazva_fondu": "ВНПФ Українського союзу промисловців і підприємців",
+      "kod_edrpou": "34239060",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2006",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "-",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "-"
+    },
+    {
+      "nazva_fondu": "Соціальна підтримка",
+      "kod_edrpou": "34384775",
+      "misto_reiestratsii": "Донецьк",
+      "rik_reiestratsii": "2006",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "946 265",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "1,32"
+    },
+    {
+      "nazva_fondu": "Українська ощадна скарбниця",
+      "kod_edrpou": "34053275",
+      "misto_reiestratsii": "Донецьк",
+      "rik_reiestratsii": "2006",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "-",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "-"
+    },
+    {
+      "nazva_fondu": "Хлібний",
+      "kod_edrpou": "33404451",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2005",
+      "typ": "П",
+      "chysta_vartist_aktyviv_hrn": "-",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "-"
+    },
+    {
+      "nazva_fondu": "Стирол",
+      "kod_edrpou": "32781832",
+      "misto_reiestratsii": "Горлівка",
+      "rik_reiestratsii": "2004",
+      "typ": "К",
+      "chysta_vartist_aktyviv_hrn": "-",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "-"
+    },
+    {
+      "nazva_fondu": "ІФД Капіталъ",
+      "kod_edrpou": "33105856",
+      "misto_reiestratsii": "Київ",
+      "rik_reiestratsii": "2004",
+      "typ": "В",
+      "chysta_vartist_aktyviv_hrn": "-",
+      "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn": "-"
+    }
+  ],
+  "meta": {
+    "title": "Недержавні пенсійні фонди України - Free Download",
+    "description": "Перелік недержавних пенсійних фондів України: код ЄДРПОУ, місто та рік реєстрації, тип, чиста вартість активів. Contains 63 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Недержавні пенсійні фонди України | ListBase",
+    "seo_description": "Download Недержавні пенсійні фонди України — 63 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 63 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

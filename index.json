@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-27T02:18:46.729Z",
-  "total_datasets": 600,
-  "total_records": 489560,
+  "generated": "2026-12-28T02:12:50.533Z",
+  "total_datasets": 601,
+  "total_records": 489623,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 30
+      "dataset_count": 31
     },
     {
       "id": "food",
@@ -3506,6 +3506,34 @@
         "xlsx": {
           "name": "uk-mykolaiv-banky_UK.xlsx",
           "size": 7082
+        }
+      }
+    },
+    {
+      "id": "uk-nederzhavni-pensiini-fondy",
+      "name": "Недержавні пенсійні фонди України",
+      "category": "finance",
+      "record_count": 63,
+      "columns": [
+        "nazva_fondu",
+        "kod_edrpou",
+        "misto_reiestratsii",
+        "rik_reiestratsii",
+        "typ",
+        "chysta_vartist_aktyviv_hrn",
+        "chysta_vartist_odynytsi_pensiinykh_aktyviv_hrn"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 21659,
+      "files": {
+        "csv": {
+          "name": "uk-nederzhavni-pensiini-fondy_UK.csv",
+          "size": 5868
+        },
+        "xlsx": {
+          "name": "uk-nederzhavni-pensiini-fondy_UK.xlsx",
+          "size": 10710
         }
       }
     },
