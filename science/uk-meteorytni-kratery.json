@@ -1,0 +1,112 @@
+{
+  "id": "uk-meteorytni-kratery",
+  "name": "Метеоритні кратери України",
+  "title": "Метеоритні кратери України",
+  "description": "Метеоритні кратери (астроблеми) на території України: область, діаметр, вік та координати.",
+  "category": "science",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 7,
+  "columns": [
+    {
+      "key": "nomer",
+      "label": "Nomer",
+      "type": "number"
+    },
+    {
+      "key": "nazva",
+      "label": "Nazva",
+      "type": "string"
+    },
+    {
+      "key": "oblast",
+      "label": "Oblast",
+      "type": "string"
+    },
+    {
+      "key": "diametr_km",
+      "label": "Diametr Km",
+      "type": "number"
+    },
+    {
+      "key": "vik_mln_rokiv",
+      "label": "Vik Mln Rokiv",
+      "type": "number"
+    },
+    {
+      "key": "koordynaty",
+      "label": "Koordynaty",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nomer": "1",
+      "nazva": "Бовтиська западина",
+      "oblast": "Кіровоградська область",
+      "diametr_km": "25",
+      "vik_mln_rokiv": "65",
+      "koordynaty": "48°54′ пн. ш. 32°15′ сх. д."
+    },
+    {
+      "nomer": "2",
+      "nazva": "Західна структура (Білилівська астроблема)",
+      "oblast": "Житомирська область",
+      "diametr_km": "6,2",
+      "vik_mln_rokiv": "166±10",
+      "koordynaty": "49°40′08″ пн. ш. 29°00′49″ сх. д."
+    },
+    {
+      "nomer": "3",
+      "nazva": "Зеленогайський кратер",
+      "oblast": "Кіровоградська область",
+      "diametr_km": "2,5",
+      "vik_mln_rokiv": "120",
+      "koordynaty": "48°53′ пн. ш. 32°48′ сх. д."
+    },
+    {
+      "nomer": "4",
+      "nazva": "Іллінецький кратер",
+      "oblast": "Вінницька область",
+      "diametr_km": "4,5",
+      "vik_mln_rokiv": "~400",
+      "koordynaty": "49°07′ пн. ш. 29°06′ сх. д."
+    },
+    {
+      "nomer": "5",
+      "nazva": "Оболонський кратер",
+      "oblast": "Полтавська область",
+      "diametr_km": "20",
+      "vik_mln_rokiv": "169±7",
+      "koordynaty": "49°35′ пн. ш. 32°55′ сх. д."
+    },
+    {
+      "nomer": "6",
+      "nazva": "Ротмістрівський кратер",
+      "oblast": "Черкаська область",
+      "diametr_km": "2,7",
+      "vik_mln_rokiv": "140",
+      "koordynaty": "49°08′50″ пн. ш. 31°42′30″ сх. д."
+    },
+    {
+      "nomer": "7",
+      "nazva": "Тернівський кратер",
+      "oblast": "Дніпропетровська область",
+      "diametr_km": "12",
+      "vik_mln_rokiv": "280",
+      "koordynaty": "48°08′ пн. ш. 33°31′ сх. д."
+    }
+  ],
+  "meta": {
+    "title": "Метеоритні кратери України - Free Download",
+    "description": "Метеоритні кратери (астроблеми) на території України: область, діаметр, вік та координати. Contains 7 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Метеоритні кратери України | ListBase",
+    "seo_description": "Download Метеоритні кратери України — 7 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 7 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

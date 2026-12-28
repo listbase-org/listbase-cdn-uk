@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-28T02:12:50.533Z",
-  "total_datasets": 601,
-  "total_records": 489623,
+  "generated": "2026-12-28T02:13:00.110Z",
+  "total_datasets": 602,
+  "total_records": 489630,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -13428,6 +13428,33 @@
         "xlsx": {
           "name": "uk-kosmonavty-poviazani-z-ukrainoiu_UK.xlsx",
           "size": 11127
+        }
+      }
+    },
+    {
+      "id": "uk-meteorytni-kratery",
+      "name": "Метеоритні кратери України",
+      "category": "science",
+      "record_count": 7,
+      "columns": [
+        "nomer",
+        "nazva",
+        "oblast",
+        "diametr_km",
+        "vik_mln_rokiv",
+        "koordynaty"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3693,
+      "files": {
+        "csv": {
+          "name": "uk-meteorytni-kratery_UK.csv",
+          "size": 1115
+        },
+        "xlsx": {
+          "name": "uk-meteorytni-kratery_UK.xlsx",
+          "size": 7418
         }
       }
     },
