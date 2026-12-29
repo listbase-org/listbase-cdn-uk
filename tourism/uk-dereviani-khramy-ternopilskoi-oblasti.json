@@ -1,0 +1,1896 @@
+{
+  "id": "uk-dereviani-khramy-ternopilskoi-oblasti",
+  "name": "Дерев'яні храми Тернопільської області",
+  "title": "Дерев'яні храми Тернопільської області",
+  "description": "Перелік дерев'яних храмів Тернопільської області із зазначенням населеного пункту, району та років спорудження і реставрації.",
+  "category": "tourism",
+  "source": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%27%D1%8F%D0%BD%D0%B8%D1%85_%D1%85%D1%80%D0%B0%D0%BC%D1%96%D0%B2_%D0%A2%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%96",
+  "source_url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%27%D1%8F%D0%BD%D0%B8%D1%85_%D1%85%D1%80%D0%B0%D0%BC%D1%96%D0%B2_%D0%A2%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%96",
+  "updated": "2026-12",
+  "record_count": 230,
+  "columns": [
+    {
+      "key": "settlement",
+      "label": "Settlement",
+      "type": "string"
+    },
+    {
+      "key": "district",
+      "label": "District",
+      "type": "string"
+    },
+    {
+      "key": "church_name",
+      "label": "Church Name",
+      "type": "string"
+    },
+    {
+      "key": "year_built",
+      "label": "Year Built",
+      "type": "number"
+    },
+    {
+      "key": "year_restored",
+      "label": "Year Restored",
+      "type": "number"
+    },
+    {
+      "key": "denomination",
+      "label": "Denomination",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "settlement": "Бережани",
+      "district": "Бережанський район",
+      "church_name": "святого Миколая",
+      "year_built": "1691",
+      "year_restored": "1827",
+      "denomination": ""
+    },
+    {
+      "settlement": "Волощина",
+      "district": "Бережанський район",
+      "church_name": "святої Параскеви",
+      "year_built": "1826",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Жуків",
+      "district": "Бережанський район",
+      "church_name": "Святого апостола Івана Богослова",
+      "year_built": "1803",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Надрічне",
+      "district": "Бережанський район",
+      "church_name": "Святого Священномученика Йосафата",
+      "year_built": "1777, привезена з Рогатина",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Пліхів",
+      "district": "Бережанський район",
+      "church_name": "Воздвиження Чесного Хреста Господнього",
+      "year_built": "1742",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Поручин",
+      "district": "Бережанський район",
+      "church_name": "Святої преподобної Параскеви Сербської",
+      "year_built": "1385—1410",
+      "year_restored": "1728",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Рекшин",
+      "district": "Бережанський район",
+      "church_name": "Преображення Господнього",
+      "year_built": "1733",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Слов'ятин",
+      "district": "Бережанський район",
+      "church_name": "Перенесення мощей святого Миколая",
+      "year_built": "1714",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Урмань",
+      "district": "Бережанський район",
+      "church_name": "Святих верховних апостолів Петра і Павла",
+      "year_built": "1688",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Висічка",
+      "district": "Борщівський район",
+      "church_name": "святого Миколая",
+      "year_built": "1763",
+      "year_restored": "1954",
+      "denomination": ""
+    },
+    {
+      "settlement": "Вовківці",
+      "district": "Борщівський район",
+      "church_name": "Казальниця",
+      "year_built": "1780",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Дубівка",
+      "district": "Борщівський район",
+      "church_name": "Преподобного Семиона Стовпника",
+      "year_built": "1905, привезена з села Цигани Борщівського району",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Іване-Пусте",
+      "district": "Борщівський район",
+      "church_name": "Святого апостола Івана Богослова",
+      "year_built": "1763",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Кривче",
+      "district": "Борщівський район",
+      "church_name": "Вознесіння Господнього",
+      "year_built": "1760",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Сапогів",
+      "district": "Борщівський район",
+      "church_name": "святого Миколая",
+      "year_built": "1777",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Верб'ятин",
+      "district": "Бучацький район",
+      "church_name": "чуда святого Архістратига Михаїла",
+      "year_built": "1889",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Губин",
+      "district": "Бучацький район",
+      "church_name": "Усікновення голови святого Івана Хрестителя",
+      "year_built": "1849",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Помірці",
+      "district": "Бучацький район",
+      "church_name": "Пресвятої Тройці",
+      "year_built": "1898",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Сокілець",
+      "district": "Бучацький район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1635: збудували монахи",
+      "year_restored": "",
+      "denomination": "ПЦУ"
+    },
+    {
+      "settlement": "Трибухівці",
+      "district": "Бучацький район",
+      "church_name": "Благовіщення Пресвятої Богородиці",
+      "year_built": "16-17 століття",
+      "year_restored": "",
+      "denomination": "УПЦ МП"
+    },
+    {
+      "settlement": "Цвітова",
+      "district": "Бучацький район",
+      "church_name": "Введення в Храм Пресвятої Богородиці",
+      "year_built": "1888",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Верхівці",
+      "district": "Гусятинський район",
+      "church_name": "Різдва Пресвятої Діви Марії",
+      "year_built": "1888",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Волиця",
+      "district": "Гусятинський район",
+      "church_name": "святої Анни",
+      "year_built": "1750",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Козина",
+      "district": "Гусятинський район",
+      "church_name": "Святої великомучениці Параскеви",
+      "year_built": "XVII ст.",
+      "year_restored": "1864, 1994",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Копичинці",
+      "district": "Гусятинський район",
+      "church_name": "Воздвиження Чесного Хреста Господнього",
+      "year_built": "1630",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Крогулець",
+      "district": "Гусятинський район",
+      "church_name": "Святої великомучениці Параскеви П'ятниці",
+      "year_built": "XVIII ст.",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Майдан",
+      "district": "Гусятинський район",
+      "church_name": "Пресвятої Трійці",
+      "year_built": "1927, перевезена зі с. Скородинці",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Оришківці",
+      "district": "Гусятинський район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1748",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Блищанка",
+      "district": "Заліщицький район",
+      "church_name": "Святого апостола Івана Богослова",
+      "year_built": "1867",
+      "year_restored": "1996",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Зелений Гай",
+      "district": "Заліщицький район",
+      "church_name": "святої Параскеви",
+      "year_built": "1784",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Кошилівці",
+      "district": "Заліщицький район",
+      "church_name": "Успіння Пресвятої Богородиці",
+      "year_built": "1564",
+      "year_restored": "1849",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Кулаківці",
+      "district": "Заліщицький район",
+      "church_name": "Святого великомученика Димитрія",
+      "year_built": "1862",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Солоне",
+      "district": "Заліщицький район",
+      "church_name": "Пресвятої Тройці",
+      "year_built": "1860",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Бодаки",
+      "district": "Збаразький район",
+      "church_name": "святого Миколая",
+      "year_built": "1900",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Болязуби",
+      "district": "Збаразький район",
+      "church_name": "Святої Тройці",
+      "year_built": "1907",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Бутин",
+      "district": "Збаразький район",
+      "church_name": "святого Архангела Михаїла",
+      "year_built": "1880",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Великі Вікнини",
+      "district": "Збаразький район",
+      "church_name": "святого Юрія",
+      "year_built": "1741",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Вишнівець",
+      "district": "Збаразький район",
+      "church_name": "Святої Тройці",
+      "year_built": "1726",
+      "year_restored": "1768, 1840",
+      "denomination": ""
+    },
+    {
+      "settlement": "Дзвиняча",
+      "district": "Збаразький район",
+      "church_name": "Воздвиження Чесного Хреста",
+      "year_built": "1888",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Залісці",
+      "district": "Збаразький район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1901",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Заруддя",
+      "district": "Збаразький район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "1874",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Киданці",
+      "district": "Збаразький район",
+      "church_name": "Святого Димитрія",
+      "year_built": "16 століття",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Колодне",
+      "district": "Збаразький район",
+      "church_name": "Святого Архістратига Михаїла",
+      "year_built": "1575",
+      "year_restored": "1991",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Котюжини",
+      "district": "Збаразький район",
+      "church_name": "святого Великомученика Степана",
+      "year_built": "1930",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Лози",
+      "district": "Збаразький район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1898",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Мишківці",
+      "district": "Збаразький район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "1905",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Мусорівці",
+      "district": "Збаразький район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1725",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Раковець",
+      "district": "Збаразький район",
+      "church_name": "Святої Тройці",
+      "year_built": "1870",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Старий Вишнівець",
+      "district": "Збаразький район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "1845",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Чагарі-Збаразькі",
+      "district": "Збаразький район",
+      "church_name": "Святого Юрія",
+      "year_built": "1895",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Чеснівський Раковець",
+      "district": "Збаразький район",
+      "church_name": "Воздвиження Чесного Хреста Господнього",
+      "year_built": "1860",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Беримівці",
+      "district": "Зборівський район",
+      "church_name": "святого Великомученика Євстафія",
+      "year_built": "1924",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Бзовиця",
+      "district": "Зборівський район",
+      "church_name": "Успіння Пресвятої Богородиці",
+      "year_built": "1701",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Вірлів",
+      "district": "Зборівський район",
+      "church_name": "святого Архангела Михаїла",
+      "year_built": "1927",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Вовчківці",
+      "district": "Зборівський район",
+      "church_name": "Святого Димитрія",
+      "year_built": "1724, ХХ ст.",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Годів",
+      "district": "Зборівський район",
+      "church_name": "Святого архістратига Михаїла",
+      "year_built": "1928",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Данилівці",
+      "district": "Зборівський район",
+      "church_name": "Святого архістратига Михаїла",
+      "year_built": "1715",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Жуківці",
+      "district": "Зборівський район",
+      "church_name": "Святої Параскеви П'ятниці",
+      "year_built": "побудована 1741, у 1908 перенесена",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Зборів",
+      "district": "Зборівський район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Йосипівка",
+      "district": "Зборівський район",
+      "church_name": "Пресвятої Трійці",
+      "year_built": "1936",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Калинівка",
+      "district": "Зборівський район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1927",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Кальне",
+      "district": "Зборівський район",
+      "church_name": "Воскресіння Христового",
+      "year_built": "1811",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Кокутківці",
+      "district": "Зборівський район",
+      "church_name": "Собору Івана Хрестителя",
+      "year_built": "1883",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Красна",
+      "district": "Зборівський район",
+      "church_name": "Святих чудотворців і безсрібників Косми та Дам'яна",
+      "year_built": "1841",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Кудинівці",
+      "district": "Зборівський район",
+      "church_name": "Воскресіння Господнього",
+      "year_built": "1947",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Курівці",
+      "district": "Зборівський район",
+      "church_name": "Вознесіння Господнього",
+      "year_built": "1750",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Нетерпинці",
+      "district": "Зборівський район",
+      "church_name": "Вознесіння Господнього",
+      "year_built": "1877",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Носівці",
+      "district": "Зборівський район",
+      "church_name": "Воздвиження Чесного Хреста Господнього",
+      "year_built": "1736",
+      "year_restored": "2008",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Перепельники",
+      "district": "Зборівський район",
+      "church_name": "Святих чудотворців і безсрібників Косми і Дам'яна",
+      "year_built": "1854",
+      "year_restored": "1885",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Підгайчики",
+      "district": "Зборівський район",
+      "church_name": "Святого Миколая",
+      "year_built": "1737, перенесена зі с. Тустоголови",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Плісняки",
+      "district": "Зборівський район",
+      "church_name": "Перенесення мощей святого Миколая",
+      "year_built": "1910",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Присівці",
+      "district": "Зборівський район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "19 століття",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Розгадів",
+      "district": "Зборівський район",
+      "church_name": "Святої Параскеви",
+      "year_built": "1911",
+      "year_restored": "1911",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Серетець",
+      "district": "Зборівський район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "1750",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Сировари",
+      "district": "Зборівський район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "1770",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Славна",
+      "district": "Зборівський район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1790",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Цебрів",
+      "district": "Зборівський район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1892, привезена із Закарпаття",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Чистопади",
+      "district": "Зборівський район",
+      "church_name": "Святого Архістратига Михаїла",
+      "year_built": "1701",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Велика Плавуча",
+      "district": "Козівський район",
+      "church_name": "Перенесення мощей Святого Миколая",
+      "year_built": "1750",
+      "year_restored": "1977",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Вибудів",
+      "district": "Козівський район",
+      "church_name": "Ризоположеня Богородиці",
+      "year_built": "1751",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Глинна",
+      "district": "Козівський район",
+      "church_name": "Святого архістратига Михаїла",
+      "year_built": "1852",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Кальне",
+      "district": "Козівський район",
+      "church_name": "Святого Миколая",
+      "year_built": "1720",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Козівка",
+      "district": "Козівський район",
+      "church_name": "Різдва Христового",
+      "year_built": "1776",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Конюхи",
+      "district": "Козівський район",
+      "church_name": "Зіслання Святого Духа",
+      "year_built": "1607",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Мала Плавуча",
+      "district": "Козівський район",
+      "church_name": "Святих верховних апостолів Петра і Павла",
+      "year_built": "1878",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Плотича",
+      "district": "Козівський район",
+      "church_name": "Стрітення Господнього",
+      "year_built": "ХІХ ст.",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Хоростець",
+      "district": "Козівський район",
+      "church_name": "Святого архістратига Михаїла",
+      "year_built": "1918",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Ценів",
+      "district": "Козівський район",
+      "church_name": "Святого архістратига Михаїла",
+      "year_built": "1761",
+      "year_restored": "1873 і 1972",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Щепанів",
+      "district": "Козівський район",
+      "church_name": "Введення в храм Богородиці",
+      "year_built": "1638",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Бакоти",
+      "district": "Кременецький район",
+      "church_name": "Собору Пресвятої Богородиці",
+      "year_built": "1913",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Башуки",
+      "district": "Кременецький район",
+      "church_name": "Дзвіниця Михайлівської церкви",
+      "year_built": "XVIII ст.",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Борщівка",
+      "district": "Кременецький район",
+      "church_name": "апостола і євангеліста Іоанна Богослова",
+      "year_built": "1753",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Будки",
+      "district": "Кременецький район",
+      "church_name": "Симеона Стовпника",
+      "year_built": "1907",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Велика Горянка",
+      "district": "Кременецький район",
+      "church_name": "Воскресіння Господнього",
+      "year_built": "1866",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Великі Бережці",
+      "district": "Кременецький район",
+      "church_name": "",
+      "year_built": "1918",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Гаї",
+      "district": "Кременецький район",
+      "church_name": "святого Михаїла",
+      "year_built": "1922",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Горинка",
+      "district": "Кременецький район",
+      "church_name": "Святого преподобного Іова Почаївського",
+      "year_built": "1887",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Града",
+      "district": "Кременецький район",
+      "church_name": "",
+      "year_built": "",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Двірець",
+      "district": "Кременецький район",
+      "church_name": "святого Архістратига Михаїла",
+      "year_built": "1931",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Іванківці",
+      "district": "Кременецький район",
+      "church_name": "",
+      "year_built": "",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Катеринівка (згоріла 11 березня 2025",
+      "district": "Кременецький район",
+      "church_name": "святого Юрія Переможця",
+      "year_built": "1930",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Кімната",
+      "district": "Кременецький район",
+      "church_name": "Івана Богослова.",
+      "year_built": "",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Комарівка",
+      "district": "Кременецький район",
+      "church_name": "Вознесіння Господнього",
+      "year_built": "1789",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Кременець",
+      "district": "Кременецький район",
+      "church_name": "Воздвиження Чесного Хреста Господнього",
+      "year_built": "1889",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Крутнів",
+      "district": "Кременецький район",
+      "church_name": "Пресвятої Богородиці",
+      "year_built": "1770",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Куликів",
+      "district": "Кременецький район",
+      "church_name": "святої Покрови",
+      "year_built": "1742",
+      "year_restored": "1918, 20??",
+      "denomination": ""
+    },
+    {
+      "settlement": "Кушлин",
+      "district": "Кременецький район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1887",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Новий Олексинець",
+      "district": "Кременецький район",
+      "church_name": "Воздвиження Чесного Хреста Господнього",
+      "year_built": "1846",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Очеретне",
+      "district": "Кременецький район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "1912",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Попівці",
+      "district": "Кременецький район",
+      "church_name": "святого Миколая",
+      "year_built": "",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Ридомиль",
+      "district": "Кременецький район",
+      "church_name": "святої Параскеви",
+      "year_built": "1730",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Рудка",
+      "district": "Кременецький район",
+      "church_name": "Святих великомучеників і безсрібників Косми і Даміана",
+      "year_built": "1847",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Старий Олексинець",
+      "district": "Кременецький район",
+      "church_name": "Святого апостола Андрія Первозванного",
+      "year_built": "1938",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Старий Почаїв",
+      "district": "Кременецький район",
+      "church_name": "Покрови Божої Матері",
+      "year_built": "1643",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Старий Тараж",
+      "district": "Кременецький район",
+      "church_name": "Введення в храм Пречистої Діви Марії",
+      "year_built": "1938",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Устечко",
+      "district": "Кременецький район",
+      "church_name": "Святого Архістратига Михаїла",
+      "year_built": "1862",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Хотівка",
+      "district": "Кременецький район",
+      "church_name": "Успіння Пресвятої Богородиці",
+      "year_built": "1764",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Хотовиця",
+      "district": "Кременецький район",
+      "church_name": "Кузьми і Дем'яна",
+      "year_built": "19 століття",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Бережанка",
+      "district": "Лановецький район",
+      "church_name": "святого Юрія",
+      "year_built": "XVIII ст.",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Борсуки",
+      "district": "Лановецький район",
+      "church_name": "Святителя Миколая Чудотворця",
+      "year_built": "1892",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Борщівка",
+      "district": "Лановецький район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "1894",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Буглів",
+      "district": "Лановецький район",
+      "church_name": "святого Михаїла",
+      "year_built": "1892",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Ванжулів",
+      "district": "Лановецький район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "1750",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Велика Білка",
+      "district": "Лановецький район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "1778",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Верещаки",
+      "district": "Лановецький район",
+      "church_name": "Казанської ікони Божої Матері",
+      "year_built": "1867",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Влащинці",
+      "district": "Лановецький район",
+      "church_name": "Святого Архістратига Михаїла",
+      "year_built": "1779",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Грибова",
+      "district": "Лановецький район",
+      "church_name": "Святого Архістратига Михаїла",
+      "year_built": "1762",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Гриньки",
+      "district": "Лановецький район",
+      "church_name": "Святого великомученика Димитрія Солунського",
+      "year_built": "1866",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Загірці",
+      "district": "Лановецький район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "1876",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Іванківці",
+      "district": "Лановецький район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1741",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Козачки",
+      "district": "Лановецький район",
+      "church_name": "Святителя Димитрія Ростовського",
+      "year_built": "1873",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Кутиска",
+      "district": "Лановецький район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "1874",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Люлинці",
+      "district": "Лановецький район",
+      "church_name": "святого Архістратига Михаїла",
+      "year_built": "1892",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Мала Білка",
+      "district": "Лановецький район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "1778",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Малі Кусківці",
+      "district": "Лановецький район",
+      "church_name": "святої Параскевії",
+      "year_built": "1907",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Маневе",
+      "district": "Лановецький район",
+      "church_name": "святого Миколая",
+      "year_built": "1930-ті",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Молотків",
+      "district": "Лановецький район",
+      "church_name": "Святого великомученика Юрія Переможця",
+      "year_built": "1784",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Москалівка",
+      "district": "Лановецький район",
+      "church_name": "Святого великомученика Димитрія Солунського",
+      "year_built": "1892",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Нападівка",
+      "district": "Лановецький район",
+      "church_name": "Казанської ікони Божої Матері",
+      "year_built": "1742",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Оришківці",
+      "district": "Лановецький район",
+      "church_name": "Воздвиження Чесного Хреста Господнього",
+      "year_built": "19 століття",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Передмірка",
+      "district": "Лановецький район",
+      "church_name": "Святої великомучениці Параскеви П'ятниці",
+      "year_built": "1744",
+      "year_restored": "1855",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Печірна",
+      "district": "Лановецький район",
+      "church_name": "Святителя Миколая Чудотворця",
+      "year_built": "1759",
+      "year_restored": "1868",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Плиска",
+      "district": "Лановецький район",
+      "church_name": "Воздвиження Чесного Хреста Господнього",
+      "year_built": "1750",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Синівці",
+      "district": "Лановецький район",
+      "church_name": "Успіння Пресвятої Богородиці",
+      "year_built": "1869",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Татаринці",
+      "district": "Лановецький район",
+      "church_name": "Святої Тройці",
+      "year_built": "18 століття",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Чайчинці",
+      "district": "Лановецький район",
+      "church_name": "Воздвиження Чесного Хреста Господнього",
+      "year_built": "18 століття",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Шушківці",
+      "district": "Лановецький район",
+      "church_name": "Успіння Пресвятої Богородиці",
+      "year_built": "1912",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Юськівці",
+      "district": "Лановецький район",
+      "church_name": "Вознесіння Господнього",
+      "year_built": "1620, 1760 перевезена з Кременця",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Високе",
+      "district": "Монастириський район",
+      "church_name": "Святого Василія Великого",
+      "year_built": "1925",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Вістря",
+      "district": "Монастириський район",
+      "church_name": "Воскресіння Христового",
+      "year_built": "1754",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Горигляди",
+      "district": "Монастириський район",
+      "church_name": "Святого Онуфрія",
+      "year_built": "1820",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Горішня Слобідка",
+      "district": "Монастириський район",
+      "church_name": "Святого Теодосія Печерського",
+      "year_built": "1918",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Горожанка",
+      "district": "Монастириський район",
+      "church_name": "Успіння Пресвятої Богородиці",
+      "year_built": "1792",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Гранітне",
+      "district": "Монастириський район",
+      "church_name": "святого Димитрія",
+      "year_built": "1855",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Григорів",
+      "district": "Монастириський район",
+      "church_name": "Собору Пресвятої Богородиці",
+      "year_built": "1865",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Заставці",
+      "district": "Монастириський район",
+      "church_name": "Собору Пресвятої Діви Марії",
+      "year_built": "1890",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Коржова",
+      "district": "Монастириський район",
+      "church_name": "святого Архангела Михаїла",
+      "year_built": "1880",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Коропець",
+      "district": "Монастириський район",
+      "church_name": "Успіння Пресвятої Богородиці",
+      "year_built": "1795",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Лазарівка",
+      "district": "Монастириський район",
+      "church_name": "Перенесення мощей святого Миколая",
+      "year_built": "1812",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Лука",
+      "district": "Монастириський район",
+      "church_name": "Перенесення мощей святого Миколая",
+      "year_built": "1926",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Лядське",
+      "district": "Монастириський район",
+      "church_name": "Успіння Пресвятої Богородиці",
+      "year_built": "1781",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Межигр'я",
+      "district": "Монастириський район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1865",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Монастириська",
+      "district": "Монастириський район",
+      "church_name": "Введення в храм Пресвятої Богородиці",
+      "year_built": "1871",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Нова Гута",
+      "district": "Монастириський район",
+      "church_name": "Святого архістратига Михаїла",
+      "year_built": "1881",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Підлісне",
+      "district": "Монастириський район",
+      "church_name": "Святого апостола Івана Богослова",
+      "year_built": "1872",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Рідколісся",
+      "district": "Монастириський район",
+      "church_name": "Святого великомученика Димитрія",
+      "year_built": "1864",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Тростянці",
+      "district": "Монастириський район",
+      "church_name": "Пресвятої Тройці",
+      "year_built": "1912",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Чехів",
+      "district": "Монастириський район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1885",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Яргорів",
+      "district": "Монастириський район",
+      "church_name": "Успіння Пресвятої Богородиці",
+      "year_built": "1928",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Галущинці",
+      "district": "Підволочиський район",
+      "church_name": "Святого Миколая",
+      "year_built": "1754",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Голотки",
+      "district": "Підволочиський район",
+      "church_name": "Святої Тройці",
+      "year_built": "1784",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Козярі",
+      "district": "Підволочиський район",
+      "church_name": "Святого Димитрія",
+      "year_built": "1645",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Медин",
+      "district": "Підволочиський район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1862",
+      "year_restored": "",
+      "denomination": "УПЦ КП/УГКЦ"
+    },
+    {
+      "settlement": "Скорики",
+      "district": "Підволочиський район",
+      "church_name": "Святого апостола Івана Богослова",
+      "year_built": "1695",
+      "year_restored": "1991",
+      "denomination": "УПЦ КП/УГКЦ"
+    },
+    {
+      "settlement": "Щаснівка",
+      "district": "Підволочиський район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "1900",
+      "year_restored": "1989",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Боків",
+      "district": "Підгаєцький район",
+      "church_name": "Святого Миколая",
+      "year_built": "1714",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Галич",
+      "district": "Підгаєцький район",
+      "church_name": "Преображення Господнього",
+      "year_built": "1772",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Мозолівка",
+      "district": "Підгаєцький район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1888",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Мужилів",
+      "district": "Підгаєцький район",
+      "church_name": "Святого Василія Великого",
+      "year_built": "",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Новосілка",
+      "district": "Підгаєцький район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "1751",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Рудники",
+      "district": "Підгаєцький район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1685",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Сільце",
+      "district": "Підгаєцький район",
+      "church_name": "Святих апостолів Петра і Павла",
+      "year_built": "1941",
+      "year_restored": "",
+      "denomination": "УПЦ КП/УГКЦ"
+    },
+    {
+      "settlement": "Старе Місто",
+      "district": "Підгаєцький район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1854",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Угринів",
+      "district": "Підгаєцький район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1936",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Шумляни",
+      "district": "Підгаєцький район",
+      "church_name": "Святих мучеників Бориса і Гліба",
+      "year_built": "1701",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Гвардійське",
+      "district": "Теребовлянський район",
+      "church_name": "Усікновення голови Івана Хрестителя",
+      "year_built": "1888",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Деренівка",
+      "district": "Теребовлянський район",
+      "church_name": "Воскресіння Христового",
+      "year_built": "1672",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Довге",
+      "district": "Теребовлянський район",
+      "church_name": "Святого апостола Івана Богослова",
+      "year_built": "1704",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Зарваниця",
+      "district": "Теребовлянський район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "2002",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Млиниська",
+      "district": "Теребовлянський район",
+      "church_name": "Введення",
+      "year_built": "XVIII ст.",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Велика Березовиця",
+      "district": "Тернопіль",
+      "church_name": "Новомучеників українського народу",
+      "year_built": "2015",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Тернопіль",
+      "district": "Тернопіль",
+      "church_name": "Зарваницької Божої Матері",
+      "year_built": "2008",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Тернопіль",
+      "district": "Тернопіль",
+      "church_name": "Вознесіння Господнього",
+      "year_built": "",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Тернопіль",
+      "district": "Тернопіль",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Йосипівка",
+      "district": "Тернопільський район",
+      "church_name": "Святих апостолів Петра і Павла",
+      "year_built": "1696, в 1910 перенесена з села Розгадів",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Заболотівка",
+      "district": "Чортківський район",
+      "church_name": "Пресвятої Тройці",
+      "year_built": "1584",
+      "year_restored": "у 1646 і 1674 рр. добудована, 1890 — реставрована",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Зелена",
+      "district": "Чортківський район",
+      "church_name": "Святого апостола Івана Богослова",
+      "year_built": "1725",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Мухавка",
+      "district": "Чортківський район",
+      "church_name": "Святої Параскеви Терновської",
+      "year_built": "1860",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Нагірянка",
+      "district": "Чортківський район",
+      "church_name": "Успіння Пресвятої Богородиці",
+      "year_built": "1672 Привезена із Карпат",
+      "year_restored": "1782 перебудована, 1989",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Стара Ягільниця",
+      "district": "Чортківський район",
+      "church_name": "Введення в храм Пресвятої Діви Марії",
+      "year_built": "1794",
+      "year_restored": "1989 р. — відбудована, реконстр. у 2011 р.",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Черкавщина",
+      "district": "Чортківський район",
+      "church_name": "Успіння Пресвятої Богородиці",
+      "year_built": "1936",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Чорнокінецька Воля",
+      "district": "Чортківський район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "1763",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Чортків",
+      "district": "Чортківський район",
+      "church_name": "Вознесіння Господнього",
+      "year_built": "1630",
+      "year_restored": "відбудована 1717, реставрована 1997",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Чортків",
+      "district": "Чортківський район",
+      "church_name": "Успіння Пресвятої Богородиці",
+      "year_built": "1583",
+      "year_restored": "",
+      "denomination": "ПЦУ"
+    },
+    {
+      "settlement": "Швайківці",
+      "district": "Чортківський район",
+      "church_name": "Воздвиження Чесного Хреста Господнього",
+      "year_built": "1734",
+      "year_restored": "",
+      "denomination": "УГКЦ"
+    },
+    {
+      "settlement": "Андрушівка",
+      "district": "Шумський район",
+      "church_name": "святого Миколая",
+      "year_built": "1895",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Андрушівка",
+      "district": "Шумський район",
+      "church_name": "Дім молитви ХВЄ",
+      "year_built": "1935",
+      "year_restored": "",
+      "denomination": "ХВЄ"
+    },
+    {
+      "settlement": "Башківці",
+      "district": "Шумський район",
+      "church_name": "святого Михаїла",
+      "year_built": "1635",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Бриків",
+      "district": "Шумський район",
+      "church_name": "святого Георгія Побідоносця",
+      "year_built": "1800",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Великі Дедеркали",
+      "district": "Шумський район",
+      "church_name": "Святого Вознесіння",
+      "year_built": "1935",
+      "year_restored": "",
+      "denomination": "УПЦ МП"
+    },
+    {
+      "settlement": "Великі Загайці",
+      "district": "Шумський район",
+      "church_name": "",
+      "year_built": "1705",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Вілія",
+      "district": "Шумський район",
+      "church_name": "Преображення Господнього",
+      "year_built": "1797",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Вовківці",
+      "district": "Шумський район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1703",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Гриньківці",
+      "district": "Шумський район",
+      "church_name": "святого Миколая",
+      "year_built": "1909",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Залісці",
+      "district": "Шумський район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1898",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Кордишів",
+      "district": "Шумський район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1913",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Кудлаївка",
+      "district": "Шумський район",
+      "church_name": "",
+      "year_built": "",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Людвище",
+      "district": "Шумський район",
+      "church_name": "Різдва Пресвятої Богородиці",
+      "year_built": "1880",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Малі Дедеркали",
+      "district": "Шумський район",
+      "church_name": "Божої Матері Казанської",
+      "year_built": "1843",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Малі Садки",
+      "district": "Шумський район",
+      "church_name": "Казанської ікони Божої Матері",
+      "year_built": "1790",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Мирове",
+      "district": "Шумський район",
+      "church_name": "святого Михаїла",
+      "year_built": "",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Мізюринці",
+      "district": "Шумський район",
+      "church_name": "Івана Богослова",
+      "year_built": "1910",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Новосілка",
+      "district": "Шумський район",
+      "church_name": "святої Покрови",
+      "year_built": "1865",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Новостав",
+      "district": "Шумський район",
+      "church_name": "святого Михаїла",
+      "year_built": "1786—1865 рр.",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Переморівка",
+      "district": "Шумський район",
+      "church_name": "Покрови Пресвятої Богородиці",
+      "year_built": "1753",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Підгайці",
+      "district": "Шумський район",
+      "church_name": "святого Миколая",
+      "year_built": "1882",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Радошівка",
+      "district": "Шумський район",
+      "church_name": "святої Параскевії",
+      "year_built": "1777",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Рохманів",
+      "district": "Шумський район",
+      "church_name": "Святої Тройці",
+      "year_built": "1730",
+      "year_restored": "",
+      "denomination": "УПЦ КП"
+    },
+    {
+      "settlement": "Темногайці",
+      "district": "Шумський район",
+      "church_name": "Архістратига Михаїла",
+      "year_built": "1865",
+      "year_restored": "",
+      "denomination": ""
+    },
+    {
+      "settlement": "Цеценівка",
+      "district": "Шумський район",
+      "church_name": "Пресвятої Трійці",
+      "year_built": "1778",
+      "year_restored": "",
+      "denomination": ""
+    }
+  ],
+  "meta": {
+    "title": "Дерев'яні храми Тернопільської області - Free Download",
+    "description": "Перелік дерев'яних храмів Тернопільської області із зазначенням населеного пункту, району та років спорудження і реставрації. Contains 230 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Дерев'яні храми Тернопільської області | ListBase",
+    "seo_description": "Download Дерев'яні храми Тернопільської області — 230 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 230 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%27%D1%8F%D0%BD%D0%B8%D1%85_%D1%85%D1%80%D0%B0%D0%BC%D1%96%D0%B2_%D0%A2%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%96"
+    ]
+  }
+}

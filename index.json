@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-29T02:16:17.593Z",
-  "total_datasets": 604,
-  "total_records": 489670,
+  "generated": "2026-12-29T02:16:31.477Z",
+  "total_datasets": 605,
+  "total_records": 489900,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "transport",
@@ -15122,6 +15122,33 @@
         "xlsx": {
           "name": "uk-zminy-chasovykh-poiasiv-na-terytorii-ukrainy_UK.xlsx",
           "size": 7448
+        }
+      }
+    },
+    {
+      "id": "uk-dereviani-khramy-ternopilskoi-oblasti",
+      "name": "Дерев'яні храми Тернопільської області",
+      "category": "tourism",
+      "record_count": 230,
+      "columns": [
+        "settlement",
+        "district",
+        "church_name",
+        "year_built",
+        "year_restored",
+        "denomination"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%27%D1%8F%D0%BD%D0%B8%D1%85_%D1%85%D1%80%D0%B0%D0%BC%D1%96%D0%B2_%D0%A2%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%96",
+      "updated": "2026-12",
+      "size": 65728,
+      "files": {
+        "csv": {
+          "name": "uk-dereviani-khramy-ternopilskoi-oblasti_UK.csv",
+          "size": 30231
+        },
+        "xlsx": {
+          "name": "uk-dereviani-khramy-ternopilskoi-oblasti_UK.xlsx",
+          "size": 16827
         }
       }
     },
