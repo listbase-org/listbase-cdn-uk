@@ -1,0 +1,646 @@
+{
+  "id": "uk-ukrainomovni-pisni-pro-viinu-z-2022",
+  "name": "Україномовні пісні про російсько-українську війну (з 2022 року)",
+  "title": "Україномовні пісні про російсько-українську війну (з 2022 року)",
+  "description": "Список україномовних пісень, присвячених російсько-українській війні та випущених із 2022 року, із датами виходу та виконавцями.",
+  "category": "music",
+  "source": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BF%D1%96%D1%81%D0%B5%D0%BD%D1%8C_%D0%BF%D1%80%D0%BE_%D1%80%D0%BE%D1%81%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE-%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D1%83_%D0%B2%D1%96%D0%B9%D0%BD%D1%83_(%D0%B7_2022)",
+  "source_url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BF%D1%96%D1%81%D0%B5%D0%BD%D1%8C_%D0%BF%D1%80%D0%BE_%D1%80%D0%BE%D1%81%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE-%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D1%83_%D0%B2%D1%96%D0%B9%D0%BD%D1%83_(%D0%B7_2022)",
+  "updated": "2026-12",
+  "record_count": 121,
+  "columns": [
+    {
+      "key": "release_date",
+      "label": "Release Date",
+      "type": "date"
+    },
+    {
+      "key": "song",
+      "label": "Song",
+      "type": "string"
+    },
+    {
+      "key": "performer",
+      "label": "Performer",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "release_date": "2022-02-19",
+      "song": "«Нестор»",
+      "performer": "Кому Вниз"
+    },
+    {
+      "release_date": "2022-03-20",
+      "song": "«Kyiv Calling»",
+      "performer": "Бетон"
+    },
+    {
+      "release_date": "2022-05-22",
+      "song": "Азов-Сталь",
+      "performer": "Kozak System"
+    },
+    {
+      "release_date": "2022-03-01",
+      "song": "Байрактар",
+      "performer": "Тарас Боровок"
+    },
+    {
+      "release_date": "2022-03-19",
+      "song": "Шарабан",
+      "performer": "Yurcash за участю Карпатської Січі"
+    },
+    {
+      "release_date": "2022-05-03",
+      "song": "Він в ЗСУ. Вона в ТРО",
+      "performer": "Yurcash"
+    },
+    {
+      "release_date": "2022-07-02",
+      "song": "Панівна висота",
+      "performer": "Yurcash"
+    },
+    {
+      "release_date": "2023-01-19",
+      "song": "Кіт-собака",
+      "performer": "EL Кравчук"
+    },
+    {
+      "release_date": "2022-05-05",
+      "song": "Без страху",
+      "performer": "EL Кравчук"
+    },
+    {
+      "release_date": "2022-07-26",
+      "song": "Тато",
+      "performer": "EL Кравчук"
+    },
+    {
+      "release_date": "2023-10-19",
+      "song": "Додому",
+      "performer": "EL Кравчук"
+    },
+    {
+      "release_date": "2022-05-24",
+      "song": "Боремося",
+      "performer": "TVORCHI"
+    },
+    {
+      "release_date": "2022-06-07",
+      "song": "Бо ти моя Азовсталь",
+      "performer": "TARABAROVA та Макс Пташник"
+    },
+    {
+      "release_date": "2022-03-16",
+      "song": "Брате мій, вставай!",
+      "performer": "Tabakov"
+    },
+    {
+      "release_date": "2022-03-05",
+      "song": "Буде весна",
+      "performer": "Макс Барських"
+    },
+    {
+      "release_date": "2022-03-27",
+      "song": "Вартові берегів",
+      "performer": "Христина Панасюк"
+    },
+    {
+      "release_date": "2022-04-26",
+      "song": "Вдихай",
+      "performer": "Цвях та Василь Троць"
+    },
+    {
+      "release_date": "2022-08-16",
+      "song": "Вільні. Нескорені",
+      "performer": "Тіна Кароль"
+    },
+    {
+      "release_date": "2022-08-24",
+      "song": "Візьми лише найважливіше",
+      "performer": "Gogol Bordello ft Kazka"
+    },
+    {
+      "release_date": "2022-08-12",
+      "song": "Віхола",
+      "performer": "Веремій"
+    },
+    {
+      "release_date": "2022-07-12",
+      "song": "Воїни світла",
+      "performer": "Ляпис Трубецкой"
+    },
+    {
+      "release_date": "2022-05-23",
+      "song": "Враже",
+      "performer": "Енджі Крейда"
+    },
+    {
+      "release_date": "2022-10-14",
+      "song": "Гей, Мамо!",
+      "performer": "Висока Напруга"
+    },
+    {
+      "release_date": "2022-04-10",
+      "song": "Геть з України, москаль некрасівий!",
+      "performer": "Jerry Heil"
+    },
+    {
+      "release_date": "2022-09-15",
+      "song": "Грьобані цапи",
+      "performer": "Позивний Музикант"
+    },
+    {
+      "release_date": "2022-04-07",
+      "song": "Далі ми самі",
+      "performer": "Сергій Бабкін та Sound Kalpa"
+    },
+    {
+      "release_date": "2022-03-06",
+      "song": "Дім",
+      "performer": "ЯВА"
+    },
+    {
+      "release_date": "2022-03-16",
+      "song": "Діти",
+      "performer": "Жадан і Собаки та Вертеп"
+    },
+    {
+      "release_date": "2022-05-07",
+      "song": "Дике поле",
+      "performer": "Yarmak та ALISA"
+    },
+    {
+      "release_date": "2021-10-29",
+      "song": "Доброго вечора, ми з України!",
+      "performer": "PROBASS ∆ HARDI"
+    },
+    {
+      "release_date": "2022-04-27",
+      "song": "Допоможе ЗСУ",
+      "performer": "Chico & Qatoshi"
+    },
+    {
+      "release_date": "2022-03-03",
+      "song": "Дорога Воїна",
+      "performer": "Марія Яремчук"
+    },
+    {
+      "release_date": "2021-11-21",
+      "song": "Дракон",
+      "performer": "ЯРРА"
+    },
+    {
+      "release_date": "2022-08-13",
+      "song": "Друга армія у світі",
+      "performer": "Oisho BTZ"
+    },
+    {
+      "release_date": "2022-07-06",
+      "song": "Дух гармат міцніший",
+      "performer": "Хорея Козацька"
+    },
+    {
+      "release_date": "2022-03-08",
+      "song": "Забирайся, війна!",
+      "performer": "Tabakov"
+    },
+    {
+      "release_date": "2022-11-03",
+      "song": "Загартовані вогнем",
+      "performer": "Христина Панасюк"
+    },
+    {
+      "release_date": "2022-04-12",
+      "song": "Залишіться живі",
+      "performer": "Відчай"
+    },
+    {
+      "release_date": "2022-08-07",
+      "song": "Залізні птахи",
+      "performer": "Христина Панасюк"
+    },
+    {
+      "release_date": "2022-05-02",
+      "song": "Залужний мутить двіж",
+      "performer": "Oisho BTZ"
+    },
+    {
+      "release_date": "2022-04-05",
+      "song": "За Вкраїну-неньку",
+      "performer": "Тінь Сонця"
+    },
+    {
+      "release_date": "2022-09-19",
+      "song": "Здохни, кремлівська тварь",
+      "performer": "69 КРОКІВ"
+    },
+    {
+      "release_date": "2022-03-16",
+      "song": "І СіЮ / I SeeYou",
+      "performer": "ROXOLANA"
+    },
+    {
+      "release_date": "2022-09-12",
+      "song": "Кава і мертва русня",
+      "performer": "Max Paragraph"
+    },
+    {
+      "release_date": "2022-07-27",
+      "song": "Квіти мінних зон",
+      "performer": "Океан Ельзи"
+    },
+    {
+      "release_date": "2022-03-08",
+      "song": "Крила",
+      "performer": "Karta Svitu"
+    },
+    {
+      "release_date": "2022-10-08",
+      "song": "Куля",
+      "performer": "Hurtowyna"
+    },
+    {
+      "release_date": "2022-03-28",
+      "song": "Героям слава!",
+      "performer": "Лявон Вольський"
+    },
+    {
+      "release_date": "2022-07-19",
+      "song": "Марш артилерії",
+      "performer": "Кому Вниз"
+    },
+    {
+      "release_date": "2022-04-09",
+      "song": "Мама Галичина",
+      "performer": "Карна"
+    },
+    {
+      "release_date": "2022-03-01",
+      "song": "Мамо",
+      "performer": "Kozak System"
+    },
+    {
+      "release_date": "2022-05-24",
+      "song": "Метро",
+      "performer": "Жадан і Собаки"
+    },
+    {
+      "release_date": "2022-04-22",
+      "song": "Місто Марії",
+      "performer": "Океан Ельзи"
+    },
+    {
+      "release_date": "2022-07-05",
+      "song": "Мольфар",
+      "performer": "Kozak System"
+    },
+    {
+      "release_date": "2022-03-21",
+      "song": "Моя земля",
+      "performer": "Garna"
+    },
+    {
+      "release_date": "2022-08-24",
+      "song": "Моя країна",
+      "performer": "Yarmak та TOF"
+    },
+    {
+      "release_date": "2022-03-16",
+      "song": "Моя Україна",
+      "performer": "TamerlanAlena X Andi Vax"
+    },
+    {
+      "release_date": "2022-11-12",
+      "song": "Натхненні ЗСУ",
+      "performer": "Ukie'z"
+    },
+    {
+      "release_date": "2022-04-23",
+      "song": "Наш Маріуполь",
+      "performer": "Tabakov"
+    },
+    {
+      "release_date": "2022-04-05",
+      "song": "Незламна віра в Перемогу!",
+      "performer": "Сергій Василюк"
+    },
+    {
+      "release_date": "2022-09-30",
+      "song": "Немає війни",
+      "performer": "Руслан Горовий"
+    },
+    {
+      "release_date": "2022-05-06",
+      "song": "Не забудем і не пробачим",
+      "performer": "SKOFKA"
+    },
+    {
+      "release_date": "2022-07-29",
+      "song": "Не покинь",
+      "performer": "Kozak System"
+    },
+    {
+      "release_date": "2022-03-01",
+      "song": "Не помирай",
+      "performer": "J:МОРС"
+    },
+    {
+      "release_date": "2022-04-15",
+      "song": "Новий світанок",
+      "performer": "Тінь Сонця"
+    },
+    {
+      "release_date": "2022-03-19",
+      "song": "Ой у лузі червона калина",
+      "performer": "Андрій Хливнюк"
+    },
+    {
+      "release_date": "2022-03-11",
+      "song": "Переможна пісня",
+      "performer": "Рай Із Твоїх Снів"
+    },
+    {
+      "release_date": "2022-08-26",
+      "song": "Перунові Сини",
+      "performer": "ЯРРА"
+    },
+    {
+      "release_date": "2022-08-03",
+      "song": "Пес Патрон",
+      "performer": "Karta Svitu та Aivan Maroun"
+    },
+    {
+      "release_date": "2022-08-09",
+      "song": "Повертайся живим",
+      "performer": "SadSvit та Morphom"
+    },
+    {
+      "release_date": "2022-07-02",
+      "song": "Поклади в кармани насіння",
+      "performer": "Гайs"
+    },
+    {
+      "release_date": "2022-08-11",
+      "song": "Попіл",
+      "performer": "Відчай та хейтспіч"
+    },
+    {
+      "release_date": "2022-04-29",
+      "song": "русніпи",
+      "performer": "хейтспіч"
+    },
+    {
+      "release_date": "2022-07-07",
+      "song": "Сили Перемоги",
+      "performer": "Gogol Bordello ft Сергій Жадан та Kazka"
+    },
+    {
+      "release_date": "2022-05-15",
+      "song": "Сльози Маріуполя",
+      "performer": "Puerto Friko"
+    },
+    {
+      "release_date": "2022-06-26",
+      "song": "СПИ",
+      "performer": "Гайs"
+    },
+    {
+      "release_date": "2022-06-23",
+      "song": "Сталеві люди",
+      "performer": "Христина Панасюк"
+    },
+    {
+      "release_date": "2022-08-17",
+      "song": "Страдча",
+      "performer": "SadSvit та Лея"
+    },
+    {
+      "release_date": "2022-08-23",
+      "song": "Танго смерті",
+      "performer": "Пиріг і Батіг"
+    },
+    {
+      "release_date": "2022-03-03",
+      "song": "Тероборона",
+      "performer": "Gogol Bordello ft The Cossacks"
+    },
+    {
+      "release_date": "2022-04-07",
+      "song": "Українська лють",
+      "performer": "Христина Соловій"
+    },
+    {
+      "release_date": "2022-09-18",
+      "song": "Хай Марс Рулить!",
+      "performer": "Crazy Lazy"
+    },
+    {
+      "release_date": "2022-12-06",
+      "song": "Хартія. Марш.",
+      "performer": "Жадан і Собаки"
+    },
+    {
+      "release_date": "2022-11-04",
+      "song": "Херсон",
+      "performer": "The Bull Dozzer ft YAD band"
+    },
+    {
+      "release_date": "2022-09-16",
+      "song": "Час вбивати",
+      "performer": "Harmata"
+    },
+    {
+      "release_date": "2022-07-01",
+      "song": "Чи ти чув",
+      "performer": "Друга Ріка ft ЕХО"
+    },
+    {
+      "release_date": "2022-08-19",
+      "song": "Я Солдат",
+      "performer": "Сергій Бабкін"
+    },
+    {
+      "release_date": "2022-09-16",
+      "song": "Як відгримить війна",
+      "performer": "Kozak System"
+    },
+    {
+      "release_date": "2022-09-22",
+      "song": "Янголик",
+      "performer": "Цвях"
+    },
+    {
+      "release_date": "2022-04-13",
+      "song": "Go On Home russian Soldiers",
+      "performer": "ShamRocks"
+    },
+    {
+      "release_date": "2022-03-25",
+      "song": "I am not ok",
+      "performer": "Kazka"
+    },
+    {
+      "release_date": "2022-04-25",
+      "song": "maskva",
+      "performer": "Спів Братів"
+    },
+    {
+      "release_date": "2022-10-24",
+      "song": "Zомбі",
+      "performer": "TARAS KEEN"
+    },
+    {
+      "release_date": "2022-06-25",
+      "song": "москва",
+      "performer": "хейтспіч, діти інженерів"
+    },
+    {
+      "release_date": "2022-06-28",
+      "song": "Горить Москва",
+      "performer": "ДІТИ Фрістайла"
+    },
+    {
+      "release_date": "2022-04-18",
+      "song": "Україна Переможе",
+      "performer": "Олександр Пономарьов, Михайло Хома, Тарас Тополя, Євген Кошовий, Юрій Ткач і Петро Чорний"
+    },
+    {
+      "release_date": "2022-03-03",
+      "song": "«Це Мій Дім»",
+      "performer": "Олександр Положинський"
+    },
+    {
+      "release_date": "2023-04-06",
+      "song": "«Ставай До Лав»",
+      "performer": "Олександр Положинський"
+    },
+    {
+      "release_date": "2023-10-01",
+      "song": "«Рушаємо»",
+      "performer": "ПРОЗАК"
+    },
+    {
+      "release_date": "2023-12-30",
+      "song": "«Сила»",
+      "performer": "ПРОЗАК"
+    },
+    {
+      "release_date": "2023-12-20",
+      "song": "«Передайте нашим»",
+      "performer": "ПРОЗАК"
+    },
+    {
+      "release_date": "2023-10-30",
+      "song": "«Страта»",
+      "performer": "ПРОЗАК"
+    },
+    {
+      "release_date": "2024-02-23",
+      "song": "«Тримайся»",
+      "performer": "ПРОЗАК"
+    },
+    {
+      "release_date": "2025-03-14",
+      "song": "«Хребет»",
+      "performer": "ПРОЗАК"
+    },
+    {
+      "release_date": "2025-05-29",
+      "song": "«Синові»",
+      "performer": "ПРОЗАК"
+    },
+    {
+      "release_date": "2024-01-16",
+      "song": "«Непохитності суть (Навічно 25)»/«Perseverance Is the Essence (Forever 25)»",
+      "performer": "Khors"
+    },
+    {
+      "release_date": "2024-06-12",
+      "song": "«Згаслі Свічки Мертвих Міст»/«Extinct Candles of Dead Cities»",
+      "performer": "Khors"
+    },
+    {
+      "release_date": "2024-12-13",
+      "song": "«На Крилах Відчаю та Лютої Вражди»/«On the Wings of Despair and Burning Enmity»",
+      "performer": "Khors"
+    },
+    {
+      "release_date": "2024-12-13",
+      "song": "«Ще Один Рік»/«Another Year»",
+      "performer": "Khors"
+    },
+    {
+      "release_date": "2024-12-13",
+      "song": "«Боги Зрять»/«Gods Are Watching»",
+      "performer": "Khors"
+    },
+    {
+      "release_date": "2024-08-23",
+      "song": "«F-16»",
+      "performer": "DJ Сіль"
+    },
+    {
+      "release_date": "2024-11-18",
+      "song": "«Золото і блакить»",
+      "performer": "ZWYNTAR, Третя Штурмова"
+    },
+    {
+      "release_date": "2022-03-21",
+      "song": "«ЗСУ»",
+      "performer": "100лиця"
+    },
+    {
+      "release_date": "2025-10-10",
+      "song": "«Бімба — Ракета»",
+      "performer": "MEGAWHITE"
+    },
+    {
+      "release_date": "2024-09-06",
+      "song": "«УДА»",
+      "performer": "MEGAWHITE"
+    },
+    {
+      "release_date": "2024-06-21",
+      "song": "«Вільні й живі »",
+      "performer": "MEGAWHITE та НІКА"
+    },
+    {
+      "release_date": "2024-02-25",
+      "song": "«Покликані перемагати»",
+      "performer": "MEGAWHITE"
+    },
+    {
+      "release_date": "2023-06-21",
+      "song": "«Мій брате»",
+      "performer": "MEGAWHITE"
+    },
+    {
+      "release_date": "2023-02-07",
+      "song": "«Українські янголи»",
+      "performer": "MEGAWHITE"
+    },
+    {
+      "release_date": "2022-12-13",
+      "song": "«За Україну»",
+      "performer": "W.H.I.T.E."
+    },
+    {
+      "release_date": "2024-02-08",
+      "song": "«Я не на війні. Але війна в мені.»",
+      "performer": "VovaZIL'Vova, Morphom"
+    }
+  ],
+  "meta": {
+    "title": "Україномовні пісні про російсько-українську війну (з 2022 року) - Free Download",
+    "description": "Список україномовних пісень, присвячених російсько-українській війні та випущених із 2022 року, із датами виходу та виконавцями. Contains 121 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Україномовні пісні про російсько-українську війну (з 2022 року) | ListBase",
+    "seo_description": "Download Україномовні пісні про російсько-українську війну (з 2022 року) — 121 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 121 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BF%D1%96%D1%81%D0%B5%D0%BD%D1%8C_%D0%BF%D1%80%D0%BE_%D1%80%D0%BE%D1%81%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE-%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D1%83_%D0%B2%D1%96%D0%B9%D0%BD%D1%83_(%D0%B7_2022)"
+    ]
+  }
+}
