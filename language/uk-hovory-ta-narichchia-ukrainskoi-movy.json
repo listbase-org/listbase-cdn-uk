@@ -1,0 +1,142 @@
+{
+  "id": "uk-hovory-ta-narichchia-ukrainskoi-movy",
+  "name": "Наріччя та говори української мови",
+  "title": "Наріччя та говори української мови",
+  "description": "Класифікація наріч, груп говорів та окремих говорів української мови з номерами на діалектологічній мапі.",
+  "category": "language",
+  "source": "https://uk.wikipedia.org/wiki/%D0%94%D1%96%D0%B0%D0%BB%D0%B5%D0%BA%D1%82%D0%B8_%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BC%D0%BE%D0%B2%D0%B8",
+  "source_url": "https://uk.wikipedia.org/wiki/%D0%94%D1%96%D0%B0%D0%BB%D0%B5%D0%BA%D1%82%D0%B8_%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BC%D0%BE%D0%B2%D0%B8",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "dialect_area",
+      "label": "Dialect Area",
+      "type": "string"
+    },
+    {
+      "key": "subgroup",
+      "label": "Subgroup",
+      "type": "string"
+    },
+    {
+      "key": "dialect",
+      "label": "Dialect",
+      "type": "string"
+    },
+    {
+      "key": "map_number",
+      "label": "Map Number",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "dialect_area": "Північне",
+      "subgroup": "Північне",
+      "dialect": "Західнополіський",
+      "map_number": "1"
+    },
+    {
+      "dialect_area": "Північне",
+      "subgroup": "Північне",
+      "dialect": "Середньополіський",
+      "map_number": "2"
+    },
+    {
+      "dialect_area": "Північне",
+      "subgroup": "Північне",
+      "dialect": "Східнополіський",
+      "map_number": "3"
+    },
+    {
+      "dialect_area": "Південно-східне",
+      "subgroup": "Південно-східне",
+      "dialect": "Наддніпрянський",
+      "map_number": "4"
+    },
+    {
+      "dialect_area": "Південно-східне",
+      "subgroup": "Південно-східне",
+      "dialect": "Слобожанський",
+      "map_number": "5"
+    },
+    {
+      "dialect_area": "Південно-східне",
+      "subgroup": "Південно-східне",
+      "dialect": "Степовий",
+      "map_number": "6"
+    },
+    {
+      "dialect_area": "Південно-західне",
+      "subgroup": "Волинсько-подільська група говорів",
+      "dialect": "Волинський",
+      "map_number": "7"
+    },
+    {
+      "dialect_area": "Південно-західне",
+      "subgroup": "Волинсько-подільська група говорів",
+      "dialect": "Подільський",
+      "map_number": "8"
+    },
+    {
+      "dialect_area": "Південно-західне",
+      "subgroup": "Галицько-буковинська група говорів",
+      "dialect": "Наддністрянський",
+      "map_number": "9"
+    },
+    {
+      "dialect_area": "Південно-західне",
+      "subgroup": "Галицько-буковинська група говорів",
+      "dialect": "Надсянський",
+      "map_number": "10"
+    },
+    {
+      "dialect_area": "Південно-західне",
+      "subgroup": "Галицько-буковинська група говорів",
+      "dialect": "Покутсько-буковинський",
+      "map_number": "11"
+    },
+    {
+      "dialect_area": "Південно-західне",
+      "subgroup": "Галицько-буковинська група говорів",
+      "dialect": "Гуцульський",
+      "map_number": "12"
+    },
+    {
+      "dialect_area": "Південно-західне",
+      "subgroup": "Карпатська група говорів",
+      "dialect": "Бойківський",
+      "map_number": "13"
+    },
+    {
+      "dialect_area": "Південно-західне",
+      "subgroup": "Карпатська група говорів",
+      "dialect": "Закарпатський",
+      "map_number": "14"
+    },
+    {
+      "dialect_area": "Південно-західне",
+      "subgroup": "Карпатська група говорів",
+      "dialect": "Лемківський (поза Україною)",
+      "map_number": "*"
+    },
+    {
+      "dialect_area": "?",
+      "subgroup": "?",
+      "dialect": "Канадський (поза Україною)",
+      "map_number": "—"
+    }
+  ],
+  "meta": {
+    "title": "Наріччя та говори української мови - Free Download",
+    "description": "Класифікація наріч, груп говорів та окремих говорів української мови з номерами на діалектологічній мапі. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Наріччя та говори української мови | ListBase",
+    "seo_description": "Download Наріччя та говори української мови — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/%D0%94%D1%96%D0%B0%D0%BB%D0%B5%D0%BA%D1%82%D0%B8_%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BC%D0%BE%D0%B2%D0%B8"
+    ]
+  }
+}

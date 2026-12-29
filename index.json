@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-28T02:13:08.407Z",
-  "total_datasets": 603,
-  "total_records": 489654,
+  "generated": "2026-12-29T02:16:17.593Z",
+  "total_datasets": 604,
+  "total_records": 489670,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -6257,6 +6257,31 @@
         "xlsx": {
           "name": "uk-akronimy-ukrainskoi-movy_UK.xlsx",
           "size": 56633
+        }
+      }
+    },
+    {
+      "id": "uk-hovory-ta-narichchia-ukrainskoi-movy",
+      "name": "Наріччя та говори української мови",
+      "category": "language",
+      "record_count": 16,
+      "columns": [
+        "dialect_area",
+        "subgroup",
+        "dialect",
+        "map_number"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/%D0%94%D1%96%D0%B0%D0%BB%D0%B5%D0%BA%D1%82%D0%B8_%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BC%D0%BE%D0%B2%D0%B8",
+      "updated": "2026-12",
+      "size": 5503,
+      "files": {
+        "csv": {
+          "name": "uk-hovory-ta-narichchia-ukrainskoi-movy_UK.csv",
+          "size": 1820
+        },
+        "xlsx": {
+          "name": "uk-hovory-ta-narichchia-ukrainskoi-movy_UK.xlsx",
+          "size": 7363
         }
       }
     },
