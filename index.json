@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-30T02:24:25.014Z",
-  "total_datasets": 608,
-  "total_records": 490055,
+  "generated": "2026-12-30T02:24:37.110Z",
+  "total_datasets": 609,
+  "total_records": 490083,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "history",
@@ -5689,6 +5689,29 @@
         "xlsx": {
           "name": "uk-likarni_UK.xlsx",
           "size": 14702
+        }
+      }
+    },
+    {
+      "id": "uk-mineralni-vody-ukrainy",
+      "name": "Мінеральні води та джерела України",
+      "category": "health",
+      "record_count": 28,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F%3A%D0%9C%D1%96%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%96_%D0%B2%D0%BE%D0%B4%D0%B8_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8",
+      "updated": "2026-12",
+      "size": 11381,
+      "files": {
+        "csv": {
+          "name": "uk-mineralni-vody-ukrainy_UK.csv",
+          "size": 7903
+        },
+        "xlsx": {
+          "name": "uk-mineralni-vody-ukrainy_UK.xlsx",
+          "size": 9193
         }
       }
     },
