@@ -1,0 +1,291 @@
+{
+  "id": "uk-lyshainyky-chervonoi-knyhy",
+  "name": "Лишайники Червоної книги України",
+  "title": "Лишайники Червоної книги України",
+  "description": "Перелік видів лишайників, занесених до Червоної книги України, з науковими назвами та природоохоронним статусом.",
+  "category": "environment",
+  "source": "https://uk.wikipedia.org/wiki/Лишайники_Червоної_книги_України",
+  "source_url": "https://uk.wikipedia.org/wiki/Лишайники_Червоної_книги_України",
+  "updated": "2026-12",
+  "record_count": 50,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    },
+    {
+      "key": "conservation_status",
+      "label": "Conservation Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Агрестія щетиниста, аспіцилія щетиниста",
+      "scientific_name": "Agrestia hispida (Mereschk.) Hale & W.L. Culb.",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Алекторія паросткова, алекторія лозовидна",
+      "scientific_name": "Alectoria sarmentosa ( Ach. ) Ach.",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Аллоцетрарія Океза ( Оукса ), тукерманопсис Океза, цетрарія Океза",
+      "scientific_name": "Allocetraria oakesiana (Tuck.) Randlane & Thell",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Аспіцилія блукаюча",
+      "scientific_name": "Aspicilia vagans Oxner",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Аспіцилія кущиста",
+      "scientific_name": "Aspicilia fruticulosa (Eversm.) Flag",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Белонія геркулінська",
+      "scientific_name": "Belonia herculina (Rehm ex Lojka) Hazsl",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Гіалекта стовбурова",
+      "scientific_name": "Gyalecta truncigena (Ach.) Hepp",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Дактиліна мадрепорова",
+      "scientific_name": "Dactylina madreporiformis (Ach.) Tuck.",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Доліхоуснея найдовша, уснея найдовша",
+      "scientific_name": "Dolichousnea longissima (Ach.) Articus",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Кладонія зірчаста, кладонія альпійська",
+      "scientific_name": "Cladonia stellaris (Opiz.) Brodo",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Ксантопармелія грубозморшкувата, неофусцелія грубозморшкувата, пармелія грубозморшкувата",
+      "scientific_name": "Xanthoparmelia ryssolea (Ach.) O. Blanco et al.",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Ксантопармелія загорнута, ксантопармелія камчадальська, пармелія блукаюча",
+      "scientific_name": "Xanthoparmelia convoluta (Krempelh.) Hale",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Ласалія пухирчаста",
+      "scientific_name": "Lasallia pustulata (L.) Merat",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Ласалія російська",
+      "scientific_name": "Lasallia rossica (Wallroth) J.Groves",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Леканора Реутера",
+      "scientific_name": "Lecanora reuteri (Trevis.) Scharer",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Лептогій Шредера",
+      "scientific_name": "Leptogium schraderi (Ach.) Nyl.",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Лептогіум насічений",
+      "scientific_name": "Leptogium saturninum (Dicks.) Nyl.",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Лептогіум черепицеподібний",
+      "scientific_name": "Leptogium imbricatum P. Jorg.",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Летаріела переплутана",
+      "scientific_name": "Lethariella intricata (Moris) Krog",
+      "conservation_status": "Зникаючий"
+    },
+    {
+      "name": "Леукокарпія біаторова",
+      "scientific_name": "Leucocarpia biatorella (Arnold) Vezda",
+      "conservation_status": "Зникаючий"
+    },
+    {
+      "name": "Ліхеномфалія Гудсонова, омфаліна Гудсонова, ботридина зелена, корисціум зелений",
+      "scientific_name": "Lichenomphalia hudsoniana (H.S. Jenn.) Redhead, Lutzoni, Moncalvo & Vilgaly",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Лобарія легеневоподібна",
+      "scientific_name": "Lobaria pulmonaria (L.) Hoffm.",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Лобарія широка",
+      "scientific_name": "Lobaria amplissima (Scop.) Forss",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Меланохалеа елегантна, меланелія елегантна, меланелія незабарвлена, пармелія елегантна",
+      "scientific_name": "Melanohalea elegantula (Zahlbr.) O. Blanco et al.",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Нефрома загорнута",
+      "scientific_name": "Nephroma resupinatum (L.) Ach.",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Нефрома рівна",
+      "scientific_name": "Nephroma parile Ach.",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Паннарія шерстиста",
+      "scientific_name": "Pannaria conoplea ((Ach.) Bory",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Пармелієла щетинистолиста",
+      "scientific_name": "Parmeliella triptophylla (Ach.) Müll. Arg.",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Пармотрема перлинова, пармотрема китайська, пармелія перлинова",
+      "scientific_name": "Parmotrema perlata (Huds.) M. Choisy",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Рамаліна канарська",
+      "scientific_name": "Ramalina canariensis Steiner",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Рамаліна понтійська",
+      "scientific_name": "Ramalina pontica Vězda",
+      "conservation_status": "Зникаючий"
+    },
+    {
+      "name": "Рамаліна рвана",
+      "scientific_name": "Ramalina lacera (With.) J.R. Laundon",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Ризоплака темноглазкова",
+      "scientific_name": "Rhizoplaca melanophtalma (Ramond) Leuckert & Poelt",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Рочела водоростеподібна",
+      "scientific_name": "Roccella phycopsis (Ach.)",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Русавскія долоненосна",
+      "scientific_name": "Rusavskia digitata (S. Kondr.) S. Kondr. & Kärnef.",
+      "conservation_status": "Зникаючий"
+    },
+    {
+      "name": "Сейрофора загадкова, ксантоанаптіхія загадкова",
+      "scientific_name": "Seirophora contortuplicata (Ach.) Froden",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Сейрофора ямчаста, ксантоанаптіхія ямчаста, телосхістес ямчастий",
+      "scientific_name": "Seirophora lacunosa (Rupr.) Froden",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Сквамарина небезпечна",
+      "scientific_name": "Squamarina periculosa (Schaerer) Poelt",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Сквамарина сочевиценосна",
+      "scientific_name": "Squamarina lentigera (G. H. Weber) Poelt",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Сквамарина щетиниста",
+      "scientific_name": "Squamarina cartilaginea (With.) P. James in D. Hawksw. et al.",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Солоріна двоспорова",
+      "scientific_name": "Solorina bispora Nyl.",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Солоріна мішкувата",
+      "scientific_name": "Solorina saccata (L.) Ach.",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Стікта закопчена",
+      "scientific_name": "Sticta fuliginosa (Dicks.) Ach",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Стікта лісова",
+      "scientific_name": "Sticta sylvatica (Huds.) Ach.",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Тамнолія щетиниста",
+      "scientific_name": "Thamnolia vermicularis (Sw.) Schaer.",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Тукнерарія Лаурера, тукерманопсис Лаурера, цетрарія Лаурера",
+      "scientific_name": "Tuckneraria laureri (Krempelh.) Randlane & Thell",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Умбілікарія багатолистоподібна",
+      "scientific_name": "Umbilicaria subpolyphylla Oxn.",
+      "conservation_status": "Рідкісний"
+    },
+    {
+      "name": "Уснея квітуча",
+      "scientific_name": "Usnea florida (L.) Web. in Wigg.",
+      "conservation_status": "Вразливий"
+    },
+    {
+      "name": "Фульгензія пустельна",
+      "scientific_name": "Fulgensia desertorum (Tomin) Poelt",
+      "conservation_status": "Зникаючий"
+    },
+    {
+      "name": "Цетрарія степова, целокаулон степовий, корнікулярія степова",
+      "scientific_name": "Cetraria steppae (Savicz) Kärnef.",
+      "conservation_status": "Вразливий"
+    }
+  ],
+  "meta": {
+    "title": "Лишайники Червоної книги України - Free Download",
+    "description": "Перелік видів лишайників, занесених до Червоної книги України, з науковими назвами та природоохоронним статусом. Contains 50 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Лишайники Червоної книги України | ListBase",
+    "seo_description": "Download Лишайники Червоної книги України — 50 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 50 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Лишайники_Червоної_книги_України"
+    ]
+  }
+}

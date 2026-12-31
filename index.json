@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-31T02:14:51.015Z",
-  "total_datasets": 611,
-  "total_records": 490145,
+  "generated": "2026-12-31T02:15:03.071Z",
+  "total_datasets": 612,
+  "total_records": 490195,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "finance",
@@ -2860,6 +2860,30 @@
         "xlsx": {
           "name": "uk-istorychni-zemletrusy_UK.xlsx",
           "size": 8875
+        }
+      }
+    },
+    {
+      "id": "uk-lyshainyky-chervonoi-knyhy",
+      "name": "Лишайники Червоної книги України",
+      "category": "environment",
+      "record_count": 50,
+      "columns": [
+        "name",
+        "scientific_name",
+        "conservation_status"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Лишайники_Червоної_книги_України",
+      "updated": "2026-12",
+      "size": 12167,
+      "files": {
+        "csv": {
+          "name": "uk-lyshainyky-chervonoi-knyhy_UK.csv",
+          "size": 6123
+        },
+        "xlsx": {
+          "name": "uk-lyshainyky-chervonoi-knyhy_UK.xlsx",
+          "size": 9740
         }
       }
     },
