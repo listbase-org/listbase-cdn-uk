@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-30T02:26:11.620Z",
-  "total_datasets": 609,
-  "total_records": 490083,
+  "generated": "2026-12-31T02:14:38.633Z",
+  "total_datasets": 610,
+  "total_records": 490119,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tourism",
@@ -14942,6 +14942,30 @@
         "xlsx": {
           "name": "uk-astronomichnyi-poluden-skhid-zakhid-sontsia-mist_UK.xlsx",
           "size": 10314
+        }
+      }
+    },
+    {
+      "id": "uk-daty-velykodnia-1991-2026",
+      "name": "Дати святкування Великодня в Україні",
+      "category": "time",
+      "record_count": 36,
+      "columns": [
+        "year",
+        "western_date",
+        "eastern_date"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Великдень_в_Україні",
+      "updated": "2026-12",
+      "size": 5931,
+      "files": {
+        "csv": {
+          "name": "uk-daty-velykodnia-1991-2026_UK.csv",
+          "size": 1581
+        },
+        "xlsx": {
+          "name": "uk-daty-velykodnia-1991-2026_UK.xlsx",
+          "size": 7556
         }
       }
     },

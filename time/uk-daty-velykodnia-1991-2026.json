@@ -1,0 +1,221 @@
+{
+  "id": "uk-daty-velykodnia-1991-2026",
+  "name": "Дати святкування Великодня в Україні",
+  "title": "Дати святкування Великодня в Україні",
+  "description": "Дати святкування Великодня за західним і східним обрядами в Україні з 1991 по 2026 рік.",
+  "category": "time",
+  "source": "https://uk.wikipedia.org/wiki/Великдень_в_Україні",
+  "source_url": "https://uk.wikipedia.org/wiki/Великдень_в_Україні",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "western_date",
+      "label": "Western Date",
+      "type": "string"
+    },
+    {
+      "key": "eastern_date",
+      "label": "Eastern Date",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "1991",
+      "western_date": "31 березня",
+      "eastern_date": "7 квітня"
+    },
+    {
+      "year": "1992",
+      "western_date": "19 квітня",
+      "eastern_date": "26 квітня"
+    },
+    {
+      "year": "1993",
+      "western_date": "11 квітня",
+      "eastern_date": "18 квітня"
+    },
+    {
+      "year": "1994",
+      "western_date": "3 квітня",
+      "eastern_date": "1 травня"
+    },
+    {
+      "year": "1995",
+      "western_date": "16 квітня",
+      "eastern_date": "23 квітня"
+    },
+    {
+      "year": "1996",
+      "western_date": "7 квітня",
+      "eastern_date": "14 квітня"
+    },
+    {
+      "year": "1997",
+      "western_date": "30 березня",
+      "eastern_date": "27 квітня"
+    },
+    {
+      "year": "1998",
+      "western_date": "12 квітня",
+      "eastern_date": "19 квітня"
+    },
+    {
+      "year": "1999",
+      "western_date": "4 квітня",
+      "eastern_date": "11 квітня"
+    },
+    {
+      "year": "2000",
+      "western_date": "23 квітня",
+      "eastern_date": "30 квітня"
+    },
+    {
+      "year": "2001",
+      "western_date": "15 квітня",
+      "eastern_date": "15 квітня"
+    },
+    {
+      "year": "2002",
+      "western_date": "31 березня",
+      "eastern_date": "5 травня"
+    },
+    {
+      "year": "2003",
+      "western_date": "20 квітня",
+      "eastern_date": "27 квітня"
+    },
+    {
+      "year": "2004",
+      "western_date": "11 квітня",
+      "eastern_date": "11 квітня"
+    },
+    {
+      "year": "2005",
+      "western_date": "27 березня",
+      "eastern_date": "1 травня"
+    },
+    {
+      "year": "2006",
+      "western_date": "16 квітня",
+      "eastern_date": "23 квітня"
+    },
+    {
+      "year": "2007",
+      "western_date": "8 квітня",
+      "eastern_date": "8 квітня"
+    },
+    {
+      "year": "2008",
+      "western_date": "23 березня",
+      "eastern_date": "27 квітня"
+    },
+    {
+      "year": "2009",
+      "western_date": "12 квітня",
+      "eastern_date": "19 квітня"
+    },
+    {
+      "year": "2010",
+      "western_date": "4 квітня",
+      "eastern_date": "4 квітня"
+    },
+    {
+      "year": "2011",
+      "western_date": "24 квітня",
+      "eastern_date": "24 квітня"
+    },
+    {
+      "year": "2012",
+      "western_date": "8 квітня",
+      "eastern_date": "15 квітня"
+    },
+    {
+      "year": "2013",
+      "western_date": "31 березня",
+      "eastern_date": "5 травня"
+    },
+    {
+      "year": "2014",
+      "western_date": "20 квітня",
+      "eastern_date": "20 квітня"
+    },
+    {
+      "year": "2015",
+      "western_date": "5 квітня",
+      "eastern_date": "12 квітня"
+    },
+    {
+      "year": "2016",
+      "western_date": "27 березня",
+      "eastern_date": "1 травня"
+    },
+    {
+      "year": "2017",
+      "western_date": "16 квітня",
+      "eastern_date": "16 квітня"
+    },
+    {
+      "year": "2018",
+      "western_date": "1 квітня",
+      "eastern_date": "8 квітня"
+    },
+    {
+      "year": "2019",
+      "western_date": "21 квітня",
+      "eastern_date": "28 квітня"
+    },
+    {
+      "year": "2020",
+      "western_date": "12 квітня",
+      "eastern_date": "19 квітня"
+    },
+    {
+      "year": "2021",
+      "western_date": "4 квітня",
+      "eastern_date": "2 травня"
+    },
+    {
+      "year": "2022",
+      "western_date": "17 квітня",
+      "eastern_date": "24 квітня"
+    },
+    {
+      "year": "2023",
+      "western_date": "9 квітня",
+      "eastern_date": "16 квітня"
+    },
+    {
+      "year": "2024",
+      "western_date": "31 березня",
+      "eastern_date": "5 травня"
+    },
+    {
+      "year": "2025",
+      "western_date": "20 квітня",
+      "eastern_date": "20 квітня"
+    },
+    {
+      "year": "2026",
+      "western_date": "5 квітня",
+      "eastern_date": "12 квітня"
+    }
+  ],
+  "meta": {
+    "title": "Дати святкування Великодня в Україні - Free Download",
+    "description": "Дати святкування Великодня за західним і східним обрядами в Україні з 1991 по 2026 рік. Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Дати святкування Великодня в Україні | ListBase",
+    "seo_description": "Download Дати святкування Великодня в Україні — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Великдень_в_Україні"
+    ]
+  }
+}
