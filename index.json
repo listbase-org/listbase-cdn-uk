@@ -1,12 +1,12 @@
 {
   "lang": "uk",
-  "generated": "2026-12-31T02:14:38.633Z",
-  "total_datasets": 610,
-  "total_records": 490119,
+  "generated": "2026-12-31T02:14:51.015Z",
+  "total_datasets": 611,
+  "total_records": 490145,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -379,6 +379,31 @@
         "xlsx": {
           "name": "uk-vyrobnytstvo-osnovnykh-kultur-za-katehoriiamy-hospodarstv_UK.xlsx",
           "size": 10550
+        }
+      }
+    },
+    {
+      "id": "uk-vyrobnytstvo-soniashnyku-ta-olii",
+      "name": "Виробництво соняшнику та соняшникової олії в Україні",
+      "category": "agriculture",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "sown_area_thousand_ha",
+        "seed_production_thousand_tonnes",
+        "crude_oil_production_thousand_tonnes"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Жироолійна_промисловість_України",
+      "updated": "2026-12",
+      "size": 6649,
+      "files": {
+        "csv": {
+          "name": "uk-vyrobnytstvo-soniashnyku-ta-olii_UK.csv",
+          "size": 826
+        },
+        "xlsx": {
+          "name": "uk-vyrobnytstvo-soniashnyku-ta-olii_UK.xlsx",
+          "size": 7419
         }
       }
     },

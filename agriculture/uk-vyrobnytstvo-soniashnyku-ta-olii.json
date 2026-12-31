@@ -1,0 +1,202 @@
+{
+  "id": "uk-vyrobnytstvo-soniashnyku-ta-olii",
+  "name": "Виробництво соняшнику та соняшникової олії в Україні",
+  "title": "Виробництво соняшнику та соняшникової олії в Україні",
+  "description": "Посівні площі соняшнику, виробництво насіння та нерафінованої соняшникової олії в Україні за 1990–2015 роки.",
+  "category": "agriculture",
+  "source": "https://uk.wikipedia.org/wiki/Жироолійна_промисловість_України",
+  "source_url": "https://uk.wikipedia.org/wiki/Жироолійна_промисловість_України",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "sown_area_thousand_ha",
+      "label": "Sown Area Thousand Ha",
+      "type": "number"
+    },
+    {
+      "key": "seed_production_thousand_tonnes",
+      "label": "Seed Production Thousand Tonnes",
+      "type": "number"
+    },
+    {
+      "key": "crude_oil_production_thousand_tonnes",
+      "label": "Crude Oil Production Thousand Tonnes",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1990,
+      "sown_area_thousand_ha": 1636,
+      "seed_production_thousand_tonnes": 2571,
+      "crude_oil_production_thousand_tonnes": 1070
+    },
+    {
+      "year": 1991,
+      "sown_area_thousand_ha": 1601,
+      "seed_production_thousand_tonnes": 2311,
+      "crude_oil_production_thousand_tonnes": 1004
+    },
+    {
+      "year": 1992,
+      "sown_area_thousand_ha": 1641,
+      "seed_production_thousand_tonnes": 2127,
+      "crude_oil_production_thousand_tonnes": 857
+    },
+    {
+      "year": 1993,
+      "sown_area_thousand_ha": 1637,
+      "seed_production_thousand_tonnes": 2075,
+      "crude_oil_production_thousand_tonnes": 803
+    },
+    {
+      "year": 1994,
+      "sown_area_thousand_ha": 1784,
+      "seed_production_thousand_tonnes": 1569,
+      "crude_oil_production_thousand_tonnes": 634
+    },
+    {
+      "year": 1995,
+      "sown_area_thousand_ha": 2020,
+      "seed_production_thousand_tonnes": 2860,
+      "crude_oil_production_thousand_tonnes": 696
+    },
+    {
+      "year": 1996,
+      "sown_area_thousand_ha": 2107,
+      "seed_production_thousand_tonnes": 2123,
+      "crude_oil_production_thousand_tonnes": 705
+    },
+    {
+      "year": 1997,
+      "sown_area_thousand_ha": 2065,
+      "seed_production_thousand_tonnes": 2308,
+      "crude_oil_production_thousand_tonnes": 510
+    },
+    {
+      "year": 1998,
+      "sown_area_thousand_ha": 2531,
+      "seed_production_thousand_tonnes": 2266,
+      "crude_oil_production_thousand_tonnes": 511
+    },
+    {
+      "year": 1999,
+      "sown_area_thousand_ha": 2889,
+      "seed_production_thousand_tonnes": 2794,
+      "crude_oil_production_thousand_tonnes": 577
+    },
+    {
+      "year": 2000,
+      "sown_area_thousand_ha": 2943,
+      "seed_production_thousand_tonnes": 3457,
+      "crude_oil_production_thousand_tonnes": 973
+    },
+    {
+      "year": 2001,
+      "sown_area_thousand_ha": 2502,
+      "seed_production_thousand_tonnes": 2251,
+      "crude_oil_production_thousand_tonnes": 935
+    },
+    {
+      "year": 2002,
+      "sown_area_thousand_ha": 2834,
+      "seed_production_thousand_tonnes": 3271,
+      "crude_oil_production_thousand_tonnes": 980
+    },
+    {
+      "year": 2003,
+      "sown_area_thousand_ha": 4001,
+      "seed_production_thousand_tonnes": 4254,
+      "crude_oil_production_thousand_tonnes": 1257
+    },
+    {
+      "year": 2004,
+      "sown_area_thousand_ha": 3521,
+      "seed_production_thousand_tonnes": 3050,
+      "crude_oil_production_thousand_tonnes": 1343
+    },
+    {
+      "year": 2005,
+      "sown_area_thousand_ha": 3743,
+      "seed_production_thousand_tonnes": 4706,
+      "crude_oil_production_thousand_tonnes": 1382
+    },
+    {
+      "year": 2006,
+      "sown_area_thousand_ha": 3964,
+      "seed_production_thousand_tonnes": 5324,
+      "crude_oil_production_thousand_tonnes": 2080
+    },
+    {
+      "year": 2007,
+      "sown_area_thousand_ha": 3604,
+      "seed_production_thousand_tonnes": 4174,
+      "crude_oil_production_thousand_tonnes": 2228
+    },
+    {
+      "year": 2008,
+      "sown_area_thousand_ha": 4306,
+      "seed_production_thousand_tonnes": 6526,
+      "crude_oil_production_thousand_tonnes": 1867
+    },
+    {
+      "year": 2009,
+      "sown_area_thousand_ha": 4232,
+      "seed_production_thousand_tonnes": 6364,
+      "crude_oil_production_thousand_tonnes": 2796
+    },
+    {
+      "year": 2010,
+      "sown_area_thousand_ha": 4572,
+      "seed_production_thousand_tonnes": 6772,
+      "crude_oil_production_thousand_tonnes": 3030
+    },
+    {
+      "year": 2011,
+      "sown_area_thousand_ha": 4739,
+      "seed_production_thousand_tonnes": 8671,
+      "crude_oil_production_thousand_tonnes": 3177
+    },
+    {
+      "year": 2012,
+      "sown_area_thousand_ha": 5194,
+      "seed_production_thousand_tonnes": 8387,
+      "crude_oil_production_thousand_tonnes": 3804
+    },
+    {
+      "year": 2013,
+      "sown_area_thousand_ha": 5051,
+      "seed_production_thousand_tonnes": 11051,
+      "crude_oil_production_thousand_tonnes": 3403
+    },
+    {
+      "year": 2014,
+      "sown_area_thousand_ha": 5257,
+      "seed_production_thousand_tonnes": 10134,
+      "crude_oil_production_thousand_tonnes": 4400
+    },
+    {
+      "year": 2015,
+      "sown_area_thousand_ha": 5105,
+      "seed_production_thousand_tonnes": 11181,
+      "crude_oil_production_thousand_tonnes": 3715
+    }
+  ],
+  "meta": {
+    "title": "Виробництво соняшнику та соняшникової олії в Україні - Free Download",
+    "description": "Посівні площі соняшнику, виробництво насіння та нерафінованої соняшникової олії в Україні за 1990–2015 роки. Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Виробництво соняшнику та соняшникової олії в Україні | ListBase",
+    "seo_description": "Download Виробництво соняшнику та соняшникової олії в Україні — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Жироолійна_промисловість_України"
+    ]
+  }
+}
