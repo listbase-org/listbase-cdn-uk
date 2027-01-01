@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2027-01-01T02:13:57.123Z",
-  "total_datasets": 614,
-  "total_records": 490242,
+  "generated": "2027-01-01T02:14:33.561Z",
+  "total_datasets": 615,
+  "total_records": 490275,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "environment",
@@ -2631,6 +2631,30 @@
         "xlsx": {
           "name": "uk-narodni-ihry_UK.xlsx",
           "size": 9115
+        }
+      }
+    },
+    {
+      "id": "uk-peremozhnytsi-mis-ukraina",
+      "name": "Переможниці конкурсу «Міс Україна»",
+      "category": "entertainment",
+      "record_count": 33,
+      "columns": [
+        "year",
+        "winner",
+        "notes"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Міс_Україна",
+      "updated": "2027-01",
+      "size": 5108,
+      "files": {
+        "csv": {
+          "name": "uk-peremozhnytsi-mis-ukraina_UK.csv",
+          "size": 1528
+        },
+        "xlsx": {
+          "name": "uk-peremozhnytsi-mis-ukraina_UK.xlsx",
+          "size": 7846
         }
       }
     },
