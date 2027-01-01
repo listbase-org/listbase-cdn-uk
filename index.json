@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2027-01-01T02:13:45.083Z",
-  "total_datasets": 613,
-  "total_records": 490204,
+  "generated": "2027-01-01T02:13:57.123Z",
+  "total_datasets": 614,
+  "total_records": 490242,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -14436,6 +14436,32 @@
         "xlsx": {
           "name": "uk-kubok-ukrainy-finaly_UK.xlsx",
           "size": 8980
+        }
+      }
+    },
+    {
+      "id": "uk-naikrashchi-bombardyry-chempionatu-ukrainy",
+      "name": "Найкращі бомбардири чемпіонату України з футболу за сезонами",
+      "category": "sports",
+      "record_count": 38,
+      "columns": [
+        "season",
+        "player",
+        "country",
+        "club",
+        "goals"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Найкращі_бомбардири_чемпіонату_України_з_футболу",
+      "updated": "2027-01",
+      "size": 9659,
+      "files": {
+        "csv": {
+          "name": "uk-naikrashchi-bombardyry-chempionatu-ukrainy_UK.csv",
+          "size": 3656
+        },
+        "xlsx": {
+          "name": "uk-naikrashchi-bombardyry-chempionatu-ukrainy_UK.xlsx",
+          "size": 8616
         }
       }
     },
