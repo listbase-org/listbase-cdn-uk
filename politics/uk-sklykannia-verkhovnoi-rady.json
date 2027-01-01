@@ -1,0 +1,114 @@
+{
+  "id": "uk-sklykannia-verkhovnoi-rady",
+  "name": "Скликання Верховної Ради України",
+  "title": "Скликання Верховної Ради України",
+  "description": "Скликання Верховної Ради України з 1990 року: дати виборів, перших засідань та виборча система.",
+  "category": "politics",
+  "source": "https://uk.wikipedia.org/wiki/Верховна_Рада_України",
+  "source_url": "https://uk.wikipedia.org/wiki/Верховна_Рада_України",
+  "updated": "2027-01",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "convocation",
+      "label": "Convocation",
+      "type": "string"
+    },
+    {
+      "key": "years",
+      "label": "Years",
+      "type": "string"
+    },
+    {
+      "key": "first_session_date",
+      "label": "First Session Date",
+      "type": "string"
+    },
+    {
+      "key": "election_date",
+      "label": "Election Date",
+      "type": "string"
+    },
+    {
+      "key": "electoral_system",
+      "label": "Electoral System",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "convocation": "I (1-ше)",
+      "years": "1990—1994",
+      "first_session_date": "15.05.1990",
+      "election_date": "4 та 18 березня 1990",
+      "electoral_system": "Мажоритарна"
+    },
+    {
+      "convocation": "II (2-ге)",
+      "years": "1994—1998",
+      "first_session_date": "11.05.1994",
+      "election_date": "27 березня та 3/10 квітня 1994",
+      "electoral_system": "Мажоритарна"
+    },
+    {
+      "convocation": "III (3-тє)",
+      "years": "1998—2002",
+      "first_session_date": "12.05.1998",
+      "election_date": "29 березня 1998",
+      "electoral_system": "Змішана"
+    },
+    {
+      "convocation": "IV (4-те)",
+      "years": "2002—2006",
+      "first_session_date": "14.05.2002",
+      "election_date": "31 березня 2002",
+      "electoral_system": "Змішана"
+    },
+    {
+      "convocation": "V (5-те)",
+      "years": "2006—2007",
+      "first_session_date": "25.05.2006",
+      "election_date": "26 березня 2006",
+      "electoral_system": "Пропорційна"
+    },
+    {
+      "convocation": "VI (6-те)",
+      "years": "2007—2012",
+      "first_session_date": "23.11.2007",
+      "election_date": "30 вересня 2007",
+      "electoral_system": "Пропорційна"
+    },
+    {
+      "convocation": "VII (7-ме)",
+      "years": "2012—2014",
+      "first_session_date": "12.12.2012",
+      "election_date": "28 жовтня 2012",
+      "electoral_system": "Змішана"
+    },
+    {
+      "convocation": "VIII (8-ме)",
+      "years": "2014—2019",
+      "first_session_date": "27.11.2014",
+      "election_date": "26 жовтня 2014",
+      "electoral_system": "Змішана"
+    },
+    {
+      "convocation": "IX (9-те)",
+      "years": "з 2019",
+      "first_session_date": "29.08.2019",
+      "election_date": "21 липня 2019",
+      "electoral_system": "Змішана"
+    }
+  ],
+  "meta": {
+    "title": "Скликання Верховної Ради України - Free Download",
+    "description": "Скликання Верховної Ради України з 1990 року: дати виборів, перших засідань та виборча система. Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Скликання Верховної Ради України | ListBase",
+    "seo_description": "Download Скликання Верховної Ради України — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Верховна_Рада_України"
+    ]
+  }
+}

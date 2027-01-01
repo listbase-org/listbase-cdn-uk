@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2026-12-31T02:15:03.071Z",
-  "total_datasets": 612,
-  "total_records": 490195,
+  "generated": "2027-01-01T02:13:45.083Z",
+  "total_datasets": 613,
+  "total_records": 490204,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "reference",
@@ -7651,6 +7651,32 @@
         "xlsx": {
           "name": "uk-prezydenty-ukrainy_UK.xlsx",
           "size": 7698
+        }
+      }
+    },
+    {
+      "id": "uk-sklykannia-verkhovnoi-rady",
+      "name": "Скликання Верховної Ради України",
+      "category": "politics",
+      "record_count": 9,
+      "columns": [
+        "convocation",
+        "years",
+        "first_session_date",
+        "election_date",
+        "electoral_system"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Верховна_Рада_України",
+      "updated": "2027-01",
+      "size": 3960,
+      "files": {
+        "csv": {
+          "name": "uk-sklykannia-verkhovnoi-rady_UK.csv",
+          "size": 879
+        },
+        "xlsx": {
+          "name": "uk-sklykannia-verkhovnoi-rady_UK.xlsx",
+          "size": 7327
         }
       }
     },
