@@ -1,0 +1,989 @@
+{
+  "id": "uk-ssavtsi-ukrainy",
+  "name": "Ссавці України",
+  "title": "Ссавці України",
+  "description": "Контрольний список видів ссавців України з латинськими назвами, рядами, родинами, охоронним статусом та поширенням.",
+  "category": "science",
+  "source": "https://uk.wikipedia.org/wiki/Список_ссавців_України",
+  "source_url": "https://uk.wikipedia.org/wiki/Список_ссавців_України",
+  "updated": "2027-01",
+  "record_count": 134,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    },
+    {
+      "key": "order",
+      "label": "Order",
+      "type": "string"
+    },
+    {
+      "key": "family",
+      "label": "Family",
+      "type": "string"
+    },
+    {
+      "key": "status_and_distribution",
+      "label": "Status And Distribution",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Шакал звичайний",
+      "scientific_name": "Canis aureus / Linnaeus, 1758",
+      "order": "Carnivora",
+      "family": "Canidae",
+      "status_and_distribution": "Адвентивний вид . Починаючи з 1998—2000 років, цей вид почав розселення територією України. Може траплятися на всій території країни, найбільш стабільні його поселення сформовано в приморських регіонах, зокрема в заплавах Дунаю , Дністра , Південного Бугу та Дніпра . Однак, згідно зі свідченнями Яворницького , за часів Запорізької Січі це був звичайний звір на території вольностей низових козаків."
+    },
+    {
+      "name": "Вовк",
+      "scientific_name": "Canis lupus / Linnaeus, 1758",
+      "order": "Carnivora",
+      "family": "Canidae",
+      "status_and_distribution": "В Україні вовк трапляється на всій території, але більш-менш звичайним є тільки в лісовій зоні (Полісся, Лісостеп) та в Карпатах."
+    },
+    {
+      "name": "Єнот уссурійський",
+      "scientific_name": "Nyctereutes procyonoides / Gray, 1834",
+      "order": "Carnivora",
+      "family": "Canidae",
+      "status_and_distribution": "Адвентивний вид. Зустрічається на всій території України, за винятком Криму. У південних степових регіонах дотримується лісів, берегів річок та озер, сільськогосподарських угідь і приміських районів."
+    },
+    {
+      "name": "Лис корсак",
+      "scientific_name": "Vulpes corsac / Linnaeus, 1768",
+      "order": "Carnivora",
+      "family": "Canidae",
+      "status_and_distribution": "Рідкісний вид, занесений до Червоної книги України. В Україні цей вид відмічений у кількох східних областях (Луганська, Запорізька, Донецька), проте перевірені знахідки останніх 20 років стосуються переважно східних і північно-східних районів Луганщини. Нещодавно вид виявлений також на сході Дніпропетровської області, де його поширення припускалося раніше."
+    },
+    {
+      "name": "Лисиця звичайна",
+      "scientific_name": "Vulpes vulpes / Linnaeus, 1758",
+      "order": "Carnivora",
+      "family": "Canidae",
+      "status_and_distribution": "В Україні лисиця руда зустрічається на всій території."
+    },
+    {
+      "name": "Кіт лісовий",
+      "scientific_name": "Felis silvestris / Schreber, 1777",
+      "order": "Carnivora",
+      "family": "Felidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. Сучасний ареал кота лісового в Україні охоплює Карпатський регіон, західне Полісся (Волинська та Рівненська області), Поділля, а також дельти Дунаю та Дністра."
+    },
+    {
+      "name": "Рись євразійська",
+      "scientific_name": "Lynx lynx / Linnaeus, 1758",
+      "order": "Carnivora",
+      "family": "Felidae",
+      "status_and_distribution": "Рідкісний вид, занесений до Червоної книги України. В Україні номінативна форма поширена на території Полісся — окремі р-ни Волинської, Житомирської, Київської, Рівненської, Чернігівської областей. Карпатська форма трапляється в Карпатах на території Львівської, Закарпатської, Івано-Франківської, Чернівецької областей. До XIX ст. вид був поширений в Карпатах, Поліссі, Лісостепу і Степу."
+    },
+    {
+      "name": "Росомаха",
+      "scientific_name": "Gulo gulo / Linnaeus, 1758",
+      "order": "Carnivora",
+      "family": "Mustelidae",
+      "status_and_distribution": "Вимерлий в Україні вид. До кінця XIX століття — початку XX століття зустрічалася на Поділлі, Поліссі та на півночі Лісостепу."
+    },
+    {
+      "name": "Видра річкова",
+      "scientific_name": "Lutra lutra / Linnaeus, 1758",
+      "order": "Carnivora",
+      "family": "Mustelidae",
+      "status_and_distribution": "Неоцінений вид, занесений до Червоної книги України. В Україні водиться на всій території країни, за винятком Криму."
+    },
+    {
+      "name": "Куна кам'яна",
+      "scientific_name": "Martes foina / Erxleben, 1777",
+      "order": "Carnivora",
+      "family": "Mustelidae",
+      "status_and_distribution": "Куна кам'яна зустрічається на всій території України."
+    },
+    {
+      "name": "Куна лісова",
+      "scientific_name": "Martes martes / Linnaeus, 1758",
+      "order": "Carnivora",
+      "family": "Mustelidae",
+      "status_and_distribution": "Зустрічається у лісах Карпатського регіону, Полісся та Лісостепу, але більш звичним вид є на заході та півночі країни."
+    },
+    {
+      "name": "Борсук європейський",
+      "scientific_name": "Meles meles / Linnaeus, 1758",
+      "order": "Carnivora",
+      "family": "Mustelidae",
+      "status_and_distribution": "В Україні борсук мешкає на всій території та населяє всі природні зони, проте його поселення розподілені нерівномірно. Вважається рідкісним у рівнинних степах південних областей (рівнинний Крим, південь Одеської, Миколаївська, Херсонська, Запорізька області)."
+    },
+    {
+      "name": "Горностай",
+      "scientific_name": "Mustela erminea / Linnaeus, 1758",
+      "order": "Carnivora",
+      "family": "Mustelidae",
+      "status_and_distribution": "Неоцінений вид, занесений до Червоної книги України. В Україні горностай поширений скрізь, окрім Криму та степових приазовських районів Херсонської, Запорізької та Донецької областей."
+    },
+    {
+      "name": "Тхір степовий",
+      "scientific_name": "Mustela eversmanii / Lesson, 1827",
+      "order": "Carnivora",
+      "family": "Mustelidae",
+      "status_and_distribution": "Вид, що зникає, занесений до Червоної книги України. У фауні України представлений двома підвидами: номінативним Mustela eversmanni eversmanni , що поширений на більшій частині країни, окрім правобережного Полісся й Карпат і європейський Mustela eversmanni hungaricus , що мешкає на Закарпатті."
+    },
+    {
+      "name": "Норка європейська",
+      "scientific_name": "Mustela lutreola / Linnaeus, 1761",
+      "order": "Carnivora",
+      "family": "Mustelidae",
+      "status_and_distribution": "Вид, що зникає, занесений до Червоної книги України. Зустрічається норка на всій території України, окрім Кримського півострова. Стабільна чисельність, з тенденцією до збільшення спостерігається на Півдні України у плавнях Дунаю та Дністра."
+    },
+    {
+      "name": "Ласка мала",
+      "scientific_name": "Mustela nivalis / Linnaeus, 1766",
+      "order": "Carnivora",
+      "family": "Mustelidae",
+      "status_and_distribution": "Ласка зустрічається на всій території України."
+    },
+    {
+      "name": "Тхір лісовий",
+      "scientific_name": "Mustela putorius / Linnaeus, 1758",
+      "order": "Carnivora",
+      "family": "Mustelidae",
+      "status_and_distribution": "Неоцінений вид, занесений до Червоної книги України. В Україні зустрічається повсюдно, крім АР Крим."
+    },
+    {
+      "name": "Візон звичайний",
+      "scientific_name": "Neovison vison / Schreber, 1777",
+      "order": "Carnivora",
+      "family": "Mustelidae",
+      "status_and_distribution": "Адвентивний вид. Зустрічається на більшій частині території України, стабільні популяції на заході та півночі країни."
+    },
+    {
+      "name": "Перегузня звичайна",
+      "scientific_name": "Vormela peregusna / Güldenstädt, 1770",
+      "order": "Carnivora",
+      "family": "Mustelidae",
+      "status_and_distribution": "Рідкісний вид, занесений до Червоної книги України. В Україні перегузня поширена на території Запорізької, Донецької та Луганської обл. Основними біотопами є відкриті безлісі простори у Степу, рідше — чагарники, долини річок та узлісся лісових масивів у Лісостепу."
+    },
+    {
+      "name": "Тюлень-монах звичайний",
+      "scientific_name": "Monachus monachus / Hermann, 1779",
+      "order": "Carnivora",
+      "family": "Phocidae",
+      "status_and_distribution": "Вимерлий в Україні вид, що занесений до Червоної книги України. На узбережжі України відмічався в Криму (мис Тарханкут), о. Зміїний, дельті Дунаю."
+    },
+    {
+      "name": "Ракун звичайний",
+      "scientific_name": "Procyon lotor / Linnaeus, 1758",
+      "order": "Carnivora",
+      "family": "Procyonidae",
+      "status_and_distribution": "Адвентивний вид. У дикому вигляді в Україні не зустрічається. Однак відомі випадки, коли бачили групи по 5–10 особин за 10–30 км від кордонів України з Білоруссю, де вони зимували в дуплах вікових дерев. Імовірно, що ці єноти живуть і на теренах України, в північних районах Чернігівської, Київської та Житомирської областей."
+    },
+    {
+      "name": "Ведмідь бурий",
+      "scientific_name": "Ursus arctos / Linnaeus, 1758",
+      "order": "Carnivora",
+      "family": "Ursidae",
+      "status_and_distribution": "Вид, що зникає, занесений до Червоної книги України. Ареал в Україні в минулому охоплював лісову, лісостепову і частково степову зони. Наразі вид зберігся лише в регіоні Карпат. Заходи окремих особин трапляються на Поліссі (Київська та Сумська обл.)."
+    },
+    {
+      "name": "Смугач малий",
+      "scientific_name": "Balaenoptera acutorostrata / Lacépède, 1804",
+      "order": "Cetartiodactyla",
+      "family": "Balaenopteridae",
+      "status_and_distribution": "Фантомний вид фауни України. Було декілька випадків спостереження смугача малого у Чорному морі (у 1880 та 1926 роках)"
+    },
+    {
+      "name": "Зубр",
+      "scientific_name": "Bison bonasus / Linnaeus, 1758",
+      "order": "Cetartiodactyla",
+      "family": "Bovidae",
+      "status_and_distribution": "Реакліматизований вид, що зникає, занесений до Червоної книги України. В Україні раніше зустрічалися в лісних районах по всій країні, нині утримуються на заповідних територіях у Волинський, Київській, Сумській, Львівській, Івано-Франківській, Чернівецькій та Вінницькій областях; іноді заходить до Чорнобильського радіаційно-екологічного біосферного заповідника з території Білорусі."
+    },
+    {
+      "name": "Тур",
+      "scientific_name": "Bos primigenius / Bojanus, 1827",
+      "order": "Cetartiodactyla",
+      "family": "Bovidae",
+      "status_and_distribution": "Вимерлий вид. В Україні населяв степи, лісостепи, мішані ліси й був мисливською твариною, вимер у XVII столітті."
+    },
+    {
+      "name": "Муфлон",
+      "scientific_name": "Ovis musimon / Pallas, 1811",
+      "order": "Cetartiodactyla",
+      "family": "Bovidae",
+      "status_and_distribution": "Адвентивний вид. В Україні муфлон населяє Кримські гори та окремі райони півдня країни (заповідник Асканія-Нова, острів Джарилгач та острів Бирючий)"
+    },
+    {
+      "name": "Козиця звичайна",
+      "scientific_name": "Rupicapra rupicapra / Linnaeus, 1758",
+      "order": "Cetartiodactyla",
+      "family": "Bovidae",
+      "status_and_distribution": "Вимерлий в Україні вид. На території Україні до 19 століття популяція козиць існувала в межах Карпат."
+    },
+    {
+      "name": "Сайгак",
+      "scientific_name": "Saiga tatarica / Linnaeus, 1766",
+      "order": "Cetartiodactyla",
+      "family": "Bovidae",
+      "status_and_distribution": "Вимерлий у дикій природі України вид. У минулому сайгак заселяв степи України на захід до самих Карпат. Вид зник на теренах України у XIX столітті внаслідок прямого переслідування людиною. Сьогодні в Україні утримується у напіввільних умовах у Біосферному заповіднику «Асканія-Нова» та в Парку природи «Беремицьке» на Чернігівщині."
+    },
+    {
+      "name": "Лось звичайний",
+      "scientific_name": "Alces alces / Linnaeus, 1758",
+      "order": "Cetartiodactyla",
+      "family": "Cervidae",
+      "status_and_distribution": "Наприкінці XX століття заселяв усю лісову і лісостепову смугу на південь до Карпат (але в самих Карпатських горах відсутній), Середнього Подніпров'я та Сіверського Дінця. На сьогодні відбувається зворотне скорочення південних меж видового ареалу."
+    },
+    {
+      "name": "Сарна європейська",
+      "scientific_name": "Capreolus capreolus / Linnaeus, 1758",
+      "order": "Cetartiodactyla",
+      "family": "Cervidae",
+      "status_and_distribution": "Типовий вид фауни України. Зустрічається на всій території країни."
+    },
+    {
+      "name": "Олень благородний",
+      "scientific_name": "Cervus elaphus / Linnaeus, 1758",
+      "order": "Cetartiodactyla",
+      "family": "Cervidae",
+      "status_and_distribution": "В Україні зустрічається два підвиди благородного оленя, номінативний — Cervus elaphus hippelaphus, що мешкає на більшій території країни та рідкісний кримський підвид — Cervus elaphus brauneri, що зустрічається у Кримських горах."
+    },
+    {
+      "name": "Олень японський",
+      "scientific_name": "Cervus nippon / Temminck, 1838",
+      "order": "Cetartiodactyla",
+      "family": "Cervidae",
+      "status_and_distribution": "Адвентивний вид. Зустрічається у лісових урочищах по всій Україні."
+    },
+    {
+      "name": "Лань",
+      "scientific_name": "Dama dama / Linnaeus, 1758",
+      "order": "Cetartiodactyla",
+      "family": "Cervidae",
+      "status_and_distribution": "Адвентивний вид. Розводиться на заповідних територіях на всій території України"
+    },
+    {
+      "name": "Дельфін білобокий",
+      "scientific_name": "Delphinus delphis / Linnaeus, 1758",
+      "order": "Cetartiodactyla",
+      "family": "Delphinidae",
+      "status_and_distribution": "Неоцінений вид, занесений до Червоної книги України. Зустрічається по всій акваторії територіальних вод України в Чорному морі, представлений підвидом Delphinus delphis ponticus."
+    },
+    {
+      "name": "Афаліна звичайна",
+      "scientific_name": "Tursiops truncatus / Montagu, 1821",
+      "order": "Cetartiodactyla",
+      "family": "Delphinidae",
+      "status_and_distribution": "Рідкісний вид, занесений до Червоної книги України. Трапляється по всій акваторії Чорного моря, включаючи територіальні води України. У прибережних зонах і на мілководдях зустрічальність відносно вища, особливо в весняний і осінній періоди. В Чорному морі представлений ендемічним підвидом Tursiops truncatus ponticus."
+    },
+    {
+      "name": "Фоцена звичайна",
+      "scientific_name": "Phocoena phocoena / Linnaeus, 1758",
+      "order": "Cetartiodactyla",
+      "family": "Phocoenidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. Трапляється у всій акваторії територіальних вод України у Чорному та Азовському морях. У фауні України представлений ендемічним підвидом Phocoena phocoena relicta."
+    },
+    {
+      "name": "Свиня дика",
+      "scientific_name": "Sus scrofa / Linnaeus, 1758",
+      "order": "Cetartiodactyla",
+      "family": "Suidae",
+      "status_and_distribution": "В Україні вид поширений у Карпатах (до висоти 1 800 м), Кримських горах, у лісовій, лісостеповій смугах, а також у лісах і сільськогосподарських угіддях степової зони."
+    },
+    {
+      "name": "Довгокрил звичайний",
+      "scientific_name": "Miniopterus schreibersii / Kuhl, 1817",
+      "order": "Chiroptera",
+      "family": "Miniopteridae",
+      "status_and_distribution": "Вимерлий на території України вид, занесений до Червоної книги. На початку XX століття був знаний як чисельний вид, що був поширений в Криму та на Закарпатті. Останній раз зафіксовано в Криму — в 1947 р., а в Закарпатській обл. — в 1993 р."
+    },
+    {
+      "name": "Підковик великий",
+      "scientific_name": "Rhinolophus ferrumequinum / Schreber, 1774",
+      "order": "Chiroptera",
+      "family": "Rhinolophidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. Є одним з домінантів печерних скупчень кажанів в Криму та на Закарпатті (поза межами цих регіонів відома лише одна реєстрація в Чернівецькій області)."
+    },
+    {
+      "name": "Підковик малий",
+      "scientific_name": "Rhinolophus hipposideros / Bechstein, 1800",
+      "order": "Chiroptera",
+      "family": "Rhinolophidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. На території Україні поширений у карпатському регіоні, Поділлі, Придністров’ї, Криму."
+    },
+    {
+      "name": "Широковух звичайний",
+      "scientific_name": "Barbastella barbastellus / Schreber, 1774",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Вид, що зникає, занесений до Червоної книги України. Основними місцями перебування є лісова та лісостепова смуги Правобережжя, Карпатські та Кримські гори. Знайдений в Київській, Житомирській, Львівській, Івано-Франківській, Закарпатській, Черкаській, Кіровоградській, Хмельницькій областях і в Криму."
+    },
+    {
+      "name": "Пергач північний",
+      "scientific_name": "Eptesicus nilssonii / Keyserling & Blasius, 1839",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Рідкісний вид, занесений до Червоної книги України. Територією Україні проходить південна межа ареалу, ареал обмежений західними та північними областями (Карпати, Полісся), кілька переважно давніх знахідок відомо з Середнього Подніпров’я та Слобожанщини. Карпатська популяція ізольована від поліської."
+    },
+    {
+      "name": "Пергач пізній",
+      "scientific_name": "Eptesicus serotinus / Schreber, 1774",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. Поширений на всій території України. Звичайний вид Поділля та Придніпров’я, Рідше трапляється в інших регіонах: Поліссі, Карпатах, гірському Криму та степу."
+    },
+    {
+      "name": "Нічниця довговуха",
+      "scientific_name": "Myotis bechsteinii / Kuhl, 1817",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. Поширення в Україні обмежене Карпатами, прикарпатськими областями та Поділлям."
+    },
+    {
+      "name": "Нічниця гостровуха",
+      "scientific_name": "Myotis blythii / Tomes, 1857",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. На території Україні поширений в Криму, на Закарпатті та у Середньому Придністров’ї."
+    },
+    {
+      "name": "Нічниця Брандта",
+      "scientific_name": "Myotis brandtii / Eversmann, 1845",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Рідкісний вид, занесений до Червоної книги України. Територією України проходить південна межа ареалу, поширення виду в Україні залишається слабо вивченим, дотепер відомо лише дванадцять зимових і літніх місцезнаходжень на території Карпат, Прикарпаття та Придінців'я."
+    },
+    {
+      "name": "Нічниця ставкова",
+      "scientific_name": "Myotis dasycneme / Boie, 1825",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Рідкісний вид, занесений до Червоної книги України. Зустрічається спорадично на всій території країни, переважно у Львівській, Київській, Полтавській, Харківській, Одеській, Тернопільській, Вінницькій та Донецькій областях."
+    },
+    {
+      "name": "Нічниця водяна",
+      "scientific_name": "Myotis daubentonii / Kuhl, 1817",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. Поширений на більшій частині території країни, за винятком Криму та деяких ділянок півдня степової зони."
+    },
+    {
+      "name": "Нічниця триколірна",
+      "scientific_name": "Myotis emarginatus / É. Geoffroy, 1806",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Вид, що зникає, занесений до Червоної книги України. Знайдений у Криму, на Закарпатті та на півночі Чернівецької області."
+    },
+    {
+      "name": "Нічниця велика",
+      "scientific_name": "Myotis myotis / Borkhausen, 1797",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Основними регіонами поширення є Карпати та Прикарпаття у межах Львівської, Закарпатської, Івано-Франківської, Тернопільської, Хмельницької та Чернівецької областей."
+    },
+    {
+      "name": "Нічниця вусата",
+      "scientific_name": "Myotis mystacinus / Kuhl, 1817",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "На території Україні поширення виду обмежене західними областями (підвид Myotis mystacinus alcathoe ) та приморськими степами й Гірським Кримом (підвид Myotis mystacinus aurascens)."
+    },
+    {
+      "name": "Нічниця війчаста",
+      "scientific_name": "Myotis nattereri / Kuhl, 1817",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. Зустрічається спорадично по всій країні, зокрема в окремих місцях Закарпатської, Львівської, Хмельницької, Чернівецької, Житомирської, Вінницької, Одеської та Черкаської областей, Криму."
+    },
+    {
+      "name": "Вечірниця велетенська",
+      "scientific_name": "Nyctalus lasiopterus / Schreber, 1780",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Вид, що зникає, занесений до Червоної книги України. Більшість знахідок виду належні до лісостепової та степової зон, окремі знахідки відомі з Полісся та Кримських гір."
+    },
+    {
+      "name": "Вечірниця мала",
+      "scientific_name": "Nyctalus leisleri / Kuhl, 1817",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Рідкісний вид, занесений до Червоної книги України. Спорадично поширена на більшій частині території країни, окрім приморських районів Запорізької та Донецької областей та високогірних районів Карпат."
+    },
+    {
+      "name": "Вечірниця дозірна",
+      "scientific_name": "Nyctalus noctula / Schreber, 1780",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. Зустрічається на всій території країни, надаючи перевагу лісним та лісостеповим районам."
+    },
+    {
+      "name": "Нетопир середземноморський",
+      "scientific_name": "Pipistrellus kuhlii / Khul, 1817",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. Починаючи з 1990-х років поширився майже на всій території України, окрім західного Полісся та більшої частини Карпат."
+    },
+    {
+      "name": "Нетопир лісовий",
+      "scientific_name": "Pipistrellus nathusii / Keyserling & Blasius, 1839",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Неоцінений вид, занесений до Червоної книги України. Є звичайним видом на Поліссі, нечисленний — у Лісостепу та Карпатах, Рідкісний — на Поділлі, у степовій зоні та Криму."
+    },
+    {
+      "name": "Нетопир карлик",
+      "scientific_name": "Pipistrellus pipistrellus / Schreber, 1774",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. Звичайний вид на Закарпатті, нечисленний на Поліссі та у Лісостепу, Рідкісний на Поділлі, в Карпат і Криму, у степовій частині країни — дуже рідкісний у виводковий період і звичайний під час міграцій."
+    },
+    {
+      "name": "Нетопир пігмей",
+      "scientific_name": "Pipistrellus pygmaeus / Leach, 1825",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Неоцінений вид, занесений до Червоної книги України. Є нечисленним видом на Поліссі, у Лісостепу та Придінців'ї, рідкісний — на Поділлі й Закарпатті."
+    },
+    {
+      "name": "Нетопир кажановидний",
+      "scientific_name": "Pipistrellus savii / Bonaparte, 1837",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Рідкісний вид, занесений до Червоної книги. Українська частина ареалу представлена двома сегментами у приморській зоні Головного пасма Кримських гір, на ділянках КараДаг – Судак і Ялта – Алупка"
+    },
+    {
+      "name": "Вухань звичайний",
+      "scientific_name": "Plecotus auritus / Linnaeus, 1758",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. Поширений на всій території, окрім степових районів, ізольовано у Гірському Криму. Найбільш суцільним є ареал у Поліссі."
+    },
+    {
+      "name": "Вухань австрійський",
+      "scientific_name": "Plecotus austriacus / Fischer, 1829",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Рідкісний вид, занесений до Червоної книги України. Поширення виду в Україні обмежене переважно західними (Закарпатська, Львівська, Івано-франківська та Тернопільська) та приморськими (Одеська, Херсонська, Запорізька та Крим) областями."
+    },
+    {
+      "name": "Лилик двоколірний",
+      "scientific_name": "Vespertilio murinus / Linnaeus, 1758",
+      "order": "Chiroptera",
+      "family": "Vespertilionidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. Зустрічається спорадично на всій території України."
+    },
+    {
+      "name": "Їжак європейський",
+      "scientific_name": "Erinaceus europaeus / Linnaeus, 1758",
+      "order": "Eulipotyphla",
+      "family": "Erinaceidae",
+      "status_and_distribution": "Цей вид інколи (особливо у давній літературі) згадують для фауни України, проте скоріш за все це був інший вид — їжак білочеревий (Erinaceus roumanicus), який є більш характерним для України."
+    },
+    {
+      "name": "Їжак білочеревий",
+      "scientific_name": "Erinaceus roumanicus / Barrett-Hamilton, 1900",
+      "order": "Eulipotyphla",
+      "family": "Erinaceidae",
+      "status_and_distribution": "Мешкає по узліссях листяних лісів, степових ярах, балках, берегах каналів і лісосмугах на всій території України"
+    },
+    {
+      "name": "Їжак вухатий",
+      "scientific_name": "Hemiechinus auritus / Gmelin, 1770",
+      "order": "Eulipotyphla",
+      "family": "Erinaceidae",
+      "status_and_distribution": "Вид, що зникає, занесений до Червоної книги України. Знахідки на території країни відомі з Луганщини та Донеччини."
+    },
+    {
+      "name": "Білозубка білочерева",
+      "scientific_name": "Crocidura leucodon / Hermann, 1780",
+      "order": "Eulipotyphla",
+      "family": "Soricidae",
+      "status_and_distribution": "Недостатньо відомий вид, занесений до Червоної книги України. Ще 50 років тому мешкав по всій Україні. Зараз зустрічається на півдні в цілинних степах Херсонської області та у Криму, а також на заході у Волинській, Львівській, Івано-Франківській, Чернівецькій та Закарпатській областях."
+    },
+    {
+      "name": "Білозубка мала",
+      "scientific_name": "Crocidura suaveolens / Pallas, 1811",
+      "order": "Eulipotyphla",
+      "family": "Soricidae",
+      "status_and_distribution": "Зустрічається у всіх природних зонах на всій території України."
+    },
+    {
+      "name": "Рясоніжка мала",
+      "scientific_name": "Neomys anomalus / Cabrera, 1907",
+      "order": "Eulipotyphla",
+      "family": "Soricidae",
+      "status_and_distribution": "Рідкісний реліктовий вид, занесений до червоної книги України. На території України вид поширений у лісовій і лісостеповій зонах Правобережжя, у Карпатах, у плавнях Дніпра та Дунаю, у Кримських горах, на Лівобережжі — спорадично в лісовій і лісостеповій зонах."
+    },
+    {
+      "name": "Рясоніжка велика",
+      "scientific_name": "Neomys fodiens / Pennant, 1771",
+      "order": "Eulipotyphla",
+      "family": "Soricidae",
+      "status_and_distribution": "В Україні вид відомий найбільше з Карпат і суміжних з Карпатами регіонах, спорадично реєструється в інших областях, на схід — до Сумщини, Харківщини, північної Луганщини та Донеччини. Не зустрічається у степовій зоні та Криму."
+    },
+    {
+      "name": "Мідиця альпійська",
+      "scientific_name": "Sorex alpinus / Schinz, 1837",
+      "order": "Eulipotyphla",
+      "family": "Soricidae",
+      "status_and_distribution": "Рідкісний реліктовий вид, занесений до Червоної книги України. На території Україні населяє лісовий і субальпійський пояс Карпат у межах Закарпатської та Івано-Франківської областей."
+    },
+    {
+      "name": "Мідиця звичайна",
+      "scientific_name": "Sorex araneus / Linnaeus, 1758",
+      "order": "Eulipotyphla",
+      "family": "Soricidae",
+      "status_and_distribution": "В Україні — один з найпоширеніших видів своєї родини, найхарактерніший для лісової та лісостепової смуг, долинами річок і мережею байраків проникає глибоко у степ."
+    },
+    {
+      "name": "Мідиця середня",
+      "scientific_name": "Sorex caecutiens / Laxmann, 1788",
+      "order": "Eulipotyphla",
+      "family": "Soricidae",
+      "status_and_distribution": "Мешкає у лісовій і лісостеповій зонах."
+    },
+    {
+      "name": "Мідиця мала",
+      "scientific_name": "Sorex minutus / Linnaeus, 1766",
+      "order": "Eulipotyphla",
+      "family": "Soricidae",
+      "status_and_distribution": "Зустрічається на всій території України, за винятком південних степових районів, також мешкає у гірському Криму."
+    },
+    {
+      "name": "Хохуля руська",
+      "scientific_name": "Desmana moschata / Linnaeus, 1758",
+      "order": "Eulipotyphla",
+      "family": "Talpidae",
+      "status_and_distribution": "Рідкісний реліктовий вид, занесений до Червоної книги України. У межах України дніпровська популяція проіснувала до початку минулого століття, донська (у басейні Сіверського Дінця) — до 1980-х рр. З 1970-х рр. хохулю регулярно відмічають у верхній течії Сейму."
+    },
+    {
+      "name": "Кріт європейський",
+      "scientific_name": "Talpa europaea / Linnaeus, 1758",
+      "order": "Eulipotyphla",
+      "family": "Talpidae",
+      "status_and_distribution": "Типовий вид фауни України, зустрічається на всій території країни."
+    },
+    {
+      "name": "Заєць сірий",
+      "scientific_name": "Lepus europaeus / Pallas, 1778",
+      "order": "Lagomorpha",
+      "family": "Leporidae",
+      "status_and_distribution": "Типовий вид фауни України, зустрічається по всій країні, уникаючи суцільних лісових насаджень і районів з високим сніговим покровом."
+    },
+    {
+      "name": "Заєць білий",
+      "scientific_name": "Lepus timidus / Linnaeus, 1758",
+      "order": "Lagomorpha",
+      "family": "Leporidae",
+      "status_and_distribution": "Рідкісний вид, занесений до Червоної книги України. До 19 століття водився в Карпатах, до останнього часу вважався зниклим й в інших регіонах країни. Зараз перевірено відмічений у північних районах Сумщини, Чернігівщини та Житомирщини, передбачається мешкання в сусідніх районах Рівненської області."
+    },
+    {
+      "name": "Кріль європейський",
+      "scientific_name": "Oryctolagus cuniculus / Linnaeus, 1758",
+      "order": "Lagomorpha",
+      "family": "Leporidae",
+      "status_and_distribution": "Адвентивний вид. У XIX ст. дикого кролика завезено на південь України — в Одеську, Миколаївську, Херсонську області та АР Крим, де вони утворили стабільні популяції."
+    },
+    {
+      "name": "Кінь дикий",
+      "scientific_name": "Equus ferus / Boddaert, 1785",
+      "order": "Perissodactyla",
+      "family": "Equidae",
+      "status_and_distribution": "Зниклий у природі вид, занесений до Червоної книги України. На території України раніше був досить численний тарпан (Equus ferus ferus), що зустрічався на всій території, але вимер у 1918 році. З 2014 року в Україні запущений проєкт з розведення тарпаноподібних коней, близько 30 особин завезено в Парк природи «Беремицьке» (Козелецький район, Чернігівська область). Крім того, в Україні акліматизовано коней Пржевальського (Equus ferus przewalskii) у заповіднику Асканія-Нова та в Чорнобильській зоні відчуження."
+    },
+    {
+      "name": "Кулан",
+      "scientific_name": "Equus hemionus / Pallas, 1775",
+      "order": "Perissodactyla",
+      "family": "Equidae",
+      "status_and_distribution": "Вимерлий у дикій природі України та реакліматизований вид. З території України підвид Туркменський кулан (Equus hemionus kulan) зник близько 17 століття, наразі реакліматизований у заповіднику Асканія-Нова, на острові Бирючий і в заказнику \"Тарутинський степ\"."
+    },
+    {
+      "name": "Бобер європейський",
+      "scientific_name": "Castor fiber / Linnaeus, 1758",
+      "order": "Rodentia",
+      "family": "Castoridae",
+      "status_and_distribution": "На середину 20 ст. вид мав низьку чисельність і обмежене поширення. На той час в Україні окремі колонії європейських бобрів збереглись по річках Київської, Чернігівської, Житомирської, Волинської областей і на півночі Донецької області. Тепер бобри мешкають майже на всій території України, крім більшої частини степу, Криму."
+    },
+    {
+      "name": "Щур водяний",
+      "scientific_name": "Arvicola amphibius / Linnaeus, 1758",
+      "order": "Rodentia",
+      "family": "Cricetidae",
+      "status_and_distribution": "Зустрічається у водоймах на всій території України."
+    },
+    {
+      "name": "Щур гірський",
+      "scientific_name": "Arvicola scherman / Shaw, 1801",
+      "order": "Rodentia",
+      "family": "Cricetidae",
+      "status_and_distribution": "В Україні щур гірський мешкає у Карпатах і сусідніх із ними районах"
+    },
+    {
+      "name": "Снігурка звичайна",
+      "scientific_name": "Chionomys nivalis / Martins, 1842",
+      "order": "Rodentia",
+      "family": "Cricetidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. Відомі знахідки в Україні належать до субальпіки в межах висот 1300–2000 метрів над рівнем моря. Ареал в Україні фрагментований на кілька ділянок на Чорногорі та Ґорґанах (можливо, також Свидовці й Марамарошах)."
+    },
+    {
+      "name": "Хом'ячок сірий",
+      "scientific_name": "Cricetulus migratorius / Pallas, 1773",
+      "order": "Rodentia",
+      "family": "Cricetidae",
+      "status_and_distribution": "Недостатньо відомий вид, занесений до Червоної книги України. Зустрічається у степовій зоні, Лісостепу та Криму. у перший половині XX ст. його також знаходили на південних районах Київської, Сумської та Чернігівської обл."
+    },
+    {
+      "name": "Хом'як звичайний",
+      "scientific_name": "Cricetus cricetus / Linnaeus, 1758",
+      "order": "Rodentia",
+      "family": "Cricetidae",
+      "status_and_distribution": "Неоцінений вид, занесений до Червоної книги України. На території Україні в середині XX ст. був поширений повсюдно, за винятком високогір’я. Зараз у континентальній Україні трапляється спорадично на всій території, на більшій частині АР Крим звичайний вид."
+    },
+    {
+      "name": "Сліпушок степовий",
+      "scientific_name": "Ellobius talpinus / Pallas, 1770",
+      "order": "Rodentia",
+      "family": "Cricetidae",
+      "status_and_distribution": "Вид, що зникає, занесений до Червоної книги України. Раніше зустрічався по всій степовій зоні на схід від Південного Бугу. Наразі західний сегмент ареалу суттєво скорочується і відносно потужні популяції збереглися лише у Степовому Криму та Придінців’ї."
+    },
+    {
+      "name": "Строкатка степова",
+      "scientific_name": "Lagurus lagurus / Pallas, 1773",
+      "order": "Rodentia",
+      "family": "Cricetidae",
+      "status_and_distribution": "Вид, що зникає, занесений до Червоної книги України. Поширений на схід від Дніпра в межах степової та лісостепової зон. Ареал інтенсивно скорочується, на теренах Придніпровської низовини вид, ймовірно, зник."
+    },
+    {
+      "name": "Полівка північна",
+      "scientific_name": "Microtus agrestis / Linnaeus, 1761",
+      "order": "Rodentia",
+      "family": "Cricetidae",
+      "status_and_distribution": "Зустрічається на всій території України, за винятком степових регіонів і Криму."
+    },
+    {
+      "name": "Полівка звичайна",
+      "scientific_name": "Microtus arvalis / Pallas, 1778",
+      "order": "Rodentia",
+      "family": "Cricetidae",
+      "status_and_distribution": "Вид широко розповсюджений у фауні України, його ареал займає все Правобережжя та на північ Лівобережжя (Чернігівське Полісся)."
+    },
+    {
+      "name": "Полівка лучна",
+      "scientific_name": "Microtus levis / Miller, 1908",
+      "order": "Rodentia",
+      "family": "Cricetidae",
+      "status_and_distribution": "В Україні поширення виду обмежено переважно степовою і лісостеповою смугами."
+    },
+    {
+      "name": "Полівка алтайська",
+      "scientific_name": "Microtus obscurus / Eversmann, 1840",
+      "order": "Rodentia",
+      "family": "Cricetidae",
+      "status_and_distribution": "В Україні вид поширений у двох ізольованих один від одного регіонах — у Криму та на Луганщині. У фауні Криму він знаний як відокремлений від інших, географічно ізольований підвид Microtus obscurus iphigenia."
+    },
+    {
+      "name": "Полівка економка",
+      "scientific_name": "Microtus oeconomus / Pallas, 1776",
+      "order": "Rodentia",
+      "family": "Cricetidae",
+      "status_and_distribution": "В Україні вид зустрічається у лісовій і лісостеповій зонах."
+    },
+    {
+      "name": "Полівка соціальна",
+      "scientific_name": "Microtus socialis / Pallas, 1773",
+      "order": "Rodentia",
+      "family": "Cricetidae",
+      "status_and_distribution": "Ареалом проживання є степова зона Лівобережжя та Крим."
+    },
+    {
+      "name": "Полівка підземна",
+      "scientific_name": "Microtus subterraneus / de Selys-Longchamps, 1836",
+      "order": "Rodentia",
+      "family": "Cricetidae",
+      "status_and_distribution": "В Україні населяє Кримські гори та більшість іншої території країни, крім південного степу."
+    },
+    {
+      "name": "Полівка татринська",
+      "scientific_name": "Microtus tatricus / Kratochvíl, 1952",
+      "order": "Rodentia",
+      "family": "Cricetidae",
+      "status_and_distribution": "Рідкісний вид, занесений до Червоної книги України.Вузькоареальний вид, відомий суто з Карпатської дуги, де населяє смугу букових і буково-ялинових лісів в межах висот 300–1000 м. Більшість знахідок в Україні належить до Чорногірського масиву (Закарпатська, Івано-Франківська області)."
+    },
+    {
+      "name": "Нориця руда",
+      "scientific_name": "Myodes glareolus / Schreber, 1780",
+      "order": "Rodentia",
+      "family": "Cricetidae",
+      "status_and_distribution": "Поширений у лісовій і лісостеповій природних зонах України, Карпатами. Час від часу, заселяє північ степової зони"
+    },
+    {
+      "name": "Ондатра",
+      "scientific_name": "Ondatra zibethicus / Linnaeus, 1766",
+      "order": "Rodentia",
+      "family": "Cricetidae",
+      "status_and_distribution": "Адвентивний вид. В Україну ондатра вперше була завезена в 1944 році, відтоді розповсюдилась по всій країні. Зазвичай вони населяють заболочені райони біля прісноводних або солоноводних водоймищ, річок, озер або ставків, у міру того, як болота зникають в результаті людської діяльності, переселяється до районів зрошувальних каналів."
+    },
+    {
+      "name": "Тушкан великий",
+      "scientific_name": "Allactaga major / Kerr, 1792",
+      "order": "Rodentia",
+      "family": "Dipodidae",
+      "status_and_distribution": "Рідкісний вид, занесений до Червоної книги України. Мешкає на відкритих ландшафтах у Київській, Полтавській, Сумській, Черкаській, Чернігівській, Харківській та у всіх степових областях, окрім Одеської."
+    },
+    {
+      "name": "Тушканчик малий",
+      "scientific_name": "Pygeretmus pumilio / (Kerr, 1792)",
+      "order": "Rodentia",
+      "family": "Dipodidae",
+      "status_and_distribution": "У доісторичні часи був поширений на Слобожанщині, Полтавщині й півдні України. Посилаючись на описи О. Д. Нордманна, допускається, що в Криму цей гризун мешкав іще в середині XIX століття. Зараз регіонально вимер."
+    },
+    {
+      "name": "Кандибка пустельний",
+      "scientific_name": "Stylodipus telum / Lichtenstein, 1823",
+      "order": "Rodentia",
+      "family": "Dipodidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. На території Україні поширення обмежено аренами Нижнього Дніпра (Херсонська область, частка Миколаївської області на Кінбурнському півострові)."
+    },
+    {
+      "name": "Мишівка лісова",
+      "scientific_name": "Sicista betulina / Pallas, 1779",
+      "order": "Rodentia",
+      "family": "Sminthidae",
+      "status_and_distribution": "Рідкісний вид, занесений до Червоної книги України. Поширений у лісовій, лісостеповій зонах і в Карпатах."
+    },
+    {
+      "name": "Мишівка темна",
+      "scientific_name": "Sicista severtzovi / Ognev, 1935",
+      "order": "Rodentia",
+      "family": "Sminthidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. Раніше був поширений у степовій зоні на схід від Дніпра. Наразі в Україні перевірено відомий лише за знахідками з лівобережжя Сіверського Дінця."
+    },
+    {
+      "name": "Мишівка донська",
+      "scientific_name": "Sicista strandi / Formozov, 1931",
+      "order": "Rodentia",
+      "family": "Sminthidae",
+      "status_and_distribution": "Вразливий вид, занесений до Червоної книги України. У минулому був поширений у байрачних степах Придінців'я. Наразі перевірені знахідки в Україні відомі лише з Луганщини, переважно з заповідних ділянок Стрільцівського та Провальського степів."
+    },
+    {
+      "name": "Мишівка степова",
+      "scientific_name": "Sicista subtilis / Pallas, 1773",
+      "order": "Rodentia",
+      "family": "Sminthidae",
+      "status_and_distribution": "Вид, що зникає, занесений до Червоної книги України. Поширена від Південного Бугу на схід до Сіверського Дінця в межах степової та лісостепової зон, включаючи Крим. Виходячи з останніх досліджень, у межиріччі Бугу та Дністра вид, ймовірно, зник."
+    },
+    {
+      "name": "Нутрія",
+      "scientific_name": "Myocastor coypus / (Molina, 1782)",
+      "order": "Rodentia",
+      "family": "Echimyidae",
+      "status_and_distribution": "Адвентивний вид. Трапляється в Україні переважно в місцях штучного утримання й розведення, проте демонструє тенденцію до натуралізації."
+    },
+    {
+      "name": "Соня лісова",
+      "scientific_name": "Dryomys nitedula / Pallas, 1778",
+      "order": "Rodentia",
+      "family": "Gliridae",
+      "status_and_distribution": "Зустрічається у лісовій і лісостеповій зонах, а також у Карпатах."
+    },
+    {
+      "name": "Жолудниця європейська",
+      "scientific_name": "Eliomys quercinus / Linnaeus, 1766",
+      "order": "Rodentia",
+      "family": "Gliridae",
+      "status_and_distribution": "Вид, що зникає, занесений до Червоної книги України. Знахідки відомі у Черкаській, Київській, Рівненській і Закарпатській областях. Ареал інтенсивно скорочується. Вид нині зберігся на Волині та у Центральному Поліссі."
+    },
+    {
+      "name": "Вовчок сірий",
+      "scientific_name": "Glis glis / Linnaeus, 1766",
+      "order": "Rodentia",
+      "family": "Gliridae",
+      "status_and_distribution": "В Україні поширений у лісовій, лісостеповій зонах, Карпатах і лісових насадженнях північного степу."
+    },
+    {
+      "name": "Ліскулька",
+      "scientific_name": "Muscardinus avellanarius / Linnaeus, 1758",
+      "order": "Rodentia",
+      "family": "Gliridae",
+      "status_and_distribution": "Цей вид характерний для лісових районів західних, центральних і північних областей України."
+    },
+    {
+      "name": "Аподемус польовий",
+      "scientific_name": "Apodemus agrarius / Pallas, 1771",
+      "order": "Rodentia",
+      "family": "Muridae",
+      "status_and_distribution": "В Україні вид найхарактерніший для лісової і лісостепової смуг, але долинами великих рік проникає далеко на південь, вглиб степової зони, де нерідко формує потужні популяції в заплавах дельт великих річок."
+    },
+    {
+      "name": "Мишак жовтогорлий",
+      "scientific_name": "Sylvaemus flavicollis / Melchior, 1834",
+      "order": "Rodentia",
+      "family": "Muridae",
+      "status_and_distribution": "Спорадично мешкає на всій території України, надаючи перевагу лісовим регіонам."
+    },
+    {
+      "name": "Мишак лісовий",
+      "scientific_name": "Sylvaemus sylvaticus / Linnaeus, 1758",
+      "order": "Rodentia",
+      "family": "Muridae",
+      "status_and_distribution": "Спорадично мешкає на всій території України, уникаючи відкритих степових районів півдня країни."
+    },
+    {
+      "name": "Мишак уральський",
+      "scientific_name": "Sylvaemus uralensis / Pallas, 1811",
+      "order": "Rodentia",
+      "family": "Muridae",
+      "status_and_distribution": "Зустрічається на всій території України."
+    },
+    {
+      "name": "Мишак степовий",
+      "scientific_name": "Sylvaemus witherbyi / Pallas, 1811",
+      "order": "Rodentia",
+      "family": "Muridae",
+      "status_and_distribution": "Мешкає у деяких степових районах півдня країни (південні Миколаївська, Херсонська області та рівнинний Крим)"
+    },
+    {
+      "name": "Мишка лучна",
+      "scientific_name": "Micromys minutus / Pallas, 1771",
+      "order": "Rodentia",
+      "family": "Muridae",
+      "status_and_distribution": "Мешкає на всій території України, віддаючи перевагу відкритим ландшафтам."
+    },
+    {
+      "name": "Миша хатня",
+      "scientific_name": "Mus musculus / Linnaeus, 1758",
+      "order": "Rodentia",
+      "family": "Muridae",
+      "status_and_distribution": "Адвентивний вид. Зустрічається на всій території України."
+    },
+    {
+      "name": "Миша курганцева",
+      "scientific_name": "Mus spicilegus / Petényi, 1882",
+      "order": "Rodentia",
+      "family": "Muridae",
+      "status_and_distribution": "В межах України вид поширений в степу, проте за останні десятиліття його ареал суттєво розширився на північ у Лісостеп."
+    },
+    {
+      "name": "Пацюк коричневий",
+      "scientific_name": "Rattus norvegicus / Berkenhout, 1769",
+      "order": "Rodentia",
+      "family": "Muridae",
+      "status_and_distribution": "Адвентивний вид. Зустрічається на всій території України."
+    },
+    {
+      "name": "Пацюк чорний",
+      "scientific_name": "Rattus rattus / Linnaeus, 1758",
+      "order": "Rodentia",
+      "family": "Muridae",
+      "status_and_distribution": "Адвентивний вид. За межами людських поселень зустрічається тільки у двох районах — у ялівцевих лісах південнобережжя Криму (де вважається реліктовим видом) та у глухих куточках Полісся, де в зимовий час стає синантропом, проте влітку виселяється у природу."
+    },
+    {
+      "name": "Бабак степовий",
+      "scientific_name": "Marmota bobak / Muller, 1776",
+      "order": "Rodentia",
+      "family": "Sciuridae",
+      "status_and_distribution": "Ще у 18—19 століттях був поширений в степовій зоні. Наразі в Україні бабаки збереглися в окремих районах на Харківщині та Луганщині У межах Регіонального ландшафтного парку «Диканський» на Полтавщині успішно проводиться акліматизація бабаків."
+    },
+    {
+      "name": "Бабак альпійський",
+      "scientific_name": "Marmota marmota / Linnaeus, 1758",
+      "order": "Rodentia",
+      "family": "Sciuridae",
+      "status_and_distribution": "Вимерлий в Україні вид. На території Українських Карпат колись мешкав підвид бабака альпійського — широкомордий альпійський бабак (Marmota marmota latirostris), проте на початку 20 століття був повністю винищений. Зараз обговорюються спроби його реінтродукції, бажаного цього ж підвиду, але через його невелику численність необхідні заходи з охорони переселеної популяції, що уповільнить здійснення конкретних кроків."
+    },
+    {
+      "name": "Політуха сибірська",
+      "scientific_name": "Pteromys volans / Linnaeus, 1758",
+      "order": "Rodentia",
+      "family": "Sciuridae",
+      "status_and_distribution": "Вимерлий в Україні вид. У XVIII та на початку XX століття цей вид згадували для північних частин країни (Сумщина та Чернігівщина)"
+    },
+    {
+      "name": "Вивірка звичайна",
+      "scientific_name": "Sciurus vulgaris / Linnaeus, 1758",
+      "order": "Rodentia",
+      "family": "Sciuridae",
+      "status_and_distribution": "В Україні вивірки мешкають переважно в межах лісової зони (Карпати, Полісся, Лісостеп), проте завдяки численним спробам їхнього розселення зустрічаються у паркових зонах і приміських лісах багатьох районів, у тому числі й у межах степової зони. В України цей вид представлений кількома підвидами: вивірка українська ( Sciurus vulgaris ukrainicus ) — на більшій частині території країни, вивірка карпатська ( Sciurus vulgaris carpathicus ) — у гірській та передгірній смузі Карпат, вивірка телеутка ( Sciurus vulgaris exalbidus ) — акліматизована в Криму і в Подінців'ї."
+    },
+    {
+      "name": "Ховрах європейський",
+      "scientific_name": "Spermophilus citellus / Linnaeus, 1766",
+      "order": "Rodentia",
+      "family": "Sciuridae",
+      "status_and_distribution": "У 1970-х траплявся в Закарпатській, Чернівецькій, Хмельницькій і Вінницькій областях, у 1980-х був рідкісним на березі Дністра. Згідно з ЧКУ (2009) може вважатися регіонально вимерлим."
+    },
+    {
+      "name": "Ховрах одеський",
+      "scientific_name": "Spermophilus odessanus / (Nordmann 1842)",
+      "order": "Rodentia",
+      "family": "Sciuridae",
+      "status_and_distribution": "Згідно з ЧКУ (2009) вид поширений на південному заході України (Одеська, Миколаївська й Херсонська області), поодинокі колонії залишились у Волинській, Житомирській і Дніпропетровській областях"
+    },
+    {
+      "name": "Ховрах малий",
+      "scientific_name": "Spermophilus pygmaeus / Pallas, 1778",
+      "order": "Rodentia",
+      "family": "Sciuridae",
+      "status_and_distribution": "Поширений у сухій степовій місцевості: на південному сході, Дніпропетровщині, Херсонщині, Криму."
+    },
+    {
+      "name": "Ховрах крапчастий",
+      "scientific_name": "Spermophilus suslicus / Güldenstädt, 1770",
+      "order": "Rodentia",
+      "family": "Sciuridae",
+      "status_and_distribution": "Згідно з ЧКУ (2009) це нечисленний вид, колонії якого знаходяться в Луганській і Харківській областях"
+    },
+    {
+      "name": "Сліпак піщаний",
+      "scientific_name": "Spalax arenarius / Reshetnik, 1939",
+      "order": "Rodentia",
+      "family": "Spalacidae",
+      "status_and_distribution": "Ендемік півдня України, а саме нижньодніпровського піщаного лісостепу й лук . Основна частина населення перебуває в межах Чорноморського біосферного заповідника . За межами заповідника населення дуже фрагментоване."
+    },
+    {
+      "name": "Сліпак буковинський",
+      "scientific_name": "Spalax graecus / Nehring, 1898",
+      "order": "Rodentia",
+      "family": "Spalacidae",
+      "status_and_distribution": "Зустрічаються у південно-західній Україні. Живуть на схилах гір, іноді на сіножатях і посівах багаторічних трав."
+    },
+    {
+      "name": "Сліпак понтичний",
+      "scientific_name": "Spalax leucodon / Nordmann, 1840",
+      "order": "Rodentia",
+      "family": "Spalacidae",
+      "status_and_distribution": "В Україні вид мешкає у північно-західному Причорномор’ї (Одеська область), Буковина (межиріччя Дністра і Прута)."
+    },
+    {
+      "name": "Сліпак звичайний",
+      "scientific_name": "Spalax microphthalmus / Nehring, 1897",
+      "order": "Rodentia",
+      "family": "Spalacidae",
+      "status_and_distribution": "Найпотужніші популяції збереглися на сході України, в Донецько-Донських степах."
+    },
+    {
+      "name": "Сліпак подільський",
+      "scientific_name": "Spalax zemni / Erxleben, 1777",
+      "order": "Rodentia",
+      "family": "Spalacidae",
+      "status_and_distribution": "Ендемік Правобережного Степу і Лісостепу, південної частини лісової зони України, де зустрічається досить спорадично. Основним середовищем проживання цього виду є незайманий степ. Також може жити біля доріг, в лісосмугах, сільськогосподарських угіддях, а нещодавно був знайдений на колишніх військових полігонах. Не уникає піщаних ґрунтів."
+    }
+  ],
+  "meta": {
+    "title": "Ссавці України - Free Download",
+    "description": "Контрольний список видів ссавців України з латинськими назвами, рядами, родинами, охоронним статусом та поширенням. Contains 134 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ссавці України | ListBase",
+    "seo_description": "Download Ссавці України — 134 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 134 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Список_ссавців_України"
+    ]
+  }
+}
