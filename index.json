@@ -1,8 +1,8 @@
 {
   "lang": "uk",
-  "generated": "2027-01-01T02:14:33.561Z",
-  "total_datasets": 615,
-  "total_records": 490275,
+  "generated": "2027-01-02T02:13:46.012Z",
+  "total_datasets": 616,
+  "total_records": 490340,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "education",
@@ -985,6 +985,34 @@
         "xlsx": {
           "name": "uk-holovy-natsbanku_UK.xlsx",
           "size": 7615
+        }
+      }
+    },
+    {
+      "id": "uk-industrialni-parky",
+      "name": "Індустріальні парки України",
+      "category": "economy",
+      "record_count": 65,
+      "columns": [
+        "name",
+        "location",
+        "registration_date",
+        "duration_years",
+        "area_ha",
+        "initiator",
+        "management_company"
+      ],
+      "source": "https://uk.wikipedia.org/wiki/Список_індустріальних_парків_України",
+      "updated": "2027-01",
+      "size": 28227,
+      "files": {
+        "csv": {
+          "name": "uk-industrialni-parky_UK.csv",
+          "size": 15179
+        },
+        "xlsx": {
+          "name": "uk-industrialni-parky_UK.xlsx",
+          "size": 12597
         }
       }
     },

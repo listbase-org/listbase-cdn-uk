@@ -1,0 +1,646 @@
+{
+  "id": "uk-industrialni-parky",
+  "name": "Індустріальні парки України",
+  "title": "Індустріальні парки України",
+  "description": "Перелік індустріальних парків України із зазначенням розташування, площі, дати включення до реєстру, ініціаторів та керуючих компаній.",
+  "category": "economy",
+  "source": "https://uk.wikipedia.org/wiki/Список_індустріальних_парків_України",
+  "source_url": "https://uk.wikipedia.org/wiki/Список_індустріальних_парків_України",
+  "updated": "2027-01",
+  "record_count": 65,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "registration_date",
+      "label": "Registration Date",
+      "type": "string"
+    },
+    {
+      "key": "duration_years",
+      "label": "Duration Years",
+      "type": "number"
+    },
+    {
+      "key": "area_ha",
+      "label": "Area Ha",
+      "type": "number"
+    },
+    {
+      "key": "initiator",
+      "label": "Initiator",
+      "type": "string"
+    },
+    {
+      "key": "management_company",
+      "label": "Management Company",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Індустріальний парк в одесі \"ОДЕСА НОВА ПАРК\"",
+      "location": "м. Одеса",
+      "registration_date": "",
+      "duration_years": "",
+      "area_ha": "16",
+      "initiator": "Індустріальний парк « ОДЕСА НОВА ПАРК »",
+      "management_company": "Індустріальний парк « ОДЕСА НОВА ПАРК »"
+    },
+    {
+      "name": "Долина",
+      "location": "м. Долина Івано-Франківської області",
+      "registration_date": "03.02.2014",
+      "duration_years": "30",
+      "area_ha": "27,14",
+      "initiator": "Долинська міська рада Івано-Франківської області",
+      "management_company": "Комунальне підприємство Долинської міської ради «Долина — інвест»"
+    },
+    {
+      "name": "Славута",
+      "location": "м. Славута Хмельницької області",
+      "registration_date": "07.02.2014",
+      "duration_years": "50",
+      "area_ha": "50,00",
+      "initiator": "Славутська міська рада Хмельницької області",
+      "management_company": "Комунальне підприємство «Славутський міський центр земельно-кадастрових робіт»"
+    },
+    {
+      "name": "Львівський індустріальний парк «Рясне — 2»",
+      "location": "м. Львів , у межах промвузла «Рясне — 2»",
+      "registration_date": "07.02.2014",
+      "duration_years": "50",
+      "area_ha": "23,49",
+      "initiator": "Львівська міська рада",
+      "management_company": "ТзОВ «СіТіПарк Львів»"
+    },
+    {
+      "name": "Коростень",
+      "location": "м. Коростень Житомирської області",
+      "registration_date": "01.04.2014",
+      "duration_years": "30",
+      "area_ha": "42,20",
+      "initiator": "Коростенська міська рада Житомирської області, Жилін Олексій Васильович",
+      "management_company": "ТОВ «Екобау Сервіс»"
+    },
+    {
+      "name": "Центральний",
+      "location": "м. Кременчук Полтавської області",
+      "registration_date": "01.04.2014",
+      "duration_years": "50",
+      "area_ha": "168,55",
+      "initiator": "Кременчуцька міська рада Полтавської області",
+      "management_company": "Комунальне підприємство Кременчуцький центр міжнародних зв'язків та економічного розвитку міста «Кременчук Інвест»"
+    },
+    {
+      "name": "Свема",
+      "location": "м. Шостка Сумської області",
+      "registration_date": "06.06.2014",
+      "duration_years": "30",
+      "area_ha": "92,00",
+      "initiator": "Шосткинська міська рада Сумської області",
+      "management_company": "Комунальне підприємство «Індустріальний парк „Свема“»"
+    },
+    {
+      "name": "Соломоново",
+      "location": "с. Соломоново Ужгородського району Закарпатської області",
+      "registration_date": "06.06.2014",
+      "duration_years": "30",
+      "area_ha": "66,20",
+      "initiator": "Товариство з обмеженою відповідальністю «Сезпарксервіс», Товариство з обмеженою відповідальністю «Євромотор», Товариство з обмеженою відповідальністю «Євроавтотек», Товариство з обмеженою відповідальністю «РІК»",
+      "management_company": "ТОВ «Сезпарксервіс»"
+    },
+    {
+      "name": "Перший український індустріальний парк",
+      "location": "смт Велика Димерка Броварського району Київської області",
+      "registration_date": "08.07.2014",
+      "duration_years": "40",
+      "area_ha": "105,00",
+      "initiator": "ТОВ «Земельний союз»",
+      "management_company": "ТОВ «Індастріал Парк Менеджмент»"
+    },
+    {
+      "name": "BIONIC HiLL",
+      "location": "м. Київ http: / www.bionic-hill.com",
+      "registration_date": "01.09.2014",
+      "duration_years": "39",
+      "area_ha": "56,74",
+      "initiator": "Товариство з обмеженою відповідальністю «Біонік Девелопмент»",
+      "management_company": "відсутня"
+    },
+    {
+      "name": "iPark",
+      "location": "с. Визирка Комінтернівського району Одеської області http: / ipark.info",
+      "registration_date": "01.09.2014",
+      "duration_years": "49",
+      "area_ha": "16,00",
+      "initiator": "громадяни України Ставніцер Андрій Олексійович , Мушинська Валентина Костянтинівна",
+      "management_company": "ТОВ з ІІ «Трансінвестсервіс»"
+    },
+    {
+      "name": "Кривбас",
+      "location": "м. Кривий Ріг Дніпропетровської області",
+      "registration_date": "01.09.2014",
+      "duration_years": "30",
+      "area_ha": "26,03",
+      "initiator": "Криворізька міська рада Дніпропетровської області",
+      "management_company": "відсутня"
+    },
+    {
+      "name": "Тростянець",
+      "location": "м. Тростянець Сумської області",
+      "registration_date": "14.10.2014",
+      "duration_years": "30",
+      "area_ha": "39,96",
+      "initiator": "Тростянецька міська рада Сумської області",
+      "management_company": "ТОВ «Екобау Сервіс Ост»"
+    },
+    {
+      "name": "Мироцьке",
+      "location": "с. Мироцьке Києво-Святошинського району Київської області",
+      "registration_date": "30.05.2016",
+      "duration_years": "30",
+      "area_ha": "33,67",
+      "initiator": "громадянин Іванченко Василь Леонідович",
+      "management_company": "ТОВ «Індустріальний парк Мироцьке»"
+    },
+    {
+      "name": "Вінницький індустріальний парк",
+      "location": "м. Вінниця",
+      "registration_date": "15.07.2016",
+      "duration_years": "30",
+      "area_ha": "60,70",
+      "initiator": "Вінницька міська рада",
+      "management_company": "Комунальне підприємство «Вінницький муніципальний центр інновацій»"
+    },
+    {
+      "name": "ЖИТОМИР-СХІД",
+      "location": "м. Житомир",
+      "registration_date": "27.10.2016",
+      "duration_years": "40",
+      "area_ha": "24,73",
+      "initiator": "Житомирська міська рада",
+      "management_company": "Комунальне підприємство «ЦЕНТР ІНВЕСТИЦІЙ» Житомирської міської ради"
+    },
+    {
+      "name": "Новодністровськ",
+      "location": "м. Новодністровськ Чернівецької області",
+      "registration_date": "13.01.2017",
+      "duration_years": "30",
+      "area_ha": "15,36",
+      "initiator": "Новодністровська міська рада",
+      "management_company": "Публічне акціонерне товариство «Гравітон»"
+    },
+    {
+      "name": "Фастіндастрі",
+      "location": "м. Фастів Київської області",
+      "registration_date": "13.01.2017",
+      "duration_years": "30",
+      "area_ha": "15,00",
+      "initiator": "Фастівська міська рада",
+      "management_company": "відсутня"
+    },
+    {
+      "name": "Павлоград",
+      "location": "Павлоградський р-н , Дніпропетровська область",
+      "registration_date": "14.02.2017",
+      "duration_years": "30",
+      "area_ha": "250,00",
+      "initiator": "Дніпропетровська обласна державна адміністрація",
+      "management_company": "ДП «Інвестиційно-інноваційний центр»"
+    },
+    {
+      "name": "Яворівський індустріальний парк",
+      "location": "Яворівський р-н , Львівська область",
+      "registration_date": "26.04.2017",
+      "duration_years": "30",
+      "area_ha": "40,00",
+      "initiator": "Яворівська районна рада",
+      "management_company": "відсутня"
+    },
+    {
+      "name": "Золотоноша",
+      "location": "м. Золотоноша , Черкаська область",
+      "registration_date": "18.05.2017",
+      "duration_years": "30",
+      "area_ha": "39,93",
+      "initiator": "Золотоніська міська рада",
+      "management_company": "відсутня"
+    },
+    {
+      "name": "Кам'янка-Бузький індустріальний парк",
+      "location": "м. Кам'янка-Бузька Львівської області",
+      "registration_date": "31.05.2017",
+      "duration_years": "30",
+      "area_ha": "24,47",
+      "initiator": "Кам'янка-Бузька міська рада",
+      "management_company": "відсутня"
+    },
+    {
+      "name": "Вінницький кластер холодильного машинобудування",
+      "location": "м. Вінниця",
+      "registration_date": "31.05.2017",
+      "duration_years": "30",
+      "area_ha": "19,27",
+      "initiator": "Вінницька міська рада та ПАТ «Українська пивна компанія»",
+      "management_company": "відсутня"
+    },
+    {
+      "name": "Новороздільський індустріальний парк",
+      "location": "м. Новий Розділ Львівської області",
+      "registration_date": "15.06.2017",
+      "duration_years": "50",
+      "area_ha": "46,40",
+      "initiator": "Новороздільська міська рада",
+      "management_company": "відсутня"
+    },
+    {
+      "name": "Нововолинськ",
+      "location": "м. Нововолинськ Волинської області",
+      "registration_date": "30.06.2017",
+      "duration_years": "30",
+      "area_ha": "20,00",
+      "initiator": "Нововолинська міська рада",
+      "management_company": "відсутня"
+    },
+    {
+      "name": "Лиманський",
+      "location": "м. Лиман Донецької області",
+      "registration_date": "30.06.2017",
+      "duration_years": "40",
+      "area_ha": "27,52",
+      "initiator": "Лиманська міська рада",
+      "management_company": "відсутня"
+    },
+    {
+      "name": "СІГМА Парк Яричів",
+      "location": "с. Старий Яричів , Кам'янка-Бузького р-ну Львівської області",
+      "registration_date": "04.09.2017",
+      "duration_years": "50",
+      "area_ha": "15,71",
+      "initiator": "ТОВ «Індустріальний парк „СІГМА Парк Яричів“»",
+      "management_company": "відсутня"
+    },
+    {
+      "name": "Ланнівський індустріальний парк",
+      "location": "селище Ланна Карлівський район Полтавська область",
+      "registration_date": "12.09.2017",
+      "duration_years": "49",
+      "area_ha": "30,71",
+      "initiator": "ПП «Ланнівський цукровий завод»",
+      "management_company": "ТОВ «Ланнівська МТС»"
+    },
+    {
+      "name": "Київщина",
+      "location": "с. Нові Петрівці , Вишгородський р-н , Київська обл.",
+      "registration_date": "25.10.2017",
+      "duration_years": "30",
+      "area_ha": "118,36",
+      "initiator": "ПрАТ «Промислово-технологічний парк „Київщина“»",
+      "management_company": "відсутня"
+    },
+    {
+      "name": "Техносіті",
+      "location": "м. Костянтинівка Донецької області",
+      "registration_date": "22.02.2018",
+      "duration_years": "49",
+      "area_ha": "34,01",
+      "initiator": "Костянтинівська міська рада Донецької області",
+      "management_company": ""
+    },
+    {
+      "name": "Біла Церква",
+      "location": "територія Шкарівської сільської ради Білоцерківського району Київської області",
+      "registration_date": "13.04.2018",
+      "duration_years": "50",
+      "area_ha": "24,14",
+      "initiator": "ТОВ «Індустріальний парк „Біла Церква 1“»",
+      "management_company": ""
+    },
+    {
+      "name": "Олександрія",
+      "location": "м. Олександрія , Кіровоградська область",
+      "registration_date": "13.04.2018",
+      "duration_years": "49",
+      "area_ha": "24,48",
+      "initiator": "Олександрійська міська рада Кіровоградської області",
+      "management_company": ""
+    },
+    {
+      "name": "Захід Ресурс",
+      "location": "м. Городок , Львівська область",
+      "registration_date": "19.09.2018",
+      "duration_years": "30",
+      "area_ha": "20,76",
+      "initiator": "ТОВ «ЄВРО-ІНВЕСТ-ХОЛДІНГ»",
+      "management_company": ""
+    },
+    {
+      "name": "Тернопіль",
+      "location": "м. Тернопіль , Тернопільська область",
+      "registration_date": "19.09.2018",
+      "duration_years": "30",
+      "area_ha": "15",
+      "initiator": "Тернопільська міська рада",
+      "management_company": ""
+    },
+    {
+      "name": "Біла Церква 2",
+      "location": "територія Шкарівської сільської ради Білоцерківського району Київської області",
+      "registration_date": "04.10.2018",
+      "duration_years": "50",
+      "area_ha": "34,71",
+      "initiator": "ТОВ «ІП „Біла Церква 2“»",
+      "management_company": ""
+    },
+    {
+      "name": "Енергія",
+      "location": "м. Миколаїв , Миколаївська область",
+      "registration_date": "07.11.2018",
+      "duration_years": "30",
+      "area_ha": "36",
+      "initiator": "Миколаївська міська рада",
+      "management_company": ""
+    },
+    {
+      "name": "INNOVATION FORPOST",
+      "location": "м. Дніпро , Дніпропетровська область",
+      "registration_date": "07.11.2018",
+      "duration_years": "45",
+      "area_ha": "49,51",
+      "initiator": "Дніпровська міська рада",
+      "management_company": ""
+    },
+    {
+      "name": "Суми",
+      "location": "м. Суми , Сумська область",
+      "registration_date": "04.12.2018",
+      "duration_years": "30",
+      "area_ha": "17,52",
+      "initiator": "Сумська міська рада",
+      "management_company": ""
+    },
+    {
+      "name": "АзовАкваІнвест",
+      "location": "м. Маріуполь , Донецька область",
+      "registration_date": "07.02.2019",
+      "duration_years": "30",
+      "area_ha": "15,65",
+      "initiator": "Маріупольська міська рада",
+      "management_company": ""
+    },
+    {
+      "name": "Хмельницький",
+      "location": "м. Хмельницький , Хмельницька область",
+      "registration_date": "07.02.2019",
+      "duration_years": "50",
+      "area_ha": "90,93",
+      "initiator": "Хмельницька міська рада",
+      "management_company": ""
+    },
+    {
+      "name": "Подільськ",
+      "location": "м. Подільськ , Одеська область",
+      "registration_date": "22.03.2019",
+      "duration_years": "30",
+      "area_ha": "31,07",
+      "initiator": "Подільська міська рада",
+      "management_company": ""
+    },
+    {
+      "name": "Бізнес Прайм",
+      "location": "територія Тростянецької сільської ради Миколаївського району Львівської області",
+      "registration_date": "19.08.2019",
+      "duration_years": "30",
+      "area_ha": "17,5",
+      "initiator": "ТОВ «Рубікон Трейд»",
+      "management_company": ""
+    },
+    {
+      "name": "ВІНТЕР СПОРТ",
+      "location": "м. Вінниця , Вінницька область",
+      "registration_date": "19.08.2019",
+      "duration_years": "50",
+      "area_ha": "25",
+      "initiator": "ТОВ «ХЕД Вінниця»",
+      "management_company": ""
+    },
+    {
+      "name": "Chortkiv-West",
+      "location": "м. Чортків , Тернопільська область",
+      "registration_date": "03.10.2019",
+      "duration_years": "30",
+      "area_ha": "87,68",
+      "initiator": "Чортківська міська рада",
+      "management_company": ""
+    },
+    {
+      "name": "Місто Скла",
+      "location": "м. Березань , Київська область",
+      "registration_date": "30.01.2020",
+      "duration_years": "30",
+      "area_ha": "20,26",
+      "initiator": "ТОВ «Березаньскло»",
+      "management_company": ""
+    },
+    {
+      "name": "Східний регіон",
+      "location": "м. Попасна , Луганська область",
+      "registration_date": "12.11.2020",
+      "duration_years": "30",
+      "area_ha": "15,39",
+      "initiator": "Попаснянська міська рада",
+      "management_company": ""
+    },
+    {
+      "name": "ПАТОН",
+      "location": "Глевахівська селищна рада , Фастівський район , Київська область",
+      "registration_date": "24.12.2020",
+      "duration_years": "30",
+      "area_ha": "17,05",
+      "initiator": "ТОВ «Дослідний завод зварювального устаткування Інституту електрозварювання імені Є. О. Патона»",
+      "management_company": ""
+    },
+    {
+      "name": "Rivne Industrial Park",
+      "location": "Малолюбашанська сільська рада , Костопільський район , Рівненська область",
+      "registration_date": "24.12.2020",
+      "duration_years": "40",
+      "area_ha": "125,13",
+      "initiator": "Рівненська обласна державна адміністрація",
+      "management_company": ""
+    },
+    {
+      "name": "E40 Industrial Park",
+      "location": "територія Колонщинської сільської ради , Бучанський район , Київська область",
+      "registration_date": "25.02.2021",
+      "duration_years": "30",
+      "area_ha": "48,53",
+      "initiator": "ТОВ «КОРМА ДЕВЕЛОПМЕНТ»",
+      "management_company": ""
+    },
+    {
+      "name": "СОЛТАНІВКА",
+      "location": "територія Калинівської сільської ради , Фастівський район , Київська область",
+      "registration_date": "26.04.2021",
+      "duration_years": "50",
+      "area_ha": "27,75",
+      "initiator": "ТОВ «САМІРА ЛІМІТЕД»",
+      "management_company": ""
+    },
+    {
+      "name": "Спарроу Парк Львів",
+      "location": "м. Львів , Львівська область",
+      "registration_date": "14.05.2021",
+      "duration_years": "30",
+      "area_ha": "18,82",
+      "initiator": "ТОВ «СПАРРОУ ІНДАСТРІЗ»",
+      "management_company": ""
+    },
+    {
+      "name": "КРОНОСПАН РІВНЕ",
+      "location": "с. Городок , Рівненський район , Рівненська область",
+      "registration_date": "02.08.2021",
+      "duration_years": "50",
+      "area_ha": "85,0089",
+      "initiator": "ТОВ «КРОНОСПАН РІВНЕ»",
+      "management_company": ""
+    },
+    {
+      "name": "Мостиський Сухий Порт",
+      "location": "Мостиський район , Львівська область",
+      "registration_date": "02.08.2021",
+      "duration_years": "30",
+      "area_ha": "34,51",
+      "initiator": "Мостиська міська рада",
+      "management_company": ""
+    },
+    {
+      "name": "Kalush Industrial HUB",
+      "location": "Калуський район , Івано-Франківська область",
+      "registration_date": "30.08.2021",
+      "duration_years": "30",
+      "area_ha": "18,73",
+      "initiator": "ТОВ «Ч. А. С.»",
+      "management_company": ""
+    },
+    {
+      "name": "Марамуреш",
+      "location": "с. Біла Церква , Тячівський район , Закарпатська область",
+      "registration_date": "03.06.2022",
+      "duration_years": "30",
+      "area_ha": "",
+      "initiator": "Солотвинська селищна рада",
+      "management_company": ""
+    },
+    {
+      "name": "Л-ТАУН ПАРК",
+      "location": "с. Путрівка , Фастівський район , Київська область",
+      "registration_date": "03.06.2022",
+      "duration_years": "30",
+      "area_ha": "",
+      "initiator": "ТОВ «ЛМС-ТАУН»",
+      "management_company": ""
+    },
+    {
+      "name": "Енергія Буковини",
+      "location": "с. Сербичани , Дністровський район , Чернівецька область",
+      "registration_date": "19.07.2022",
+      "duration_years": "35",
+      "area_ha": "",
+      "initiator": "Сокирянська міська рада",
+      "management_company": ""
+    },
+    {
+      "name": "Хотин Invest",
+      "location": "м. Хотин , Дністровський район , Чернівецька область",
+      "registration_date": "19.07.2022",
+      "duration_years": "30",
+      "area_ha": "",
+      "initiator": "Хотинська міська рада",
+      "management_company": ""
+    },
+    {
+      "name": "Малин-Захід",
+      "location": "м. Малин , Житомирська область",
+      "registration_date": "19.08.2022",
+      "duration_years": "30",
+      "area_ha": "",
+      "initiator": "Малинська міська рада",
+      "management_company": ""
+    },
+    {
+      "name": "Володимир",
+      "location": "м. Володимир , Волинська область",
+      "registration_date": "11.10.2022",
+      "duration_years": "30",
+      "area_ha": "",
+      "initiator": "Володимирська міська рада",
+      "management_company": ""
+    },
+    {
+      "name": "Еко-смарт індустріальний парк «ГАЛІТ»",
+      "location": "м. Дрогобич , Львівська область",
+      "registration_date": "14.11.2022",
+      "duration_years": "30",
+      "area_ha": "",
+      "initiator": "Дрогобицька міська рада",
+      "management_company": ""
+    },
+    {
+      "name": "Західноукраїнський промисловий ХАБ",
+      "location": "с. Острів , Тернопільський район , Тернопільська область",
+      "registration_date": "14.11.2022",
+      "duration_years": "30",
+      "area_ha": "",
+      "initiator": "ПП «Агропродсервіс»",
+      "management_company": ""
+    },
+    {
+      "name": "Ужгород",
+      "location": "м. Ужгород , Закарпатська область",
+      "registration_date": "16.12.2022",
+      "duration_years": "30",
+      "area_ha": "",
+      "initiator": "ТОВ «Ужбуд», ТОВ «Ужстав»",
+      "management_company": ""
+    },
+    {
+      "name": "Менський",
+      "location": "територія Менської міської ради , Чернігівська область",
+      "registration_date": "24.01.2023",
+      "duration_years": "30",
+      "area_ha": "",
+      "initiator": "Менська міська рада",
+      "management_company": ""
+    },
+    {
+      "name": "Формація.Львів",
+      "location": "м. Львів , вул. Північна , промислова зона «Сигнівка»",
+      "registration_date": "12.10.2023",
+      "duration_years": "50",
+      "area_ha": "30,00",
+      "initiator": "Львівська міська рада",
+      "management_company": "ТОВ «ФОРМАЦІЯ СИГНІВКА»"
+    }
+  ],
+  "meta": {
+    "title": "Індустріальні парки України - Free Download",
+    "description": "Перелік індустріальних парків України із зазначенням розташування, площі, дати включення до реєстру, ініціаторів та керуючих компаній. Contains 65 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Індустріальні парки України | ListBase",
+    "seo_description": "Download Індустріальні парки України — 65 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 65 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Список_індустріальних_парків_України"
+    ]
+  }
+}
