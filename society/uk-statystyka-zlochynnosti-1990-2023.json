@@ -1,0 +1,246 @@
+{
+  "id": "uk-statystyka-zlochynnosti-1990-2023",
+  "name": "Статистика злочинності в Україні (1990–2023)",
+  "title": "Статистика злочинності в Україні (1990–2023)",
+  "description": "Кількість зареєстрованих злочинів, злочинців, потерпілих, убивств та ув’язнених в Україні за окремі роки з 1990 до 2023 року.",
+  "category": "society",
+  "source": "https://uk.wikipedia.org/wiki/Злочинність_в_Україні",
+  "source_url": "https://uk.wikipedia.org/wiki/Злочинність_в_Україні",
+  "updated": "2027-01",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "total_crimes",
+      "label": "Total Crimes",
+      "type": "string"
+    },
+    {
+      "key": "offenders",
+      "label": "Offenders",
+      "type": "string"
+    },
+    {
+      "key": "victims",
+      "label": "Victims",
+      "type": "string"
+    },
+    {
+      "key": "serious_crimes",
+      "label": "Serious Crimes",
+      "type": "string"
+    },
+    {
+      "key": "juvenile_crimes",
+      "label": "Juvenile Crimes",
+      "type": "string"
+    },
+    {
+      "key": "murders",
+      "label": "Murders",
+      "type": "string"
+    },
+    {
+      "key": "prisoners",
+      "label": "Prisoners",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "1990",
+      "total_crimes": "369 809",
+      "offenders": "",
+      "victims": "",
+      "serious_crimes": "",
+      "juvenile_crimes": "",
+      "murders": "",
+      "prisoners": "116 000"
+    },
+    {
+      "year": "1995",
+      "total_crimes": "641 860",
+      "offenders": "",
+      "victims": "",
+      "serious_crimes": "",
+      "juvenile_crimes": "",
+      "murders": "",
+      "prisoners": "204 000"
+    },
+    {
+      "year": "2000",
+      "total_crimes": "567 795",
+      "offenders": "309 057",
+      "victims": "",
+      "serious_crimes": "205 236",
+      "juvenile_crimes": "",
+      "murders": "4 806",
+      "prisoners": "218 083"
+    },
+    {
+      "year": "2005",
+      "total_crimes": "485 725",
+      "offenders": "237 187",
+      "victims": "309 208",
+      "serious_crimes": "220 839",
+      "juvenile_crimes": "26 470",
+      "murders": "2 503",
+      "prisoners": "188 465"
+    },
+    {
+      "year": "2010",
+      "total_crimes": "500 902",
+      "offenders": "226 385",
+      "victims": "321 228",
+      "serious_crimes": "178 947",
+      "juvenile_crimes": "17 342",
+      "murders": "2 356",
+      "prisoners": "147 716"
+    },
+    {
+      "year": "2011",
+      "total_crimes": "515 833",
+      "offenders": "225 517",
+      "victims": "343 159",
+      "serious_crimes": "171 119",
+      "juvenile_crimes": "17 846",
+      "murders": "2 506",
+      "prisoners": "154 027"
+    },
+    {
+      "year": "2012",
+      "total_crimes": "443 665",
+      "offenders": "194 992",
+      "victims": "302 563",
+      "serious_crimes": "145 733",
+      "juvenile_crimes": "14 238",
+      "murders": "2 261",
+      "prisoners": "154 029"
+    },
+    {
+      "year": "2013",
+      "total_crimes": "563 560",
+      "offenders": "149 560",
+      "victims": "426 651",
+      "serious_crimes": "156 131",
+      "juvenile_crimes": "8 781",
+      "murders": "1 955",
+      "prisoners": "147 112"
+    },
+    {
+      "year": "2014",
+      "total_crimes": "529 139",
+      "offenders": "124 246",
+      "victims": "393 532",
+      "serious_crimes": "154 216",
+      "juvenile_crimes": "7 467",
+      "murders": "4 389",
+      "prisoners": "126 937"
+    },
+    {
+      "year": "2015",
+      "total_crimes": "565 182",
+      "offenders": "115 833",
+      "victims": "412 689",
+      "serious_crimes": "177 855",
+      "juvenile_crimes": "7 171",
+      "murders": "3 004",
+      "prisoners": "73 431"
+    },
+    {
+      "year": "2016",
+      "total_crimes": "592 604",
+      "offenders": "99 307",
+      "victims": "444 617",
+      "serious_crimes": "213 521",
+      "juvenile_crimes": "5 230",
+      "murders": "1 726",
+      "prisoners": "69 997"
+    },
+    {
+      "year": "2017",
+      "total_crimes": "523 911",
+      "offenders": "117 947",
+      "victims": "374 238",
+      "serious_crimes": "198 074",
+      "juvenile_crimes": "5 608",
+      "murders": "1 551",
+      "prisoners": "60 399"
+    },
+    {
+      "year": "2018",
+      "total_crimes": "487 133",
+      "offenders": "117 071",
+      "victims": "344 780",
+      "serious_crimes": "167 986",
+      "juvenile_crimes": "4 750",
+      "murders": "1 508",
+      "prisoners": "57 100"
+    },
+    {
+      "year": "2019",
+      "total_crimes": "444 130",
+      "offenders": "109 825",
+      "victims": "301 792",
+      "serious_crimes": "140 468",
+      "juvenile_crimes": "4 088",
+      "murders": "1 428",
+      "prisoners": "55 078"
+    },
+    {
+      "year": "2020",
+      "total_crimes": "335 000",
+      "offenders": "93 000",
+      "victims": "",
+      "serious_crimes": "",
+      "juvenile_crimes": "3 100",
+      "murders": "1 326",
+      "prisoners": "49 823"
+    },
+    {
+      "year": "2021",
+      "total_crimes": "321 443",
+      "offenders": "",
+      "victims": "",
+      "serious_crimes": "",
+      "juvenile_crimes": "2 600",
+      "murders": "",
+      "prisoners": ""
+    },
+    {
+      "year": "2022",
+      "total_crimes": "362 636",
+      "offenders": "",
+      "victims": "",
+      "serious_crimes": "",
+      "juvenile_crimes": "",
+      "murders": "",
+      "prisoners": ""
+    },
+    {
+      "year": "2023",
+      "total_crimes": "369 929",
+      "offenders": "",
+      "victims": "",
+      "serious_crimes": "",
+      "juvenile_crimes": "",
+      "murders": "",
+      "prisoners": "42 726"
+    }
+  ],
+  "meta": {
+    "title": "Статистика злочинності в Україні (1990–2023) - Free Download",
+    "description": "Кількість зареєстрованих злочинів, злочинців, потерпілих, убивств та ув’язнених в Україні за окремі роки з 1990 до 2023 року. Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Статистика злочинності в Україні (1990–2023) | ListBase",
+    "seo_description": "Download Статистика злочинності в Україні (1990–2023) — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://uk.wikipedia.org/wiki/Злочинність_в_Україні"
+    ]
+  }
+}
